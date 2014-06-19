@@ -5,7 +5,7 @@
 ### Advantages
  * Easy to understand and maintain.
  * Well and symmetrically structured.
- * Less case decisions
+ * ~~Less case decisions~~ // Simple can also mean to have if structures instead of polymorphism
  * Less overhead code
  * Self explaining code
 
@@ -14,9 +14,9 @@
  * Design changes often with new requirements
  * Less personal challenges.
  * Sometimes focusing on simplifying code means to use of several libraries that have to be known
- * Too many classes
- * Too much useful defaults
- * Can tend to easy code by extracting into aspects or similar 
+ * ~~Too many classes~~ // Powerful design often have more classes
+ * Too many useful defaults // ??? where is the problem?
+ * Can tend to easy code by extracting into aspects or similar // ??? incomprehensible
  * Simplicity needs time
 
 ## Powerful
