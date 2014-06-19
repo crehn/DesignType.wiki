@@ -4,7 +4,7 @@
 
 ### Advantages
  * Easy to understand and maintain.
- * Good and symmetric structured.
+ * Well and symmetrically structured.
  * Less case decisions
  * Less overhead code
  * Self explaining code
@@ -13,7 +13,7 @@
  * Design only focused on current requirements, nothing foresighted. 
  * Design changes often with new requirements
  * Less personal challenges.
- * Sometimes to focused on simplifying code means usage of several libraries that have to be known
+ * Sometimes focusing on simplifying code means to use of several libraries that have to be known
  * Too many classes
  * Too much useful defaults
  * Can tend to easy code by extracting into aspects or similar 
