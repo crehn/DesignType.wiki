@@ -1,0 +1,88 @@
+# Simple vs. Powerful
+
+## Simple
+
+### Advantages
+ * Easy to understand and maintain.
+ * Good and symmetric structured.
+ * Less case decisions
+ * Less overhead code
+ * Self explaining code
+
+### Disadvantages
+ * Design only focused on current requirements, nothing foresighted. 
+ * Design changes often with new requirements
+ * Less personal challenges.
+ * Sometimes to focused on simplifying code means usage of several libraries that have to be known
+ * Too many classes
+ * Too much useful defaults
+ * Can tend to easy code by extracting into aspects or similar 
+ * Simplicity needs time
+
+## Powerful
+
+### Advantages
+ * Solve similar problems with same bunch of Code
+ * Satisfy more clients/customers with the same software.
+ * Offers extensibility and flexibility for individual customization.
+ * Once designed interfaces remain quite stable
+
+### Disadvantages
+ * Good and powerful design needs time to not tend to complexity.
+ * Code is not always easy to understand.
+ * Maintenance costs time especially for non experienced developers. 
+ * Code maybe solves more problems as needed.
+ * There is a risk of losing focus of the real goal.
+
+
+# Abstract vs. Concreate
+
+## Abstract
+
+### Advantages
+
+### Disadvantages
+
+## Concreate
+
+### Advantages
+
+### Disadvantages
+
+
+#  Pragmatic vs. Idealistic
+
+## Pragmatic
+
+### Advantages
+ * Very fast in delivering solutions.
+ * Focusing the requester’s and/or the customer’s needs.
+ * Investigating foreign code works very easy.
+ * Very easy adaptable to any software or team.
+ * Often have a wide overview of technologies and methodologies. 
+
+### Disadvantages
+ * It is possible code is used that has not been understood. 
+ * There is a risk of developing onions by adding layers surround existing code instead of refactoring the design.
+ * There is a risk of ignoring predefined rules (e.g. architectural design) for succeeding working software.
+ * Code duplications can be accepted to develop faster instead of delaying with refactorings.
+ * Sustainability is often sacrificed for fast development that often costs time during maintenance.
+ * Often no deep detail knowledge available.
+
+## Idealistic
+
+### Advantages
+ * Often very fast in technical issues.
+ * Are very familiar with several developing techniques and often know many languages.
+ * Can pick out of a big repertoire.
+ * Code is structured symmetric and has a natural balance.
+ * Have a very good overview over the whole code and know what is still improvable.
+ * Always know weaknesses of code and not satisfied non functional requirements.
+ * Focus not only on functional code but also on several aspects like logging, exception handling, defense programming, test strategy, etc.
+
+### Disadvantages
+ * There is a big risk of losing focus of the real goal if it is not a technical one.
+ * Achieving code perfection costs much time because coding is only one aspect that has to be considered.
+ * Often blind for everything besides technics.
+ * Depending on others there is a risk of unsolvable design conflicts that can lead to religious discussions.
+ * Not everybody especially less experienced developers understands the code.
