@@ -1,22 +1,21 @@
+(P) not an aspect of the design but one of the person
+
 # Simple vs. Powerful
 
 ## Simple
 
 ### Advantages
- * Easy to understand and maintain.
- * Well and symmetrically structured.
- * ~~Less case decisions~~ // Simple can also mean to have if structures instead of polymorphism
+ * Self-explaining, straight-forward solutions
+ * Thus the code is easy to maintain
  * Less overhead code
- * Self explaining code
+ * Simple code is easier to write so there are fewer bugs
+ * Can avoid complexity (P)
 
 ### Disadvantages
- * Design only focused on current requirements, nothing foresighted. 
+ * Design only focused on current requirements, nothing foresighted
+ * This may lead to a higher cost at the end
  * Design changes often with new requirements
  * Less personal challenges.
- * Sometimes focusing on simplifying code means to use of several libraries that have to be known
- * ~~Too many classes~~ // Powerful design often have more classes
- * Too many useful defaults // ??? where is the problem?
- * Can tend to easy code by extracting into aspects or similar // ??? incomprehensible
  * Simplicity needs time
 
 ## Powerful
