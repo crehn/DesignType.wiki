@@ -90,3 +90,40 @@
  * (P) There is a risk of losing focus of the real goal if it is not a technical one
  * (P) Often blind for business needs
  * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions
+
+
+#  Technologic vs. Robust
+
+## Technologic
+
+### Advantages
+ * Have a wide overview of technologies and methodologies.
+ * Are very creative in finding solutions.
+ * Investigating foreign code works very easy.
+ * Empower business by new technologies that can make used ones obsolete.
+ * Are good in building glue code to integrate several approaches/libraries.
+
+### Disadvantages
+ * Tend to waste time by playing around with new stuff.
+ * Break symmetry of code or design by integrating new technologies or styles.
+ * There is a risk of losing focus of the real goal.
+ * There is a risk of riding the wrong horse which leads to maybe catastrophic impacts.
+ * Loose much time for maintenance.
+ * Can become very unsatisfied if there are too many restrictions.
+
+## Robust
+
+### Advantages
+ * Think in a variety of dimensions not only in coding (also think for failure handling and documentation).
+ * Deliver stable and well proven software.
+ * Evaluate exactly before using new things.
+ * Establish a common mindset/ruleset everybody knows about.
+ * Automate wherever possible to avoid manual mistakes.
+ * Focus not only on functional code but also on several aspects like logging, exception handling, defense programming, test strategy, etc.
+
+### Disadvantages
+ * Develop time is not the fastest.
+ * Tend to over engineer or to overprotect code.
+ * There is risk of losing contact to current state of technologies or methodology.
+ * Can tend to be too conservative regarding decisions.
+ * Depending on others there is a risk of unsolvable conflicts that can lead to religious discussions.
