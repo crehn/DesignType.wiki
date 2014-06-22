@@ -80,17 +80,13 @@
 ## Idealistic
 
 ### Advantages
- * Often very fast in technical issues.
- * Are very familiar with several developing techniques and often know many languages.
- * Can pick out of a big repertoire.
- * Code is structured symmetric and has a natural balance.
- * Have a very good overview over the whole code and know what is still improvable.
- * Always know weaknesses of code and not satisfied non functional requirements.
- * Focus not only on functional code but also on several aspects like logging, exception handling, defense programming, test strategy, etc.
+ * Code is structured symmetrically and has a natural balance
+ * (P) Are familiar with several developing techniques and often know many languages
+ * (P) Always know weaknesses of the code and are not satisfied non-functional aspects
+ * (P) Focus not only on functional code but also on several aspects like logging, exception handling, defensive programming, test strategy, etc.
 
 ### Disadvantages
- * There is a big risk of losing focus of the real goal if it is not a technical one.
- * Achieving code perfection costs much time because coding is only one aspect that has to be considered.
- * Often blind for everything besides technics.
- * Depending on others there is a risk of unsolvable design conflicts that can lead to religious discussions.
- * Not everybody especially less experienced developers understands the code.
+ * Achieving code perfection costs much time because coding is only one aspect that has to be considered
+ * (P) There is a risk of losing focus of the real goal if it is not a technical one
+ * (P) Often blind for business needs
+ * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions
