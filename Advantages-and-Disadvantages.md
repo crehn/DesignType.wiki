@@ -34,23 +34,29 @@
  * Code is not always easy to understand 
  * Maintenance costs time especially for less experienced developers
  * Code maybe solves more problems as needed
- * There is a risk of losing focus of the real goal
+ * (P) There is a risk of losing focus on the real goal
 
 
-# Abstract vs. Concreate
+# Abstract vs. Concrete
 
 ## Abstract
 
 ### Advantages
+ * Well structured solutions
+ * (P) Have an overview of the whole system
+ * (P) See indirect consequences of changes and decisions
 
 ### Disadvantages
+ * (P) Tend to loose the focus on the concrete requirements
 
-## Concreate
+## Concrete
 
 ### Advantages
+ * (P) Are good at refactoring code
+ * (P) Can work on code they don't understand completely
 
 ### Disadvantages
-
+ * (P) Tend to loose sight of the big picture
 
 #  Pragmatic vs. Idealistic
 
@@ -58,7 +64,7 @@
 
 ### Advantages
  * Very fast in delivering solutions.
- * Focusing the requester’s and/or the customer’s needs.
+ * Focusing the requester's and/or the customer's needs.
  * Investigating foreign code works very easy.
  * Very easy adaptable to any software or team.
  * Often have a wide overview of technologies and methodologies. 
