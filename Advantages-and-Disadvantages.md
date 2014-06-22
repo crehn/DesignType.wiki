@@ -9,7 +9,7 @@
  * Thus the code is easy to maintain
  * Less overhead code
  * Simple code is easier to write so there are fewer bugs
- * Can avoid complexity (P)
+ * (P) Can avoid complexity
 
 ### Disadvantages
  * Design only focused on current requirements, nothing foresighted
@@ -21,17 +21,20 @@
 ## Powerful
 
 ### Advantages
- * Solve similar problems with same bunch of Code
- * Satisfy more clients/customers with the same software.
- * Offers extensibility and flexibility for individual customization.
+ * General solutions, i.e. solve many similar problems with same code
+ * Flexible solutions, i.e. have code which is easily adaptable to similar problems
+ * Satisfy more clients/customers with the same software
+ * Offers extensibility and flexibility for individual customization
  * Once designed interfaces remain quite stable
+ * (P) Can deal with highly complex legacy systems
 
 ### Disadvantages
- * Good and powerful design needs time to not tend to complexity.
- * Code is not always easy to understand.
- * Maintenance costs time especially for non experienced developers. 
- * Code maybe solves more problems as needed.
- * There is a risk of losing focus of the real goal.
+ * Especially at the beginning powerful solutions take quite some time to implement
+ * Higher complexity results in more implementation faults
+ * Code is not always easy to understand 
+ * Maintenance costs time especially for less experienced developers
+ * Code maybe solves more problems as needed
+ * There is a risk of losing focus of the real goal
 
 
 # Abstract vs. Concreate
