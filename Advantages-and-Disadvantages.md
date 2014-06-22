@@ -63,19 +63,19 @@
 ## Pragmatic
 
 ### Advantages
- * Very fast in delivering solutions.
- * Focusing the requester's and/or the customer's needs.
- * Investigating foreign code works very easy.
- * Very easy adaptable to any software or team.
- * Often have a wide overview of technologies and methodologies. 
+ * (P) Very fast in delivering solutions
+ * (P) Focuses the requester's and/or the customer's needs
+ * (P) Adapt easily to any software or team
+ * (P) Frequently uses code snippets to solve a problem fast
 
 ### Disadvantages
- * It is possible code is used that has not been understood. 
- * There is a risk of developing onions by adding layers surround existing code instead of refactoring the design.
- * There is a risk of ignoring predefined rules (e.g. architectural design) for succeeding working software.
- * Code duplications can be accepted to develop faster instead of delaying with refactorings.
- * Sustainability is often sacrificed for fast development that often costs time during maintenance.
- * Often no deep detail knowledge available.
+ * There is a risk of developing onions by adding layers surround existing code instead of refactoring the design
+ * Less understandable solutions
+ * Thus less maintainable
+ * Predefined rules (e.g. architectural constraints) are sometimes ignored in order to get something working
+ * Code smells can be accepted to develop faster instead of delaying with refactorings
+ * Sustainability is often sacrificed for fast development that often costs time during maintenance
+ * (P) Often lack deep detail knowledge
 
 ## Idealistic
 
