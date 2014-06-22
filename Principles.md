@@ -8,26 +8,30 @@
  * PLS
 
 ## Powerful
- * TdA/IE
  * GP
+ * ECV
+ * TdA/IE
  * IH/E
  * DIP
- * HC
-
+ * LC
+ * ML
+ * MP
 
 # Abstract vs. Concrete
 
 ## Abstract
+ * MP
+ * TdA/IE
+ * PSU
  * PLS
  * HC
  * LSP
  * IH/E
- * PSU
- * MP
 
 ## Concrete
- * LC
- * ECV?
+ * DRY
+ * HC bzw. SRP
+ * ECV bzw. OCP
 
 
 #  Pragmatic vs. Idealistic
@@ -38,29 +42,16 @@
  * RoE
 
 ## Idealistic
- * UP
- * DRY
- * GP
- * (MP)
- * IH/E
- * PSU
- * (LC)
- * (HC)
+... no original principles. Rather being idealistic adds even more weight on the principles you favor because of the other dimensions ...
 
 
 #  Technologic vs. Robust
 
 ## Technologic
- * PSU ?
- * ECV ?
+ * ... no original principles ...
 
 ## Robust
- * PSU
- * (DIP nur im Bereich Testing)
- * LC
  * ML
  * EUHM
- * PLS
- * MIMC
- * KISS
  * UP
+ * IH/E
