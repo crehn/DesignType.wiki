@@ -97,33 +97,33 @@
 ## Technologic
 
 ### Advantages
- * Have a wide overview of technologies and methodologies.
- * Are very creative in finding solutions.
- * Investigating foreign code works very easy.
- * Empower business by new technologies that can make used ones obsolete.
- * Are good in building glue code to integrate several approaches/libraries.
+ * Code is kept up to date and improved continuously
+ * (P) Have a broad overview of technologies and methodologies
+ * (P) Are very creative in finding solutions
+ * (P) Like reading foreign code
+ * (P) Are good in building glue code to integrate several approaches/libraries
 
 ### Disadvantages
- * Tend to waste time by playing around with new stuff.
- * Break symmetry of code or design by integrating new technologies or styles.
- * There is a risk of losing focus of the real goal.
- * There is a risk of riding the wrong horse which leads to maybe catastrophic impacts.
- * Loose much time for maintenance.
- * Can become very unsatisfied if there are too many restrictions.
+ * There is a risk of riding the wrong horse which makes further changes necessary
+ * Maintenance tasks like frequent version updates take time
+ * Code tends to become less symmetric and consistent because new technologies or styles are introduced
+ * (P) Tend to waste time by playing around with new stuff
+ * (P) There is a risk of losing focus of the real goal
+ * (P) Can become unsatisfied if there are too many restrictions
 
 ## Robust
 
 ### Advantages
- * Think in a variety of dimensions not only in coding (also think for failure handling and documentation).
- * Deliver stable and well proven software.
- * Evaluate exactly before using new things.
- * Establish a common mindset/ruleset everybody knows about.
- * Automate wherever possible to avoid manual mistakes.
+ * Think in a variety of dimensions not only in coding (also think for failure handling and documentation)
+ * Deliver stable and well proven software
+ * Evaluate exactly before using new things
+ * Establish a common mindset/ruleset everybody knows about
+ * Automate wherever possible to avoid manual mistakes
  * Focus not only on functional code but also on several aspects like logging, exception handling, defense programming, test strategy, etc.
 
 ### Disadvantages
- * Develop time is not the fastest.
- * Tend to over engineer or to overprotect code.
- * There is risk of losing contact to current state of technologies or methodology.
- * Can tend to be too conservative regarding decisions.
- * Depending on others there is a risk of unsolvable conflicts that can lead to religious discussions.
+ * Develop time is not the fastest
+ * Tend to over engineer or to overprotect code
+ * There is risk of losing contact to current state of technologies or methodology
+ * Can tend to be too conservative regarding decisions
+ * Depending on others there is a risk of unsolvable conflicts that can lead to religious discussions
