@@ -1,3 +1,5 @@
+Legend: DK = Denkweise; D = Design; C = Code(style)
+
 # Simple vs. Powerful
 
 ## Simple
