@@ -49,7 +49,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * My experience embraces a broad bandwidth of technologies (maybe not to detailed) where especially the combination offers multiple opportunities. (M)
  * I always have one or more alternatives in mind for solving a problem. (D)
  * I like to integrate new and powerful libraries also in early versions. (D)
- * I am getting bored quickly by usage of typical patterns and I sometimes break them just to demonstrate that there are alternative ways. This is one way to open the mind of others (D).
+ * I am getting bored quickly by usage of typical patterns and I sometimes break them just to demonstrate that there are alternative ways. This is also a good way to open the mind of others (D).
  * I have no problem with adapting very fast to foreign software and foreign coding styles and often change my own one depending on current circumstances/personal feelings.(C)
  * I like to develop code that optimal combines several approaches. (C)
  * Code does not have to be symmetric at all. It is absolutely enough having the functionality symmetric I currently implement. (C)
