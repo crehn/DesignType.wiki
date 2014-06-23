@@ -1,11 +1,11 @@
-Legend: DK = Denkweise; D = Design; C = Code(style)
+Legend: M = Mindset; D = Design; C = Code(style)
 
 # Simple vs. Powerful
 
 ## Simple
- * I like Source Code that is as simple as possible to guarantee me a good understandability. (DK)
- * Simple solutions should be preferred because it can be changed and maintained more easily than all others. (DK)
- * Writing complex code is a waste of time. Simple code is faster to write and causes fewer mistakes. (DK)
+ * I like Source Code that is as simple as possible to guarantee me a good understandability. (M)
+ * Simple solutions should be preferred because it can be changed and maintained more easily than all others. (M)
+ * Writing complex code is a waste of time. Simple code is faster to write and causes fewer mistakes. (M)
  * The right level of abstraction is not always the highest but the one fitting best to my needs. This is why I avoid dependencies, libraries and complex language features that do not give me a measurable advantage. (D)
  * I avoid implementing features or flexibility that could eventually be useful in the future. (D)
  * I tend to use less inheritance because code is easier to understand/maintain without big hierarchies. (D)
@@ -14,9 +14,9 @@ Legend: DK = Denkweise; D = Design; C = Code(style)
  * I like interfaces, classes and methods that are so obvious to use that I often do not even need documentation (like inline comments) because it is self describing. (C)
 
 ## Powerful
- * Software is more powerful when it is configurable during runtime so I do not have to change code continuously. (DK)
- * Source Code should be flexible that I am able to solve not only one problem but a group of related or slightly different problems. (DK)
- * Powerful software enables me to offer extensibility that everybody is able to customize my software to his needs. (DK)
+ * Software is more powerful when it is configurable during runtime so I do not have to change code continuously. (M)
+ * Source Code should be flexible that I am able to solve not only one problem but a group of related or slightly different problems. (M)
+ * Powerful software enables me to offer extensibility that everybody is able to customize my software to his needs. (M)
  * Investing a bit more time to solve a problem in a generic way enables me to build reusable code I can use anywhere. (D)
  * If there is a library or framework, use it. Don't reinvent the wheel. Building powerful software also means to use powerful building blocks. (D)
  * Performance, scalability, changeability, portability, etc. has to be considered before and during implementation and accompanies me all day. (D)
@@ -27,6 +27,8 @@ Legend: DK = Denkweise; D = Design; C = Code(style)
 # Abstract vs. Concrete
 
 ## Abstract
+
+
 
 ## Concrete
 
@@ -41,6 +43,16 @@ Legend: DK = Denkweise; D = Design; C = Code(style)
 #  Technologic vs. Robust
 
 ## Technologic
+
+ * I am close to the pulse of time to get to know the new and fancy things that maybe offer such worthwhile advantages like making legacy systems/software obsolete. (M)
+ * New concepts and functionalities always offer new opportunities I can use to be better/faster or smarter than others. (M)
+ * My experience embraces a broad bandwidth of technologies (maybe not to detailed) where especially the combination offers multiple opportunities. (M)
+ * I always have one or more alternatives in mind for solving a problem. (D)
+ * I like to integrate new and powerful libraries also in early versions. (D)
+ * I am getting bored quickly by usage of typical patterns and I sometimes break them just to demonstrate that there are alternative ways. This is one way to open the mind of others (D).
+ * I have no problem with adapting very fast to foreign software and foreign coding styles and often change my own one depending on current circumstances/personal feelings.(C)
+ * I like to develop code that optimal combines several approaches. (C)
+ * Code does not have to be symmetric at all. It is absolutely enough having the functionality symmetric I currently implement. (C)
 
 
 ## Robust
