@@ -13,7 +13,7 @@
 
 ### Disadvantages
  * Design only focused on current requirements, nothing foresighted
- * This may lead to a higher cost at the end
+ * This **(what means this?)** may lead to a higher cost at the end
  * Design changes often with new requirements
  * Less personal challenges.
  * Simplicity needs time
@@ -69,7 +69,7 @@
  * (P) Frequently uses code snippets to solve a problem fast
 
 ### Disadvantages
- * There is a risk of developing onions by adding layers surround existing code instead of refactoring the design
+ * There is a risk of developing onions by adding layers surround existing code instead of refactoring the design (caused by ignorance of the existing code)
  * Less understandable solutions
  * Thus less maintainable
  * Predefined rules (e.g. architectural constraints) are sometimes ignored in order to get something working
@@ -82,11 +82,12 @@
 ### Advantages
  * Code is structured symmetrically and has a natural balance
  * (P) Are familiar with several developing techniques and often know many languages
- * (P) Always know weaknesses of the code and are not satisfied non-functional aspects
+ * (P) Always know weaknesses of the code and non satisfied non-functional aspects
  * (P) Focus not only on functional code but also on several aspects like logging, exception handling, defensive programming, test strategy, etc.
 
 ### Disadvantages
  * Achieving code perfection costs much time because coding is only one aspect that has to be considered
+ * (P) Applying several developing techniques or language features can lead to complexity.
  * (P) There is a risk of losing focus of the real goal if it is not a technical one
  * (P) Often blind for business needs
  * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions
@@ -98,6 +99,7 @@
 
 ### Advantages
  * Code is kept up to date and improved continuously
+ * There is a chance of empowering business by new technologies.
  * (P) Have a broad overview of technologies and methodologies
  * (P) Are very creative in finding solutions
  * (P) Like reading foreign code
