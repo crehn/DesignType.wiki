@@ -42,7 +42,11 @@
  * RoE
 
 ## Idealistic
-... no original principles. Rather being idealistic adds even more weight on the principles you favor because of the other dimensions ...
+ * UP
+ * PSU
+ * DRY
+ * IH/E
+ * furthermore being idealistic adds even more weight on the principles you favor because of the other dimensions
 
 
 #  Technologic vs. Robust
