@@ -36,8 +36,27 @@ Legend: M = Mindset; D = Design; C = Code(style)
 
 ## Pragmatic
 
+ * For me Software is an instrument to achieve arbitrary goals e.g. satisfy business needs, automate processes. Focusing the goal offers multiple ways to achieve it. (M)
+ * External influences like being faster than competitors are often more important to consider then the art of coding. (M)
+ * Only necessary things have to be implemented. Technical completeness and symmetry are not that valuable for me. (M)
+ * Software Design can evolve step by step or incrementally. For me long time conception is often a waste of time. (D)
+ * I often avoid higher levels of abstraction or many iterations of refactorings. (D/C)
+ * I pefer to use less but proven development features or methodologies. (C)
+ * Sometimes I omit specific time wasting parts like unit tests, a consistent exception handling or (inline) documentation. (C)
+ * I use code snippets found somewhere to boost development time and also like to have collection of helpful code snippets up one's sleeve. (C)
+ * Because I am flexible in which coding style to use I also adapt fast by investigating and extending software of others. (C)
 
 ## Idealistic
+
+ * I do things right not only 80 percent because absence of necessary details lead to high maintenance efforts. (M)
+ * I like to have a well structured plan or concept instead of an evolutionary manner. (M)
+ * When I join discussions about the right technical way I argue vehemently for my position knowing there is exactly one perfectly fitting solution. (M)
+ * I often use language features or design patterns exactly like they are really intended. I don't like misuse of programming language constructs, frameworks, patterns or concepts. (e.g. don't say REST when it's actually not). (D)
+ * I develop in an creative way using a variety of many technical features. (D)
+ * For me code duplications are an indicator for a bad programming style. (D/C)
+ * I take time to think about the right names of variables, methods and classes. (C)
+ * For me code is good, when it's symmetric and follows a clear structure. Classes should have all expected methods (e.g. don't implement a class for complex numbers which can add but not subtract). (C)
+ * There is also a cognizable symmetry in combination of several language features like Generics combined with Annotations. (C)
 
 
 #  Technologic vs. Robust
@@ -45,7 +64,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
 ## Technologic
 
  * I am close to the pulse of time to get to know the new and fancy things that maybe offer such worthwhile advantages like making legacy systems/software obsolete. (M)
- * New concepts and functionalities always offer new opportunities I can use to be better/faster or smarter than others. (M)
+ * New concepts and functionalities always offer new opportunities I can use to be better, faster or smarter than others. (M)
  * My experience embraces a broad bandwidth of technologies (maybe not to detailed) where especially the combination offers multiple opportunities. (M)
  * I always have one or more alternatives in mind for solving a problem. (D)
  * I like to integrate new and powerful libraries also in early versions. (D)
@@ -60,7 +79,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Well known and commonly used technologies are community proved stable. That is mostly less painfull than buggy beta versions of up-and-coming libraries. This is important for me to assure to pick the right technology or methodology (M)
  * The usage of too many different technologies or libraries lead to knowledge monopolies in a team. This is why I like to keep it clearly arranged. (M)
  * I am always a bit skeptical about changes and new ideologies and verify it hardly from begin on until the time I personally feel safe. (M)
- * I avoid magic changes during runtime like Bytecode manipulation or aspect orientation but use clearly defined configuration/extension points. (D)
+ * I avoid magic changes during runtime like bytecode manipulation or aspect orientation but use clearly defined configuration/extension points. (D)
  * I consider structured logging, exception behavior and testing strategies during the design of software being aware that the software will be a running black box for operators. (D)
  * Together with the team I often define specific rules to establish a common base standard (e.g. code formatter, check style, etc.) (D)
  * I rather write a few lines of code more instead of using another library. (D/C)
