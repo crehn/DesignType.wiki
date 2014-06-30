@@ -12,9 +12,8 @@
  * (P) Can avoid complexity
 
 ### Disadvantages
- * Design only focused on current requirements, nothing foresighted
- * This **(what means this?)** may lead to a higher cost at the end
- * Design changes often with new requirements
+ * Design only focused on current requirements, nothing foresighted. This means new requirements often require design changes.
+ * Less foresighted designs may lead to effortsome changes (higher cost in the long run)
  * Less personal challenges.
  * Simplicity needs time
 
