@@ -28,7 +28,15 @@ Legend: M = Mindset; D = Design; C = Code(style)
 
 ## Abstract
 
-
+ * An object contains all state and functionality it also contains in the real world to remain original. Knowing the real world model helps me finding the related functionality very quickly. (M)
+ * For me "good abstraction" means encapsulating internal state and functionality from external behavior to get a clear and decoupled structure. (M)
+ * Todo: add 1 M
+ * Normally I can omit pure technical motivated classes like Helper, Manager or similar. Refactorings are motivated by changes in the model instead of technical motivated ones. (D)
+ * An interface shouldn't expose the inner workings of a module. You also do not know how a clock internally works. (D)
+ * My classes and methods are understandable on its own. This means you normally do not have to know the rest of the system. If that's not the case, a suitable abstraction is missing. (D/C)
+ * Modeling the real world also means to use real world names and terms in code. (C)
+ * Inheritance is a good choice to depict real world dependencies in my code. (C)
+ * I use access modifiers (private, protected, public) consciously to expose only mandatory needed state or behavior. (C)
 
 ## Concrete
 
