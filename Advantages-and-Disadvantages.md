@@ -29,7 +29,7 @@
 
 ### Disadvantages
  * Especially at the beginning powerful solutions take quite some time to implement
- * Higher complexity results in more implementation faults
+ * Flexibility and generality often results in higher complexity with the risk of more implementation faults
  * Code is not always easy to understand 
  * Maintenance costs time especially for less experienced developers
  * Code maybe solves more problems as needed
@@ -81,16 +81,15 @@
 ### Advantages
  * Code is structured symmetrically and has a natural balance
  * (P) Are familiar with several developing techniques and often know many languages
- * (P) Always know weaknesses of the code and non satisfied non-functional aspects
+ * (P) Always know not satisfied non-functional requirements and other weaknesses of the code 
  * (P) Focus not only on functional code but also on several aspects like logging, exception handling, defensive programming, test strategy, etc.
 
 ### Disadvantages
  * Achieving code perfection costs much time because coding is only one aspect that has to be considered
- * (P) Applying several developing techniques or language features can lead to complexity.
+ * Striving for completeness may lead to complexity.
  * (P) There is a risk of losing focus of the real goal if it is not a technical one
  * (P) Often blind for business needs
  * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions
-
 
 #  Technologic vs. Robust
 
@@ -98,7 +97,7 @@
 
 ### Advantages
  * Code is kept up to date and improved continuously
- * There is a chance of empowering business by new technologies.
+ * (P) There is a chance of evolving systems or the way of thinking to the next level.
  * (P) Have a broad overview of technologies and methodologies
  * (P) Are very creative in finding solutions
  * (P) Like reading foreign code
@@ -108,6 +107,7 @@
  * There is a risk of riding the wrong horse which makes further changes necessary
  * Maintenance tasks like frequent version updates take time
  * Code tends to become less symmetric and consistent because new technologies or styles are introduced
+ * (P) Applying several developing techniques, libraries, frameworks or language features can lead to complexity.
  * (P) Tend to waste time by playing around with new stuff
  * (P) There is a risk of losing focus of the real goal
  * (P) Can become unsatisfied if there are too many restrictions
