@@ -89,7 +89,8 @@
  * Striving for completeness may lead to complexity.
  * (P) There is a risk of losing focus of the real goal if it is not a technical one
  * (P) Often blind for business needs
- * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions
+ * (P) Depending on other team members there is a risk of unsolvable design conflicts that can lead to religious discussions 
+ * Achtung: Kopfmonopole möglich je nach Kombi.
 
 #  Technologic vs. Robust
 
