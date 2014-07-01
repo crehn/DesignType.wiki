@@ -42,20 +42,29 @@
 
 ### Advantages
  * Well structured solutions
+ * Produce reusable and self-containing modules
  * (P) Have an overview of the whole system
+ * (P) Take care of and are familiar with conceptual work
  * (P) See indirect consequences of changes and decisions
 
 ### Disadvantages
+ * Finding the right abstraction takes time
+ * (P) Tend to overengineer or to complicate software
  * (P) Tend to loose the focus on the concrete requirements
 
 ## Concrete
 
 ### Advantages
+ * Develop and deliver incrementally
+ * Keep software technically flexible and extensible
  * (P) Are good at refactoring code
  * (P) Can work on code they don't understand completely
+ * (P) Typically very familiar with many technical mechanisms and methodologies
 
 ### Disadvantages
+ * Often need refactorings to adjust non considered requirements or to close conceptual missings which both needs time
  * (P) Tend to loose sight of the big picture
+ * (P) Tend to loose business focus by focussing on technical details
 
 #  Pragmatic vs. Idealistic
 
