@@ -14,8 +14,8 @@
  * TdA/IE (+)
  * IH/E (+)
  * DIP (+)
- * LC (+)
- * ML (+)
+ * LC (+) - why not HC as well?
+ * ML (+) - I do not see it here!
  * MP (+)
  * KISS (-)
  * RoE (-)
@@ -71,10 +71,22 @@
 
 ## Technologic
  * ... no original principles ...
+ * I see absence of:
+ * UP (-)
+ * GP (-)
+ * MP (-)
+ * ML (-)
+ * KISS (-)
+ * MIMC (-)
+ * PLS (--)
+ * and maybe an attendance of:
+ * ECV (+)
+ * TdA/IE (+)
+ * DRY (+)
 
 ## Robust
  * ML (+)
  * EUHM (+)
  * UP (+)
  * IH/E (+)
- * KISS (-)
+ * KISS (-) - I would say: +/- minus for complicating code by robustness needs e.g. logging, exception handling BUT plus for keeping it so simple that bugs can be found easily
