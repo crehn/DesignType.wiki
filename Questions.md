@@ -47,16 +47,14 @@ Legend: M = Mindset; D = Design; C = Code(style)
 #  Pragmatic vs. Idealistic
 
 ## Pragmatic
+ * Software is an instrument to achieve a certain goal e.g. satisfy business needs, automate processes, etc. (M)
+ * An 80% solution now is often better than a 100% solution next month. (M)
 
- * For me Software is an instrument to achieve arbitrary goals e.g. satisfy business needs, automate processes. Focusing the goal offers multiple ways to achieve it. (M)
- * External influences like being faster than competitors are often more important to consider then the art of coding. (M)
- * Only necessary things have to be implemented. Technical completeness and symmetry are not that valuable for me. (M)
- * Software Design can evolve step by step or incrementally. For me long time conception is often a waste of time. (D)
- * I often avoid higher levels of abstraction or many iterations of refactorings. (D/C)
- * I pefer to use less but proven development features or methodologies. (C)
- * Sometimes I omit specific time wasting parts like unit tests, a consistent exception handling or (inline) documentation. (C)
- * I use code snippets found somewhere to boost development time and also like to have collection of helpful code snippets up one's sleeve. (C)
- * Because I am flexible in which coding style to use I also adapt fast by investigating and extending software of others. (C)
+ * Only necessary things have to be implemented. Technical completeness and symmetry have no value on their own. (D)
+ * You don't need fancy frameworks, programming language features and complicated structures to fulfill a task. (D)
+
+ * Sometimes it is necessary to omit certain time consuming tasks like unit tests, consistent exception handling or documentation. (C)
+ * I don't have to understand all the code I find in the Internet. If it works, it's good and it makes me more efficient. (C)
 
 ## Idealistic
 
