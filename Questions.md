@@ -29,22 +29,20 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Establish architectural constraints and check them. Software should be cleanly structured. (M)
 
  * Each class should represent a real-world concept. (D)
- * Also have classes for "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress`. (D)
+ * When you document software, explain the concepts, layers and dependencies. (D)
 
+ * Also have classes for "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress`. (C)
  * When you refactor, always keep in mind the big picture. Every functionality has it's place, every layer it's purpose. (C)
- * Each class, each method and each line of code should be understandable on it's own, i.e. without knowing the rest of the system. If that's not the case, a suitable abstraction is missing. (C)
 
 ## Concrete
+ * Programming is about writing code, not about drawing pictures. (M)
+ * Coding is the repetition of writing code and extracting redundancy. (M)
 
- * Too much conceptual engineering is a waste of time. Requirement changes happen so often that I think it is better to start small and add new features on demand consciously knowing that refactorings are an essential part of evolving the software. (M)
- * In moste cases for me system or technical circumstances wherein the software is running (e.g. app/web server, network protocols, etc.) form the technical structure. (M)
- * Functionality is grouped by technical reasons. Understanding the technical model enables me understanding the whole software. (M)
- * Technical utilities like Builder, Helper and Manager classes support me organizing the functional structure of my software. (D/C)
- * I use interfaces very often to facilitate technical flexibility. (D)
- * Refactorings often have a technical background and I do it continuously during coding to avoid redundancy code or bad code design. (D/C)
- * When I develop new software I normally start with creating a technical working state first and adding the business relevant details afterwards. (D/C)
- * I love to apply commonly known and practice proven technical patterns like typical language features, design patterns or other best practices (it forms my way of coding). (C)
- * You can read good code from top to bottom. And this is for me a good way of understanding it. (C)
+ * It is more important for the implementation to be simple than for the interface. (D)
+ * When you document software, explain the classes and methods. (D)
+
+ * The best way to understand software is to read the code. (C)
+ * You can refactor code without completely understanding it. (C)
 
 #  Pragmatic vs. Idealistic
 
