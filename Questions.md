@@ -25,16 +25,14 @@ Legend: M = Mindset; D = Design; C = Code(style)
 # Abstract vs. Concrete
 
 ## Abstract
+ * Don't look at the code with a magnifying glass. Rather think in terms of abstractions, concepts and models. (M)
+ * Establish architectural constraints and check them. Software should be cleanly structured. (M)
 
- * An object contains all state and functionality it also contains in the real world to remain original. Knowing the real world model helps me finding the related functionality very quickly. (M)
- * For me "good abstraction" means encapsulating internal state and functionality from external behavior to get a clear and decoupled structure. (M)
- * Starting conceptually with a bird's eye view helps me designing a system top down or in other words from an abstract level to technical details. (M)
- * Normally I can omit pure technical motivated classes like Helper, Manager or similar. Refactorings are motivated by changes in the model instead of technical motivated ones. (D)
- * An interface shouldn't expose the inner workings of a module. You also do not know how a clock internally works. (D)
- * My classes and methods are understandable on its own. This means you normally do not have to know the rest of the system. If that's not the case, a suitable abstraction is missing. (D/C)
- * Modeling the real world also means to use real world names and terms in code. (C)
- * Inheritance is a good choice to depict real world dependencies in my code. (C)
- * I use access modifiers (private, protected, public) consciously to expose only mandatory needed state or behavior. (C)
+ * Each class should represent a real-world concept. (D)
+ * Also have classes for "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress`. (D)
+
+ * When you refactor, always keep in mind the big picture. Every functionality has it's place, every layer it's purpose. (C)
+ * Each class, each method and each line of code should be understandable on it's own, i.e. without knowing the rest of the system. If that's not the case, a suitable abstraction is missing. (C)
 
 ## Concrete
 
