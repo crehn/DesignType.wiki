@@ -4,7 +4,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
 
 ## Simple
  * Software should be simple in order to be fast to write, maintainable, and low on bugs. (M)
- * Avoid dependencies, libraries and complex language features (inheritance, generics, ...) that do not have a substantial advantage. (M)
+ * Avoid dependencies, libraries and complex language features that do not have a substantial advantage. (M)
 
  * Don't implement features/flexibility/configurability unless there is a good reason to do so. (D)
  * A class/method is good when it's small. Large units/modules are a smell. (D)
@@ -13,15 +13,14 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Good code needs almost no documentation. (C)
 
 ## Powerful
- * Software is more powerful when it is configurable during runtime so I do not have to change code continuously. (M)
- * Source Code should be flexible that I am able to solve not only one problem but a group of related or slightly different problems. (M)
- * Powerful software enables me to offer extensibility that everybody is able to customize my software to his needs. (M)
- * Investing a bit more time to solve a problem in a generic way enables me to build reusable code I can use anywhere. (D)
- * If there is a library or framework, use it. Don't reinvent the wheel. Building powerful software also means to use powerful building blocks. (D)
- * Performance, scalability, changeability, portability, etc. has to be considered before and during implementation and accompanies me all day. (D)
- * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, annotations, etc. are powerful instruments I am not afraid for and like to use. (C)
- * I like extremely configurable software like code generators, DSL or build profiles. (C)
- * I use context objects or similar to extract necessary information I can use to distinguish several cases inside my code. This is also a good practice to keep my interfaces stable and my code prepared for changes in future. (D/C)
+ * Investing a bit more time to solve a problem in a generic way, saves time in the long run. (M)
+ * Extensibility, Performance, scalability, changeability, portability, etc. has to be considered before and during implementation. (M)
+
+ * Make your software extensible, flexible and configurable at runtime so you don't have to change your code continuously. (D)
+ * Avoid tight coupling to external systems and services. Use an abstraction layer to do so. (D)
+
+ * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, annotations, etc. are powerful instruments I am not afraid to use. (C)
+ * Code generators, DSLs, build profiles and configurable libraries are help solving many problems at once. (C)
 
 # Abstract vs. Concrete
 
