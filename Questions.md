@@ -81,15 +81,11 @@ Legend: M = Mindset; D = Design; C = Code(style)
 
 
 ## Robust
+ * Never change a running system. (M)
+ * Strive towards standardization: Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc. (M)
 
- * Well known and commonly used technologies are community proved stable. That is mostly less painfull than buggy beta versions of up-and-coming libraries. This is important for me to assure to pick the right technology or methodology (M)
- * The usage of too many different technologies or libraries lead to knowledge monopolies in a team. This is why I like to keep it clearly arranged. (M)
- * I am always a bit skeptical about changes and new ideologies and verify it hardly from begin on until the time I personally feel safe. (M)
- * I avoid magic changes during runtime like bytecode manipulation or aspect orientation but use clearly defined configuration/extension points. (D)
- * I consider structured logging, exception behavior and testing strategies during the design of software being aware that the software will be a running black box for operators. (D)
- * Together with the team I often define specific rules to establish a common base standard (e.g. code formatter, check style, etc.) (D)
- * I rather write a few lines of code more instead of using another library. (D/C)
- * In my code I verify parameters from outside as well as different system behaviors during runtime that can affect my software. This is to protect source code from malicious input and to minimize root cause analysis up front. (D/C)
- * I often use inline comments and documentation to avoid forgetting the details or the context of the design decision. (C)
+ * Use stable technology which stood the test of time. Buggy libraries are annoying and new technologies are often justed hyped. (D)
+ * Better write a few more lines of code instead of adding a dependency to a new library. (D)
 
-
+ * Always check the validity of the parameters you get. (C)
+ * Avoid code magic like bytecode manipulation, reflection, aspect orientation, etc. (C)
