@@ -70,16 +70,14 @@ Legend: M = Mindset; D = Design; C = Code(style)
 #  Technologic vs. Robust
 
 ## Technologic
+ * Technology evolves. We should, too. (M)
+ * Move fast and don't fear breaking things. (M)
 
- * I am close to the pulse of time to get to know the new and fancy things that maybe offer such worthwhile advantages like making legacy systems/software obsolete. (M)
- * New concepts and functionalities always offer new opportunities I can use to be better, faster or smarter than others. (M)
- * My experience embraces a broad bandwidth of technologies (maybe not to detailed) where especially the combination offers multiple opportunities. (M)
- * I always have one or more alternatives in mind for solving a problem. (D)
- * I like to integrate new and powerful libraries also in early versions. (D)
- * I am getting bored quickly by usage of typical patterns and I sometimes break them just to demonstrate that there are alternative ways. This is also a good way to open the mind of others (D).
- * I have no problem with adapting very fast to foreign software and foreign coding styles and often change my own one depending on current circumstances/personal feelings.(C)
- * I like to develop code that optimal combines several approaches. (C)
- * Code does not have to be symmetric at all. It is absolutely enough having the functionality symmetric I currently implement. (C)
+ * Upgrading technology regularly is easy as it's always a small step. Waiting for too long creates huge unnecessary efforts. (D)
+ * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to look left and right. (D)
+
+ * Also a coding style can evolve. Change is good and there is no shame in learning. (C)
+ * Programming language constructs like Generics, Annotations, Lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
 
 
 ## Robust
