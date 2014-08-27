@@ -57,16 +57,14 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * I don't have to understand all the code I find in the Internet. If it works, it's good and it makes me more efficient. (C)
 
 ## Idealistic
+ * Bad quality will kill you in the long run. (M)
+ * Each piece of functionality has it's place where it belongs to. It should be implemented exactly there. (M)
 
- * I do things right not only 80 percent because absence of necessary details lead to high maintenance efforts. (M)
- * I like to have a well structured plan or concept instead of an evolutionary manner. (M)
- * When I join discussions about the right technical way I argue vehemently for my position knowing there is exactly one perfectly fitting solution. (M)
- * I often use language features or design patterns exactly like they are really intended. I don't like misuse of programming language constructs, frameworks, patterns or concepts. (e.g. don't say REST when it's actually not). (D)
- * I develop in an creative way using a variety of many technical features. (D)
- * For me code duplications are an indicator for a bad programming style. (D/C)
- * I take time to think about the right names of variables, methods and classes. (C)
- * For me code is good, when it's symmetric and follows a clear structure. Classes should have all expected methods (e.g. don't implement a class for complex numbers which can add but not subtract). (C)
- * There is also a cognizable symmetry in combination of several language features like Generics combined with Annotations. (C)
+ * Don't misuse programming language constructs. Don't misuse frameworks, patterns and concepts. Don't say REST when it's actually not. (D)
+ * Symmetry is a sign of a good design. (D)
+
+ * Avoid duplication. Period. (C)
+ * If in doubt, invest two more minutes for finding a good identifier. If there is no good identifier, that's a sign that the abstraction is wrong. (C)
 
 
 #  Technologic vs. Robust
