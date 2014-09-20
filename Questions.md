@@ -14,13 +14,13 @@ Legend: M = Mindset; D = Design; C = Code(style)
 
 ## Powerful
  * Investing a bit more time to solve a problem in a generic way, saves time in the long run. (M)
- * Extensibility, Performance, scalability, changeability, portability, etc. has to be considered before and during implementation. (M)
+ * Extensibility, Performance, scalability, changeability, portability, etc. have to be considered before and during implementation. (M)
 
  * Make your software extensible, flexible and configurable at runtime so you don't have to change your code continuously. (D)
  * Avoid tight coupling to external systems and services. Use an abstraction layer to do so. (D)
 
  * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, annotations, etc. are powerful instruments I am not afraid to use. (C)
- * Code generators, DSLs, build profiles and configurable libraries are help solving many problems at once. (C)
+ * Code generators, DSLs, build profiles and configurable libraries help solving many problems at once. (C)
 
 # Abstract vs. Concrete
 
