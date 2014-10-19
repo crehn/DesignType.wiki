@@ -73,19 +73,19 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Technology evolves. We should, too. (M)
  * Move fast and don't fear breaking things. (M)
 
- * Upgrading technology regularly is easy as it's always a small step. Waiting for too long creates huge unnecessary efforts. (D)
+ * Upgrading technology regularly is easy as it's always a small step. Waiting for too long makes upgrading hard and painful when it becomes unavoidable. (D)
  * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to look left and right. (D)
 
  * Also a coding style can evolve. Change is good and there is no shame in learning. (C)
- * Programming language constructs like Generics, Annotations, Lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
+ * Programming language constructs like generics, annotations, lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
 
 
 ## Robust
  * Never change a running system. (M)
  * Strive towards standardization: Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc. (M)
 
- * Use stable technology which stood the test of time. Buggy libraries are annoying and new technologies are often justed hyped. (D)
+ * Use stable technology which stood the test of time. Buggy libraries are annoying and new technologies are often just hyped. (D)
  * Better write a few more lines of code instead of adding a dependency to a new library. (D)
 
  * Always check the validity of the parameters you get. (C)
- * Avoid code magic like bytecode manipulation, reflection, aspect orientation, etc. (C)
+ * Avoid code magic like bytecode manipulation, reflection and aspect orientation. (C)
