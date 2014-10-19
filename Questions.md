@@ -38,7 +38,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Programming is about writing code, not about drawing pictures. (M)
  * Coding is the repetition of writing code and extracting redundancy. (M)
 
- * It is more important for the implementation to be simple than for the interface. (D)
+ * Software is like bushes or hedgerows. It naturally grows in several directions and needs to be trimmed every now and then. (D)
  * When you document software, explain the classes and methods. (D)
 
  * The best way to understand software is to read the code. (C)
