@@ -54,11 +54,11 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * You don't need fancy frameworks, programming language features and complicated structures to fulfill a task. (D)
 
  * Sometimes it is necessary to omit certain time consuming tasks like unit tests, consistent exception handling or documentation. (C)
- * I don't have to understand all the code I find in the Internet. If it works, it's good and it makes me more efficient. (C)
+ * You don't have to understand all the code you find on the Internet. If it works, it's good and it makes you more productive. (C)
 
 ## Idealistic
  * Bad quality will kill you in the long run. (M)
- * Each piece of functionality has it's place where it belongs to. It should be implemented exactly there. (M)
+ * Each piece of functionality has it's place where it belongs. It should be implemented exactly there. (M)
 
  * Don't misuse programming language constructs. Don't misuse frameworks, patterns and concepts. Don't say REST when it's actually not. (D)
  * Symmetry is a sign of a good design. (D)
