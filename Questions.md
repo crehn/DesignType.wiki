@@ -5,42 +5,34 @@ Legend: M = Mindset; D = Design; C = Code(style)
 ## Simple
  * Software should be simple in order to be fast to write, maintainable, and low on bugs. (M)
  * Avoid dependencies, libraries and complex language features that do not have a substantial advantage. (M)
-
- * Don't implement features/flexibility/configurability unless there is a good reason to do so. (D)
+ * Don't implement features/flexibility/configurability unless there is a good reason to do so. Remove "dead" code also. (D)
  * A class/method is good when it's small. Large units/modules are a smell. (D)
-
  * Simple brute-force solutions may be slow but will work in the first place. (C)
  * Good code needs almost no documentation. (C)
 
 ## Powerful
  * Investing a bit more time to solve a problem in a generic way, saves time in the long run. (M)
- * Extensibility, Performance, scalability, portability, etc. have to be considered before and during implementation. (M)
-
+ * Performance, scalability, portability, etc. have to be considered before and during implementation. (M)
  * Make your software extensible, flexible and configurable at runtime so you don't have to change your code continuously. (D)
- * Avoid tight coupling to external systems. Use an abstraction layer to do so. (D)
-
+ * Make yourself independant from external systems. Use an abstraction layer to do so. (D)
  * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, etc. are powerful instruments and a good developer should know how to use them. (C)
- * Code generators, DSLs, build profiles and configurable libraries help solving many problems at once. (C)
+ * Code generators, DSLs, build profiles and configurable libraries can lift you to a higher level of effectivness. (C)
 
 # Abstract vs. Concrete
 
 ## Abstract
  * Don't look at the code with a magnifying glass. Rather think in terms of abstractions, concepts and models. (M)
  * Establish architectural constraints and check them. Software should be cleanly structured. (M)
-
  * Each class should represent a real-world concept. (D)
- * When you document software, explain the concepts, layers and dependencies. (D)
-
- * Also have classes for "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress`. (C)
- * When you refactor, always keep in mind the big picture. Every functionality has it's place, every layer it's purpose. (C)
+ * To document software means to explain the concepts, layers and dependencies. (D)
+ * Also "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress` should be applied to a particular class. (C)
+ * Each change/refactoring has to keep the big picture in mind. Every functionality has it's place, every layer it's purpose. (C)
 
 ## Concrete
  * Programming is about writing code, not about drawing pictures. (M)
  * Coding is the repetition of writing code and extracting redundancy. (M)
-
  * Software is like bushes or hedgerows. It naturally grows in several directions and needs to be trimmed every now and then. (D)
- * When you document software, explain the classes and methods. (D)
-
+ * To document software means to explain the classes and methods. (D)
  * The best way to understand software is to read the code. (C)
  * You can refactor code without completely understanding it. (C)
 
@@ -49,22 +41,18 @@ Legend: M = Mindset; D = Design; C = Code(style)
 ## Pragmatic
  * Software is an instrument to achieve a certain goal e.g. satisfy business needs, automate processes, etc. (M)
  * An 80% solution now is often better than a 100% solution next month. (M)
-
  * Only necessary things have to be implemented. Technical completeness and symmetry have no value on their own. (D)
- * You don't need fancy frameworks, programming language features and complicated structures to fulfill a task. (D)
-
+ * Not every task needs a fancy framework or special programming language feature to be accomplished. (D)
  * Sometimes it is necessary to omit certain time consuming tasks like unit tests, consistent exception handling or documentation. (C)
- * You don't have to understand all the code you find on the Internet. If it works, it's good and it makes you more productive. (C)
+ * Code snippets independant from its source can be extremely helpful and boost development time. (C)
 
 ## Idealistic
  * Bad quality will kill you in the long run. (M)
  * Each piece of functionality has it's place where it belongs. It should be implemented exactly there. (M)
-
- * Don't misuse programming language constructs. Don't misuse frameworks, patterns and concepts. Don't say REST when it's actually not. (D)
- * Symmetry is a sign of a good design. (D)
-
- * Avoid duplication. Period. (C)
- * If in doubt, invest two more minutes for finding a good identifier. If there is no good identifier, that's a sign that the abstraction is wrong. (C)
+ * Don't misuse programming language constructs. Don't misuse frameworks, patterns and concepts (e.g. don't say REST when it's actually not). (D)
+ * Good design combines precise structure with symmetry. (D)
+ * Duplications are the root of all evil. Avoid it. (C)
+ * Good identifiers are important. If there is no good identifier it is a sign that the abstraction is wrong. (C)
 
 
 #  Technologic vs. Robust
@@ -72,20 +60,16 @@ Legend: M = Mindset; D = Design; C = Code(style)
 ## Technologic
  * Technology evolves. We should, too. (M)
  * Move fast and don't fear breaking things. (M)
-
  * Upgrading technology regularly is easy as it's always a small step. Waiting for too long makes upgrading hard and painful when it becomes unavoidable. (D)
- * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to look left and right. (D)
-
- * Also a coding style can evolve. Change is good and there is no shame in learning. (C)
- * Programming language constructs like generics, annotations, lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
+ * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to broaden your horizon. (D)
+ * It is absolutely normal that a coding style changes over time. My implementation of today contains experiences I did not had yesterday. (C)
+ * New programming language constructs like generics, annotations, lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
 
 
 ## Robust
  * Never change a running system. (M)
  * Strive towards standardization: Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc. (M)
-
  * Use stable technology which stood the test of time. Buggy libraries are annoying and new technologies are often just hyped. (D)
  * Better write a few more lines of code instead of adding a dependency to a new library. (D)
-
- * Always check the validity of the parameters you get. (C)
+ * Defensive programming is an essential part of writing code. (C)
  * Avoid code magic like bytecode manipulation, reflection and aspect orientation. (C)
