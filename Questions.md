@@ -14,9 +14,9 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Investing a bit more time to solve a problem in a generic way, saves time in the long run. (M)
  * Performance, scalability, portability, etc. have to be considered before and during implementation. (M)
  * Make your software extensible, flexible and configurable at runtime so you don't have to change your code continuously. (D)
- * Make yourself independant from external systems. Use an abstraction layer to do so. (D)
+ * Make yourself independent from external systems. Use an abstraction layer to do so. (D)
  * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, etc. are powerful instruments and a good developer should know how to use them. (C)
- * Code generators, DSLs, build profiles and configurable libraries can lift you to a higher level of effectivness. (C)
+ * Code generators, DSLs, build profiles and configurable libraries can lift you to a higher level of effectiveness. (C)
 
 # Abstract vs. Concrete
 
@@ -25,8 +25,8 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Establish architectural constraints and check them. Software should be cleanly structured. (M)
  * Each class should represent a real-world concept. (D)
  * To document software means to explain the concepts, layers and dependencies. (D)
- * Also "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress` should be applied to a particular class. (C)
- * Each change/refactoring has to keep the big picture in mind. Every functionality has it's place, every layer it's purpose. (C)
+ * Also "small" concepts like `Birthday`, `CustomerNumber`, and `EmailAddress` should be represented by a class. (C)
+ * Each change/refactoring has to be done with the big picture in mind. Every functionality has its place, every layer its purpose. (C)
 
 ## Concrete
  * Programming is about writing code, not about drawing pictures. (M)
@@ -44,15 +44,15 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Only necessary things have to be implemented. Technical completeness and symmetry have no value on their own. (D)
  * Not every task needs a fancy framework or special programming language feature to be accomplished. (D)
  * Sometimes it is necessary to omit certain time consuming tasks like unit tests, consistent exception handling or documentation. (C)
- * Code snippets independant from its source can be extremely helpful and boost development time. (C)
+ * It's not a shame to use code snippets you find on the Internet. They can be extremely helpful and boost development speed. (C)
 
 ## Idealistic
  * Bad quality will kill you in the long run. (M)
- * Each piece of functionality has it's place where it belongs. It should be implemented exactly there. (M)
+ * Each piece of functionality has its place where it belongs. It should be implemented exactly there. (M)
  * Don't misuse programming language constructs. Don't misuse frameworks, patterns and concepts (e.g. don't say REST when it's actually not). (D)
  * Good design combines precise structure with symmetry. (D)
- * Duplications are the root of all evil. Avoid it. (C)
- * Good identifiers are important. If there is no good identifier it is a sign that the abstraction is wrong. (C)
+ * Duplication is the root of all evil. Avoid it. (C)
+ * Good identifiers are important. If there is no good identifier, it is a sign that the abstraction is wrong. (C)
 
 
 #  Technologic vs. Robust
@@ -62,7 +62,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Move fast and don't fear breaking things. (M)
  * Upgrading technology regularly is easy as it's always a small step. Waiting for too long makes upgrading hard and painful when it becomes unavoidable. (D)
  * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to broaden your horizon. (D)
- * It is absolutely normal that a coding style changes over time. My implementation of today contains experiences I did not had yesterday. (C)
+ * It is absolutely normal that a coding style changes over time. This just reflects that developers are able to learn something new. (C)
  * New programming language constructs like generics, annotations, lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
 
 
