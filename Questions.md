@@ -15,7 +15,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Performance, scalability, portability, etc. have to be considered before and during implementation. (M)
  * Make your software extensible, flexible and configurable at runtime so you don't have to change your code continuously. (D)
  * Make yourself independent from external systems. Use an abstraction layer to do so. (D)
- * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, etc. are powerful instruments and a good developer should know how to use them. (C)
+ * Generics, exceptions, polymorphism, closures, operator overloading, aspect-orientation, reflection, etc. are powerful instruments that bring up a valuable benefit. (C)
  * Code generators, DSLs, build profiles and configurable libraries can lift you to a higher level of effectiveness. (C)
 
 # Abstract vs. Concrete
@@ -63,7 +63,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
  * Upgrading technology regularly is easy as it's always a small step. Waiting for too long makes upgrading hard and painful when it becomes unavoidable. (D)
  * Try out new frameworks, libraries, design strategies, and languages. Even if you won't use it in practice, it's good to broaden your horizon. (D)
  * It is absolutely normal that a coding style changes over time. This just reflects that developers are able to learn something new. (C)
- * New programming language constructs like generics, annotations, lambdas, etc. are there for a reason. Don't be afraid to use them. (C)
+ * New programming language constructs like generics, annotations, lambdas, etc. are there for a certain reason and should be used in this case. (C)
 
 
 ## Robust
