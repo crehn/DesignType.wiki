@@ -5,7 +5,7 @@ Legend: M = Mindset; D = Design; C = Code(style)
 ## Simple
  * Software should be simple in order to be fast to write, maintainable, and low on bugs. (M)
  * Avoid dependencies, libraries and complex language features that do not have a substantial advantage. (M)
- * Don't implement features/flexibility/configurability unless there is a good reason to do so. Remove "dead" code also. (D)
+ * Don't implement features/flexibility/configurability unless there is a good reason to do so. Also remove "dead" code. (D)
  * A class/method is good when it's small. Large units/modules are a smell. (D)
  * Simple brute-force solutions may be slow but will work in the first place. (C)
  * Good code needs almost no documentation. (C)
