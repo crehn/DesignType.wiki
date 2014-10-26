@@ -29,11 +29,12 @@ Irrelevant principles for dimension simple are (maybe also interesting to have a
 
 # Concrete
 
-Denken und Handeln in Code und übersetzen Anforderungen direkt in Komponenten, Klassen und Algorithmen. Verstehen Systeme, indem sie sich anschauen, wie diese programmiert wurden und finden schnell jede Auffälligkeit im Code. Haben in aller Regel ein breites Spektrum an Befehlen im Kopf und wissen wie man Algorithmen effizienter gestalten kann. Kommen mit unterschiedlichsten Code-Stilen zurecht und tun sich leicht darin Code zu refactoren. Können auch mit Code arbeiten, den sie nicht direkt verstehen, haben dann aber meist den Anspruch diesen verstehen zu können.
+The mindset of this dimension is to think and act in code. Requirements will be transformed immediately in components, classes and algorithms on the fly. Followers understand systems best by inspecting how it is implemented and find abnormalities extreme quickly. They normally have a wide spectrum of commands in mind and know how to improve algorithms for more efficiency. Furthermore they are familiar with several coding styles and easily refactor code even if it is from someone else. This ability can also be applied to code they do not understand whereat they claim to understand it at some time.
 
-Da ihr Code eher wächst als das er sich strukturiert entwickelt, werden oftmals strukturelle Grenzen verletzt. Ufert dies zu stark aus, können irgendwann großflächige Refactorings notwendig werden, um strukturell aufzuräumen. Auf Effizienz oder auf Geschwindigkeit optimierter Code ist oft deutlich komplexer und schwerer zu verstehen und kostet oftmals auch mehr Zeit diesen zu entwickeln, als er an Einsparung bringt. Der Fokus auf den Code führt oft dazu die eigentlichen wirtschaftlichen Ziele oder architekturellen Vorgaben aus den Augen zu verlieren.
-Typische, angewandte Prinzipien für die Dimension Simple sind: DRY, HC bzw. SRP, ECV bzw. OCP
-Nicht so relevante Prinzipien (die man sich mal anschauen sollte) für diese Dimension sind: MP, TdA/IE, PSU, LSP
+Their code grows naturally instead of being planned structurally and this is why structural borders are often violated. If this increases too much large-area refactorings will be the consequence. Besides this optimized code is often much more complex, hard to understand/maintain and often costs more time for implementation than it saves. Keeping all eyes on code often leads to lose focus on economical goals or architectural compliance.
+
+Typical applied principles for dimension simple are: DRY, HC bzw. SRP, ECV bzw. OCP
+Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it):  MP, TdA/IE, PSU, LSP
 
 # Pragmatic
 
