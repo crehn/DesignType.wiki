@@ -1,10 +1,11 @@
 # Simple
 
-Einfach, dadurch besser verständlich, weniger Bugs, schneller reinkommen und verstehen/Fehler finden, nur das umsetzen was wirklich gefordert ist, keine Schleifchen, Komplexität beherrschen durch runterbrechen und vereinfachen, vermeiden von unnötigen Risiken wie z.B. zusätzlich notwendiges Wissen für komplexen Code oder zusätzliche Frameworks, explizite Anwendungsfälle, die jeder versteht statt notwendiges implizites Wissen oder schwerer verständliche Abstraktionen. Terminologie von Klassen, Methoden und Variablen ist meist gut verständlich, um Lesbarkeit und Verständlichkeit zu gewährleisten. Tiefe Vererbungshierarchien werden oft vermieden.
+The main idea is keeping everything simple. Simple means to implement only necessary and requested things and to avoid any ornaments. Simple code is easier to read, better to maintain and often contains less bugs. Typical followers know about the power of simplicity. They handle complexity by splitting it up and easing it as long as it results in simple parts. Simple also prevents for several risks like necessary knowledge about complex code or additional frameworks or libraries. Followers typically implement explicitly instead of ways where you need implicit knowledge or where you have to analyze difficult to understand abstractions. Normally terminology of classes, methods or variables is easy to understand and deep inheritance hierarchies will be avoided.
 
-Keine vorausschauenden Dinge zu berücksichtigen kann zu vielen Änderungen führen, was vor allem bei stabilen Teilen wie Schnittstellen oder im Systemdesign zu aufwändigen Refactorings führen kann. Lösungen sind oft an einen bestimmten UseCase gekoppelt und nicht unbedingt wiederverwendbar. Bindungen an Fremdsysteme oder an Libraries können zu eng sein, da zusätzliche Abstraktionsschichten nicht unbedingt einfach sind. Simple bedeutet nicht für jeden das Gleiche, was unter Typen mit Simpler Attitude zu Verständnisproblemen führen kann. Komplexe Sachverhalte einfach zu gestalten benötigt deutlich mehr Zeit. Manche fühlen sich unterfordert, es fehlt die Herausforderung.
-Typische, angewandte Prinzipien für die Dimension Simple sind: KISS, MIMC, YAGNI, RoE, PLS
-Nicht so relevante Prinzipien (die man sich mal anschauen sollte) für diese Dimension sind: GP
+On the other hand the design contains nothing foresighted which often leads to many changes. Especially changes at elements that should have a stable characteristic like interfaces often head in expensive refactoring. Implementing things explicitly means that it is tight to a specific case and cannot being reused. Also bindings to libraries or to external systems are often coupled to tight because additional abstraction layers for decoupling are not really simple. Another problem is misunderstanding what simple really means because follower does not always have the same opinion on this topic. At least simple also takes quite some time for easing complexity.
+
+Typical applied principles for dimension simple are: KISS, MIMC, YAGNI, RoE, PLS
+Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it): GP
 
 # Powerful
 
