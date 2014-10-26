@@ -9,11 +9,14 @@ Irrelevant principles for dimension simple are (maybe also interesting to have a
 
 # Powerful
 
-Mächtige oft verallgemeinerte Lösungen, die man auf verschiedende Anwendungsfälle anwenden kann, indem man diese entsprechend customized. Flexibilität und Erweiterbarkeit ist oft Bestandteil des Designs und zielt auf möglichst wenig Änderungen im Code ab. Durch viele vorausschauend umgesetzte Bestandteile bleiben Schnittstellen und Strukturen des Designs lange stabil (was seinen Preis in der Entwicklungszeit hat). Ein Motivator ist oft durch wenig Änderungen z.B. in der Konfiguration das Laufzeitverhalten beeinflussen zu können. Speziell kreative Vertretern diese Dimension haben parallel viele tolle Ideen von zusätzlichen Features im Kopf. Einfache Lösungen sind meist zu simple, die Beherrschbarkeit von Komplexität ist oftmals ein weiterer Motivator.
+The main idea ist to create powerful and generalized solutions that can be applied for several use cases by just customizing it. Followers typically include flexibility and extensibility naturally into software design. One motivation can be manipulating runtime behavior with less or no changes in code just by configuration. Foresighted elements keep interfaces and structure stable. Especially creative followers have many awesome ideas in parallel for additional features in mind. Simple solutions are often too simple dominating complexity is often another big motivation for followers.
+
+On the other hand powerful solutions take much time especially for initial creation. There is also a risk that followers loose the origin target by focusing on functionality. Source code is not easy to understand caused by the level of complexity for example by using several abstraction levels. Bugs are also not obvious to find and therefore a debugger is frequently necessary. For followers of other dimensions it is often hard to understand the concepts or to takeover code. This can lead to displeasing situations where those feel mistreated or unable.
 
 Auf der anderen Seite kosten mächtige Lösungen meist viel Zeit, um initial erstellt zu werden. Durch Fokussierung auf die Funktionalität besteht auch die Gefahr, dass eigentliche Ziel aus den Augen zu verlieren. Durch die Komplexität, beispielsweise bei Verwendung verschiedener Abstraktionsstufen, ist der Quellcode meist schwer verständlich. Speziell Kollegen aus anderen Dimensionen haben es oft schwer sich ein zu denken oder Code zu übernehmen, was ggf. in unangenehmen Situation mündet, dass diese von oben herab behandelt werden oder sich unfähig fühlen. Fehler sind ebenfalls schwerer zu finden und benötigen oft einen Debugger. 
-Typische, angewandte Prinzipien für die Dimension Simple sind: GP, ECV, IH/E, DIP, LC
-Nicht so relevante Prinzipien (die man sich mal anschauen sollte) für diese Dimension sind: KISS, YAGNI, RoE
+
+Typical applied principles for dimension simple are: GP, ECV, IH/E, DIP, LC
+Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it): KISS, YAGNI, RoE
 
 # Abstract
 
