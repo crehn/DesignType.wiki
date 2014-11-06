@@ -5,7 +5,7 @@ The main idea is keeping everything simple. Simple means to implement only neces
 On the other hand the design contains nothing foresighted which often leads to many changes. Especially changes at elements that should have a stable characteristic like interfaces often head in expensive refactoring. Implementing things explicitly means that it is tight to a specific case and cannot being reused. Also bindings to libraries or to external systems are often coupled to tight because additional abstraction layers for decoupling are not really simple. Another problem is misunderstanding what simple really means because follower does not always have the same opinion on this topic. At least simple also takes quite some time for easing complexity.
 
 Typical applied principles for dimension simple are: KISS, MIMC, YAGNI, RoE, PLS
-Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it): GP
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): GP
 
 # Powerful
 
@@ -13,10 +13,8 @@ The main idea ist to create powerful and generalized solutions that can be appli
 
 On the other hand powerful solutions take much time especially for initial creation. There is also a risk that followers loose the origin target by focusing on functionality. Source code is not easy to understand caused by the level of complexity for example by using several abstraction levels. Bugs are also not obvious to find and therefore a debugger is frequently necessary. For followers of other dimensions it is often hard to understand the concepts or to takeover code. This can lead to displeasing situations where those feel mistreated or unable.
 
-Auf der anderen Seite kosten mächtige Lösungen meist viel Zeit, um initial erstellt zu werden. Durch Fokussierung auf die Funktionalität besteht auch die Gefahr, dass eigentliche Ziel aus den Augen zu verlieren. Durch die Komplexität, beispielsweise bei Verwendung verschiedener Abstraktionsstufen, ist der Quellcode meist schwer verständlich. Speziell Kollegen aus anderen Dimensionen haben es oft schwer sich ein zu denken oder Code zu übernehmen, was ggf. in unangenehmen Situation mündet, dass diese von oben herab behandelt werden oder sich unfähig fühlen. Fehler sind ebenfalls schwerer zu finden und benötigen oft einen Debugger. 
-
-Typical applied principles for dimension simple are: GP, ECV, IH/E, DIP, LC
-Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it): KISS, YAGNI, RoE
+Typical applied principles for dimension powerful are: GP, ECV, IH/E, DIP, LC
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): KISS, YAGNI, RoE
 
 # Abstract
 
@@ -24,8 +22,8 @@ The mindset of this dimension leads clearly to an overall structure and focus on
 
 An approach that starts with conception trying to find the right abstractions and structures takes quite some time. Compliance of structure over time costs additional time. If followers are too far from reality they tend to build over engineered systems with too much complexity in it. There is also a risk that solutions differ too much from the origin requirements caused by focusing too much on architecture instead of customer wishes. For several technical circumstances the transformation of a real world model into a technical one can lead to conflicts in structure.
 
-Typical applied principles for dimension simple are: TdA/IE, PSU, PLS, HC, LSP, IH/E, SLA, MP
-Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it): KISS, YAGNI
+Typical applied principles for dimension abstract are: TdA/IE, PSU, PLS, HC, LSP, IH/E, SLA, MP
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): KISS, YAGNI
 
 # Concrete
 
@@ -33,8 +31,8 @@ The mindset of this dimension is to think and act in code. Requirements will be 
 
 Their code grows naturally instead of being planned structurally and this is why structural borders are often violated. If this increases too much large-area refactorings will be the consequence. Besides this optimized code is often much more complex, hard to understand/maintain and often costs more time for implementation than it saves. Keeping all eyes on code often leads to lose focus on economical goals or architectural compliance.
 
-Typical applied principles for dimension simple are: DRY, HC bzw. SRP, ECV bzw. OCP
-Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it):  MP, TdA/IE, PSU, LSP
+Typical applied principles for dimension concrete are: DRY, HC bzw. SRP, ECV bzw. OCP
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it):  MP, TdA/IE, PSU, LSP
 
 # Pragmatic
 
@@ -42,16 +40,17 @@ The main motivation of this dimension is to fulfill requested requirements as so
 
 Downside of this dimension is that followers accept incompleteness. This means for example that quality, structure, symmetry or anything else can be affected negatively.  Shortcomings in structure can violate the architecture; shortcomings in symmetry can lead to uncertain terminology and for this to less understandable Code. Shortcomings in code style normally leads to less maintainable code, etc. Besides this usage of code snippets can contain risks especially if its contents have not been understood totally or mandatory context knowledge is missing. The lack of detailed knowledge can also lead to onions by adding layers surround existing code instead of refactoring the design. Often used copy and paste parts can raise one bug several times. All in all sustainability is often sacrificed for quick results.
 
-Typical applied principles for dimension simple are: YAGNI, RoE, KISS, MIMC
-Irrelevant principles for dimension simple are (maybe also interesting to have an eye on it):  UP, GP, MP, LSP, IH/E, DIP, LC, HC, TdA/IE, EUHM, IAP
+Typical applied principles for dimension pragmatic are: YAGNI, RoE, KISS, MIMC
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): UP, GP, MP, LSP, IH/E, DIP, LC, HC, TdA/IE, EUHM, IAP
 
 # Idealistic
 
-Wenn man etwas macht dann richtig oder gar nicht. Nachhaltigkeit ist ein wichtiger Aspekt, der sich immer spätestens mittel-/langfristig auszahlt. Ist etwas sauber konzipiert und implementiert und alles am richtigen Ort spart man sich viel Zeit und Ärger, als wenn man ständig korrigieren muss und ggf. dafür auch noch andere benötigt, zu denen man bereits Abhängigkeiten aufgebaut hat. Zur ganzheitlichen Betrachtung gehören auch NFRs, weswegen Lösungen dieser Dimension meist auch darauf gut vorbereitet sind. Des Weiteren werden noch viele andere Aspekte von Beginn an in die Überlegungen mit einbezogen. Dazu gehören unter anderem: logging, exception handling, security, defensive programming, test strategy, etc. Symmetrischer Code und gut verständliche Terminologie führen zu einer besseren Verständlichkeit und damit auch zu einer besseren Wartbarkeit. Etwas idealistisch zu tun bedeutet es genauer und intensiver zu tun, was sich positiv auf die Verstärkung von positiven Aspekten auswirkt.
+The main motivation of this dimension is doing it right or let it be. Sustainability is a very important aspect that pays back at the latest in the long term. Is everything at the right placed and implemented correctly there will be less disappointment and less effort instead of continous changes. Everything also implies to consider non functional requirements as well which leads to well prepared solutions. Several other aspects like logging, exception handling, security, defensive programming, test strategy, etc. will be also considered from begin on. Symmetrie in code and well understandable terms lead to a better understandability and maintainability. Beeing idealistic means doing things more precisely and intensive which boosts other positive aspects of this species.
 
-Andererseits kann das Verstärken von negativen Aspekten dazu führen, dass es dadurch deutlich schlimmer wird. Ein gewisses Maß an Perfektion zu Erreichen kostet generell viel Aufwand und ist nicht mit jeder Projektsituation vereinbar. Auch das Ziel eine korrekte Vollständigkeit zu erreichen kann sich negativ in Form von unnötiger Komplexität manifestieren. Es besteht durchaus die Gefahr, dass für die Nachhaltigkeit oder die Perfektion die eigentlichen Anforderungen oder Ziele aus den Augen verloren werden. Wirtschaftliche Aspekte kommen meist gar nicht in der eigenen Betrachtung vor. Ein gewisser Hang zur Übertreibung ist vorhanden. Speziell in Abstimmungen kann diese Einstellung dazu führen, dass man nicht weiterkommt oder, dass es in religiösen Diskussionen endet.
-Typische, angewandte Prinzipien für die Dimension Simple sind: UP, PSU, DRY, IH/E, furthermore being idealistic adds even more weight on the principles you favor because of the other dimensions
-Nicht so relevante Prinzipien (die man sich mal anschauen sollte) für diese Dimension sind: KISS, MIMC
+Downside of this dimension is that boosting works in two ways. Negative aspects will be boosted also and can worsen everything. To achieve a certain degree of perfection costs much effort and is not fitting to each situation. A typical goal like reaching completeness often ends in unnecessary complexity. There is a risk of loosing focus on real requirements or real goals by striving towards sustainability and perfection. Economical aspects will be often omitted. Followers can also tend to hyperbolism and this attitude may end up in religious discussions or in ones without an outcome.
+
+Typical applied principles for dimension idealistic are: UP, PSU, DRY, IH/E, furthermore being idealistic adds even more weight on the principles you favor because of the other dimensions
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): KISS, MIMC
 
 # Technologic
 
