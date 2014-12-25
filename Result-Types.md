@@ -1,0 +1,357 @@
+## SAPT: The Technician
+
+Attributes
+* Simple, Abstract, Pragmatic, Technologic
+Description
+* 
+Your designs are
+* 
+Programming is
+* A technical task
+Principles you probably like
+* KISS, MIMC, RoE 
+Principles you rather disregard
+* UP 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SAPR: The Construction Manager
+Attributes
+* Simple, Abstract, Pragmatic, Robust
+Description
+* Software development is like a construction site. Don't make things more complicated than they are, think ahead and plan in a reasonable manner, but get things done. 
+Your designs are
+* Reasonably planned but a bit conservative
+Programming is
+* Like managing a construction site. Something has to be built.
+Principles you probably like
+* KISS, MIMC, RoE LC, HC 
+Principles you rather disregard
+* GP, PSU, TdA/IE 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SAIT: The Author
+Attributes
+* Simple, Abstract, Idealistic, Technologic
+Description
+* 
+Your designs are
+* 
+Programming is
+* Like writing a book: a mixture of planning and creativity
+Principles you probably like
+* KISS, MP, PSU, TdA/IE 
+Principles you rather disregard
+* 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SAIR: The Director or The Professor
+Attributes
+* Simple, Abstract, Idealistic, Robust
+Description
+* 
+Your designs are
+* 
+Programming is
+* A serious business
+Principles you probably like
+* KISS, MIMC, ML, MP, IH/E, PSU, UP, TdA/IE 
+Principles you rather disregard
+* GP
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SCPT: The Craftsman
+Attributes
+* Simple, Concrete, Pragmatic, Technologic
+Description
+* Software development is a craft and you want to master it.
+Your designs are
+* 
+Programming is
+* A craft
+Principles you probably like
+* KISS, RoE DRY, EUHM
+Principles you rather disregard
+* MP, PSU, ML, IH/E, UP, TdA/IE 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SCPR: MacGyver or The Fire Fighter
+Attributes
+* Simple, Concrete, Pragmatic, Robust
+Description
+* You can fix anything with a string of duct tape. When there is a problem, you are the one to find a simple and efficient solution for it. You don't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything, while they spent large amouts of time keeping up with the latest hype, you have already solved the problem and begin looking around where the next problem can be fixed. You don't know everything but when there is something you cannot solve yourself, you know where to find helpful code snippets in the internet. 
+Your designs are
+* Small, simple and efficient but probably less foresightful
+Programming is
+* Problem solving
+Principles you probably like
+* KISS, RoE MIMC, RoE 
+Principles you rather disregard
+* GP, MP, PSU, ML, TdA/IE 
+Strengths
+* You are an efficient problem solver
+* You don't loose time in endless discussions
+* You simply get things done
+Suggestions
+* Try not to loose the big picture
+* Your solutions work now pretty well but in the future they may need to be revised. Be careful that all those necessary future changes don't add up such that the overall effort is higher than that for the more elaborate solutions of you colleagues.
+* Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
+Further reading
+* The Duct Tape Programmer
+* Worse is better
+Notes
+* 
+
+## SCIT: The Poet or The Scientist
+Attributes
+* Simple, Concrete, Idealistic, Technologic
+Description
+* 
+Your designs are
+* Full of interesting details
+Programming is
+* 
+Principles you probably like
+* KISS, DRY
+Principles you rather disregard
+* 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## SCIR: The Gardener or The Doctor
+Attributes
+* Simple, Concrete, Idealistic, Robust
+Description
+* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. By trimming at the right time the right branches, you'll get a nice tree that fulfills its purpose. 
+Your designs are
+* 
+Programming is
+* Like growing a tree
+Principles you probably like
+* KISS, MIMC, DRY, UP
+Principles you rather disregard
+* GP
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PAPT: The Wizard
+Attributes
+* Powerful, Abstract, Pragmatic, Technologic
+Description
+* Any sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. You know even the complicated spells and that's for sure: Soon you will become the archmage.
+Your designs are
+* 
+Programming is
+* Like magic
+Principles you probably like
+* GP
+Principles you rather disregard
+* UP
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PAPR: The Engineer
+Attributes
+* Powerful, Abstract, Pragmatic, Robust
+Description
+* There's nothing to fear for an engineer!
+Your designs are
+* 
+Programming is
+* An engineering discipline
+Principles you probably like
+* GP, MIMC, ML
+Principles you rather disregard
+* 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PAIT: Einstein or The Composer
+Attributes
+* Powerful, Abstract, Idealistic, Technologic
+Description
+* 
+Your designs are
+* Well thought-out and sophisticated but sometimes a bit over the top.
+Programming is
+* Infinite
+Principles you probably like
+* GP, LC, MP, TdA/IE 
+Principles you rather disregard
+* KISS, RoE, IH/E, PSU
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PAIR: The Architect (NAME NOT MATCHING)
+Attributes
+* Powerful, Abstract, Idealistic, Robust
+Description
+* 
+Your designs are
+* 
+Programming is
+* A task that needs planned thinking
+Principles you probably like
+* 
+Principles you rather disregard
+* GP, LC, ML, MP, IH/E, PSU, UP, TdA/IE 
+Strengths
+* KISS, RoE
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PCPT: The Witcher or The Experimentor
+Attributes
+* Powerful, Concrete, Pragmatic, Technologic
+Description
+* You are invincible! Master of the black magic of coding. 
+Your designs are
+* 
+Programming is
+* fun!
+Principles you probably like
+* GP
+Principles you rather disregard
+* ML, IH/E, UP
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PCPR: The Shaman
+Attributes
+* Powerful, Concrete, Pragmatic, Robust
+Description
+* 
+Your designs are
+* 
+Programming is
+* Voodoo
+Principles you probably like
+* GP
+Principles you rather disregard
+* MP
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PCIT: The Artist
+Attributes
+* Powerful, Concrete, Idealistic, Technologic
+Description
+* 
+Your designs are
+* 
+Programming is
+* An art
+Principles you probably like
+* GP, DRY
+Principles you rather disregard
+* KISS, RoE, ML
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
+
+## PCIR: The Clockmaker
+Attributes
+* Powerful, Concrete, Idealistic, Robust
+Description
+* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. 
+Your designs are
+* 
+Programming is
+* Like creating a beautiful, precise clockwork
+Principles you probably like
+* GP, ML, UP
+Principles you rather disregard
+* KISS, RoE 
+Strengths
+* 
+Suggestions
+*
+Further reading
+*
+Notes
+* 
