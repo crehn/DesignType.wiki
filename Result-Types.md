@@ -63,24 +63,34 @@ Notes
 * 
 
 ## SAIT: The Author
+
 Attributes
 * Simple, Abstract, Idealistic, Technologic
+
 Description
 * 
+
 Your designs are
 * 
+
 Programming is
 * Like writing a book: a mixture of planning and creativity
+
 Principles you probably like
 * KISS, MP, PSU, TdA/IE 
+
 Principles you rather disregard
 * 
+
 Strengths
 * 
+
 Suggestions
-* 
+*  
+
 Further reading
-* 
+*  
+
 Notes
 * 
 
