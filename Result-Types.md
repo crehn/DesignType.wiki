@@ -2,44 +2,63 @@
 
 Attributes
 * Simple, Abstract, Pragmatic, Technologic
+
 Description
 * 
+
 Your designs are
 * 
+
 Programming is
 * A technical task
+
 Principles you probably like
 * KISS, MIMC, RoE 
+
 Principles you rather disregard
 * UP 
+
 Strengths
-* 
+*
+ 
 Suggestions
 *
+
 Further reading
 *
+
 Notes
 * 
 
 ## SAPR: The Construction Manager
+
 Attributes
 * Simple, Abstract, Pragmatic, Robust
+
 Description
 * Software development is like a construction site. Don't make things more complicated than they are, think ahead and plan in a reasonable manner, but get things done. 
+
 Your designs are
 * Reasonably planned but a bit conservative
+
 Programming is
 * Like managing a construction site. Something has to be built.
+
 Principles you probably like
 * KISS, MIMC, RoE LC, HC 
+
 Principles you rather disregard
 * GP, PSU, TdA/IE 
+
 Strengths
 * 
+
 Suggestions
 *
+
 Further reading
 *
+
 Notes
 * 
 
