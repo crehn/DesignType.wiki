@@ -10,7 +10,7 @@ Your designs are
 * natural simple focussing on combining several technologies or frameworks.
 
 Programming is
-* A technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
+* a technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
 
 Principles you probably like
 * KISS, MIMC, RoE 
@@ -28,7 +28,7 @@ Suggestions
 * Use quality metrics for the architecture to avoid own violations of your design that can have big impacts to your systems.
 
 Further reading
-*
+* 
 
 Notes
 * 
@@ -39,13 +39,13 @@ Attributes
 * Simple, Abstract, Pragmatic, Robust
 
 Description
-* Software development is like a construction site. Don't make things more complicated than they are, think ahead and plan in a reasonable manner, but get things done. 
+* The Construction Manager loves to work like on a construction site. There is a plan, everybody works hand in hand to reach the aimed goal in a very quick and efficient manner also focused on working solutions that stand the test of (a certain) time. The most matching motto would be: Getting things done. 
 
 Your designs are
-* Reasonably planned but a bit conservative
+* Reasonably planned without unnecessary complexity and stable in itself and at its interfaces.
 
 Programming is
-* Like managing a construction site. Something has to be built.
+* Creating something out of dirt with your own hands.
 
 Principles you probably like
 * KISS, MIMC, RoE LC, HC 
@@ -54,10 +54,13 @@ Principles you rather disregard
 * GP, PSU, TdA/IE 
 
 Strengths
-* 
+* Fast in delivering stable and working solutions.
+* Code and design are normally easy to understand.
 
 Suggestions
-* 
+* Keep your technical knowledge up to date to avoid building to much by your own that an existing library could do.
+* Keep your design flexible and extensible if you will have an answer for continuous requirement changes.
+* Don't forget the trade offs you made for increasing development speed.
 
 Further reading
 * 
@@ -135,7 +138,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* Software development is a craft and you want to master it.
+* The Craftsman focusses on software development as a craftsmanship and wants to master his discipline.
 
 Your designs are
 * 
