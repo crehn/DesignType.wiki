@@ -132,19 +132,19 @@ Further reading
 Notes
 * 
 
-## SCPT: The Craftsman
+## SCPT: The Fire Fighter (MacGyver)
 
 Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* The Craftsman focusses on software development as a craftsmanship and wants to master his discipline.
+* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the internet. 
 
 Your designs are
-* 
+* Effective and always focussed on a current problem you want to solve.
 
 Programming is
-* A craft
+* Problem solving
 
 Principles you probably like
 * KISS, RoE DRY, EUHM
@@ -153,50 +153,50 @@ Principles you rather disregard
 * MP, PSU, ML, IH/E, UP, TdA/IE 
 
 Strengths
-* 
+* Effective and efficient problem solver.
+* Code is normally easy to understand, design is more or less splited in problem cases.
+* Knows a big bandwidth on instruments he can use or misuse for doing something.
 
 Suggestions
-* 
+* Try not to loose the big picture while focussing on problems step by step. Otherwise your design will get broken very quickly.
+* Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
+* Exchange yourself with your colleagues to stay a teamplayer and to keep your solutions fitting to the others.
 
 Further reading
-* 
+* The Duct Tape Programmer
+* Worse is better
 
-Notes
-* 
 
-## SCPR: MacGyver or The Fire Fighter
+## SCPR: The Craftsman  
 
 Attributes
 * Simple, Concrete, Pragmatic, Robust
 
 Description
-* You can fix anything with a string of duct tape. When there is a problem, you are the one to find a simple and efficient solution for it. You don't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything, while they spent large amouts of time keeping up with the latest hype, you have already solved the problem and begin looking around where the next problem can be fixed. You don't know everything but when there is something you cannot solve yourself, you know where to find helpful code snippets in the internet. 
+* The Craftsman focusses on software development as a craftsmanship and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. 
 
 Your designs are
-* Small, simple and efficient but probably less foresightful
+* aligned to your current order according to your craft. 
 
 Programming is
-* Problem solving
+* applying your practiced skills.
 
 Principles you probably like
-* KISS, RoE MIMC, RoE 
+* KISS, MIMC, RoE 
 
 Principles you rather disregard
 * GP, MP, PSU, ML, TdA/IE 
 
 Strengths
-* You are an efficient problem solver
-* You don't loose time in endless discussions
-* You simply get things done
+* Delivers fast stable solutions oriented on customer needs.
+* Is very keen to develop according to his understanding of the craft.
 
 Suggestions
-* Try not to loose the big picture
-* Your solutions work now pretty well but in the future they may need to be revised. Be careful that all those necessary future changes don't add up such that the overall effort is higher than that for the more elaborate solutions of you colleagues.
-* Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
+* Keep an eye on what is happening left and right to stay up to date and to avoid focussing on your core capabilities only.
+* Try to widen your perspective to apply more than only your own perspective to the design.
 
 Further reading
-* The Duct Tape Programmer
-* Worse is better
+* 
 
 Notes
 * 
@@ -271,13 +271,13 @@ Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* Any sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. You know even the complicated spells and that's for sure: Soon you will become the archmage.
+* For the Wizard sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build.
 
 Your designs are
-* 
+* extensible and foresighted that even bigger requirement changes can be solved with less effort or optimally without code changes.
 
 Programming is
-* Like magic
+* like magic
 
 Principles you probably like
 * GP
@@ -286,10 +286,13 @@ Principles you rather disregard
 * UP
 
 Strengths
-* 
+* Solutions are flexible to use and offer multiple extension points to add more functionalities or to exchange current used technologies.
+* It can save time in the long run when the whole infrastructure is available.
+* Interfaces typically stay stable.
 
 Suggestions
-* 
+* Simplify all areas where generic is not really necessary. It saves time and reduces complexity especially for others that are maybe not that fast in adapting to software of others.
+* Keep an eye on what you are mixing up. Too many combinations lead to instability or incompatibility.
 
 Further reading
 * 
