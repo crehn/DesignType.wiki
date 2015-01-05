@@ -406,7 +406,7 @@ Description
 * The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focussed on a concrete task using any (dusky) technology that seems to be helpful.
 
 Your designs are
-* full of hidden gems.
+* full of hidden gems. The combination of powerful elements and several technologies can become very complex.
 
 Programming is
 * fun! It is part of your life essence.
@@ -419,10 +419,12 @@ Principles you rather disregard
 
 Strengths
 * Solutions are up to date with current technologies. He even knows about upcoming things.
-* TODO
+* Good isolated components can be extremly powerful, revolutionize concepts and replace existing components.
 
 Suggestions
-* TODO
+* Be careful with playing around it can consume time when you loose focus on the real goal.
+* Combinations of too many powerful artifacts can lead to complex and instable systems.
+* Keep an eye on the design. It is much more than linking artifacts together.
 
 Further reading
 * 
