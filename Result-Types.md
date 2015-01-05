@@ -265,7 +265,7 @@ Further reading
 Notes
 * 
 
-## PAPT: The Mage
+## PAPT: The Magician
 
 Attributes
 * Powerful, Abstract, Pragmatic, Technologic
