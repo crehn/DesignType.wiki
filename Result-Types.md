@@ -4,13 +4,13 @@ Attributes
 * Simple, Abstract, Pragmatic, Technologic
 
 Description
-* 
+* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. 
 
 Your designs are
-* 
+* natural simple focussing on combining several technologies or frameworks.
 
 Programming is
-* A technical task
+* A technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
 
 Principles you probably like
 * KISS, MIMC, RoE 
@@ -19,10 +19,13 @@ Principles you rather disregard
 * UP 
 
 Strengths
-*
+* Knows what is up to date with an good overview about pros and cons of several technologies.
+* Code and design are normally easy to understand.
+* Very fast in delivering solutions by using existing frameworks and combining it in a simple and pragmatic way.
  
 Suggestions
-*
+* Keep interfaces more in focus to get your design more foresighted, flexible and especially exchangable for libraries. Otherwise requirement changes can lead to big refactoring session.
+* Use quality metrics for the architecture to avoid own violations of your design that can have big impacts to your systems.
 
 Further reading
 *
