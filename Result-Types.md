@@ -265,13 +265,13 @@ Further reading
 Notes
 * 
 
-## PAPT: The Wizard
+## PAPT: The Mage
 
 Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* For the Wizard sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build.
+* For the Mage sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build.
 
 Your designs are
 * extensible and foresighted that even bigger requirement changes can be solved with less effort or optimally without code changes.
@@ -306,25 +306,26 @@ Attributes
 * Powerful, Abstract, Pragmatic, Robust
 
 Description
-* There's nothing to fear for an engineer!
+* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer!
 
 Your designs are
-* 
+* well planned and focused on customer needs with the oppurtunity to offer more than only the expected.
 
 Programming is
-* An engineering discipline
+* An engineering discipline.
 
 Principles you probably like
 * GP, MIMC, ML
 
 Principles you rather disregard
-* 
+* KISS
 
 Strengths
-* 
+* There is almost nothing an engineer cannot do.
 
 Suggestions
-* 
+* Good and planned solutions take time. Sometimes there is not enough available and you have to decide what part should be skipped. Be sure to skip the right things!
+* Engineers can become demotivated very fast if they will be less challenged.
 
 Further reading
 * 
@@ -396,19 +397,19 @@ Further reading
 Notes
 * 
 
-## PCPT: The Witcher or The Experimentor
+## PCPT: The Necromancer
 
 Attributes
 * Powerful, Concrete, Pragmatic, Technologic
 
 Description
-* You are invincible! Master of the black magic of coding. 
+* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focussed on a concrete task using any (dusky) technology that seems to be helpful.
 
 Your designs are
-* 
+* full of hidden gems.
 
 Programming is
-* fun!
+* fun! It is part of your life essence.
 
 Principles you probably like
 * GP
@@ -417,10 +418,11 @@ Principles you rather disregard
 * ML, IH/E, UP
 
 Strengths
-* 
+* Solutions are up to date with current technologies. He even knows about upcoming things.
+* TODO
 
 Suggestions
-* 
+* TODO
 
 Further reading
 * 
@@ -428,7 +430,7 @@ Further reading
 Notes
 * 
 
-## PCPR: The Shaman
+## PCPR: The Sorcerer
 
 Attributes
 * Powerful, Concrete, Pragmatic, Robust
