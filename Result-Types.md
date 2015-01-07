@@ -74,10 +74,10 @@ Attributes
 * Simple, Abstract, Idealistic, Technologic
 
 Description
-* 
+Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned plotline is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. An author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors can be passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much.
 
 Your designs are
-* 
+* like a good novel -- well thought out and still elegant
 
 Programming is
 * Like writing a book: a mixture of planning and creativity
@@ -89,10 +89,11 @@ Principles you rather disregard
 * 
 
 Strengths
-* 
+* Elegant solutions, nicely balancing all relevant aspects of the problem
 
 Suggestions
-*  
+* Try not to loose focus on business needs
+* Learn to accept imperfect solutions
 
 Further reading
 *  
@@ -109,7 +110,7 @@ Description
 * 
 
 Your designs are
-* 
+* well-thought-out, standardized, and conservative
 
 Programming is
 * A serious business
@@ -118,13 +119,14 @@ Principles you probably like
 * KISS, MIMC, ML, MP, IH/E, PSU, UP, TdA/IE 
 
 Principles you rather disregard
-* GP
+* 
 
 Strengths
 * 
 
 Suggestions
-* 
+* Constantly put into question and reconsider what you think you know. There may be more than one truth.
+* Don't get left behind by evolving technology. Much may be hype but something is progress.
 
 Further reading
 * 
