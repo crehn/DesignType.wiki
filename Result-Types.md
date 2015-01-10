@@ -209,25 +209,27 @@ Attributes
 * Simple, Concrete, Idealistic, Technologic
 
 Description
-* 
+* There are numerous parts of a software system and each has its very own way of being a perfectly shaped and elegantly crafted piece of code. Good code is like a good poem: the more you read it the more you realize its beauty. A poet cares about every line of code, about every identifier and every method signature. 
 
 Your designs are
-* Full of interesting details
+* neat and tidy in every little bit
 
 Programming is
-* 
+* full of interesting details
 
 Principles you probably like
 * KISS, DRY
 
 Principles you rather disregard
-* 
+* MP, ADP
 
 Strengths
-* 
+* The code is easy to read and understand.
+* Poets optimize little details and produce simple, self-contained modules.
 
 Suggestions
-* 
+* A system is more than the sum of its parts. You may find yourself looking at the software with a magnifying glass only. Step back once in a while and think of the system as a whole.
+* Even if you prefer thinking directly in terms of code, this may not be the best way to communicate with your colleagues unless they have a similar way of thinking. Others may prefer getting an overview using a drawing of some kind. You don't have to depict every details (and you shouldn't) -- a rough sketch may be enough. But some people need that.
 
 Further reading
 * 
