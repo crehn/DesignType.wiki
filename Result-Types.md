@@ -246,7 +246,7 @@ Description
 * A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. By trimming at the right time the right branches, you'll get a nice tree that fulfills its purpose. 
 
 Your designs are
-* 
+* Naturally growing and constantly improving and adapting to new requirements
 
 Programming is
 * Like growing a tree
@@ -258,10 +258,10 @@ Principles you rather disregard
 * GP
 
 Strengths
-* 
+* Gardeners can handle changing requirements and evolving software quite well.
 
 Suggestions
-* 
+* Sometimes it is necessary to think about the future. How will the tree grow? What might get into the way? It will grow even better if you consider future changes to an appropriate extent.
 
 Further reading
 * 
