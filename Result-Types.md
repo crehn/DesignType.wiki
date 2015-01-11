@@ -203,7 +203,7 @@ Further reading
 Notes
 * 
 
-## SCIT: The Poet or The Scientist
+## SCIT: The Poet
 
 Attributes
 * Simple, Concrete, Idealistic, Technologic
@@ -237,7 +237,7 @@ Further reading
 Notes
 * 
 
-## SCIR: The Gardener or The Doctor
+## SCIR: The Gardener
 
 Attributes
 * Simple, Concrete, Idealistic, Robust
@@ -337,13 +337,13 @@ Further reading
 Notes
 * 
 
-## PAIT: Einstein or The Composer
+## PAIT: Einstein
 
 Attributes
 * Powerful, Abstract, Idealistic, Technologic
 
 Description
-* 
+* Einstein can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands Einstein's code but one can be sure: it's a masterpiece.
 
 Your designs are
 * Well thought-out and sophisticated but sometimes a bit over the top.
@@ -358,10 +358,11 @@ Principles you rather disregard
 * KISS, RoE, IH/E, PSU
 
 Strengths
-* 
+* Given enough time Einstein can solve almost every problem.
 
 Suggestions
-* 
+* Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
+* Keep in mind that your system shall fulfill some business needs. And 80% of the benefit now is often more more economical than a 100% solution later. Learn how to build software iteratively to provide benefits early on.
 
 Further reading
 * 
