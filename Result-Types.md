@@ -218,7 +218,7 @@ Programming is
 * full of interesting details
 
 Principles you probably like
-* KISS, DRY
+* KISS, DRY, ECV
 
 Principles you rather disregard
 * MP, ADP
@@ -252,7 +252,7 @@ Programming is
 * Like growing a tree
 
 Principles you probably like
-* KISS, MIMC, DRY, UP
+* KISS, MIMC, DRY, UP, ECV
 
 Principles you rather disregard
 * GP
@@ -370,31 +370,31 @@ Further reading
 Notes
 * 
 
-## PAIR: The Architect (NAME NOT MATCHING)
+## PAIR: The Architect (NAME NOT MATCHING (?))
 
 Attributes
 * Powerful, Abstract, Idealistic, Robust
 
 Description
-* 
+* A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time.
 
 Your designs are
-* 
+* planned
 
 Programming is
-* A task that needs planned thinking
+* like building a house
 
 Principles you probably like
-* 
+* GP, LC, ML, MP, IH/E, PSU
 
 Principles you rather disregard
-* GP, LC, ML, MP, IH/E, PSU, UP, TdA/IE 
+* KISS, RoE, Gall's Law
 
 Strengths
-* KISS, RoE
+* Architects communicate their ideas and think foresightedly.
 
 Suggestions
-* 
+* Your colleagues may like to start coding earlier than you. This is not necessarily a shortcoming. It's just another way of building software with its own advantages and disadvantages. Find a way to cooperate with them although they think differently.
 
 Further reading
 * 
