@@ -510,7 +510,7 @@ Description
 * A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. 
 
 Your designs are
-* 
+* like a swiss clockwork
 
 Programming is
 * Like creating a beautiful, precise clockwork
