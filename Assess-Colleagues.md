@@ -33,30 +33,29 @@
 ## Pragmatic vs. Idealistic
 
 ### Pragmatic
-* Your colleague does not really care about good coding style or something similar. If it is available and does not take too much unnecessary time he will use it otherwise he will ignore it.
+* Your colleague does not really care about good coding style or the naming of identifiers.
 * You often have the feeling that your colleague is very time driven and omits every kind of waste.
 * Your colleague is very open minded about the concrete approach of solving an issue if it does not lead to a solution that sacrifices business needs for technical ideology.
-* If someone is needed to tackle an uprising problem no one knows about in detail (maybe because the current responsible one is on vacation) your colleague will be the right person to do it and often acts as volunteer.
+* If someone is needed to tackle an uprising problem no one knows about in detail (maybe because the responsible developer is on vacation) your colleague will be the right person to do it.
 
 ### Idealistic
 * Your colleague is not satisfied before he is not absolutely convinced that it is the right way to proceed.
 * The code of your colleague reflects symmetry and correctness.
-* Discussions with your colleague often focus on sustainable solutions in a consequent manner.
-* When you ask this colleague about one of his topics you know that he typically covers it at all.
+* Your colleague doesn't like compromises.
+* Discussing with your colleague can be exhausting sometimes.
 
 ## Robust vs. Technologic
 
 ### Robust
-* You find many functionality in your colleagues code concerning about parameter verification, logging or exception handling (normally with homemade exception classes).
-* Your colleague always has to be convinced introducing new technologies by real facts and benefits of it.
-* Your colleague often thinks about consequences each change can imply.
+* You find much functionality in your colleagues code concerning with parameter verification, logging or exception handling (normally with homemade exception classes).
+* When you want to introduce a new technology, framework or library, you have to convince your colleague that there are substantial benefits.
+* Your colleague often thinks about the consequences each change can imply.
 * Every productive change has to follow a deterministic plan if your colleague is in charge of doing it.
 * Your colleague often talks about stability and is very interested in guidelines or rule definitions that standardize specific common procedures.
 
 ### Technologic
-* You typically find one or more points in your colleague’s code where you have to consult an external source like the internet about this functionality or library he uses.
+* You typically find one or more points in your colleague's code where you have to consult an external source like the Internet about this functionality or library he uses.
 * You are often surprised by the huge amount of technologies, frameworks or libraries your colleague knows.
 * Your colleague often talks about something new he heard about and that he will try it out or what this could mean for several stakeholders (like developers, your company, someone else).
 * Your colleague typically does not fear changes and is willing to do it.
-* In discussions your colleague tries to convince others to move to a new fantastic framework or tool.
-
+* In discussions your colleague tries to convince others to move to a new framework or tool.
