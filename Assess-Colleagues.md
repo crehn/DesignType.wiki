@@ -1,34 +1,34 @@
 ## Simple vs. Powerful
 
 ### Simple
-* The LOC per class or method of your colleague is normally less.
-* In discussions about which solution will fit best your colleague typically argues for implementing all well known requirements instead of thinking too long about what could be.
-* The documentation of your colleague is normally held very short if any and is often not necessary because code and design are obvious.
-* Your colleague declines too much rocket science or too complex constructs.
-* Maintainability is one of the most often used arguments of your colleague.
+* Your colleagues writes many but small classes and methods.
+* In discussions about which solution will fit best, your colleague argues for implementing all well known requirements instead of thinking too long about what could be.
+* You colleague doesn't document very much. In his defense, his codes doesn't need much of it anyway.
+* Your colleague avoids dependencies, libraries and complex language constructs.
+* Your colleague's solutions are simple and straight-forward but sometimes a bit nearsighted.
 
 ### Powerful
-* You often do not understand the code or the intention of your colleague’s code or it normally takes quite some time to understand it.
+* Understanding you colleagues code can be a challenge.
 * Your colleague often talks about generalization and/or polymorphism.
 * You definitely need some documentation about the details or settings if you want to use an API of your colleague.
-* Your colleague sometimes surprises you with hidden features you did not know.
-* You are sure that you will find advanced language features or several design patterns in the code of your colleague.
+* Your colleague sometimes surprises you with hidden features you did not know about.
+* Your colleague constantly thinks about performance, scalability, portability, flexibility and future requirements.
 
 ## Abstract vs. Concrete
 
 ### Abstract
-* Your colleague never starts with coding and always tries to create a concept to put the current requirements in place of a big picture.
-* If you have any questions where a special functionality resides you will ask this colleague because he has a very good overview. For details you often have to ask someone else.
+* Your colleague never starts coding without thinking about the big picture.
+* Your colleague likes classes for "small" concepts like ''Birthday'', ''CustomerNumber'', and ''EmailAddress''
 * Documentation of your colleague normally covers the concepts and the ideas but rarely the implementation details.
-* In discussion your colleague is always focused on the whole system and stops discussions about too much details.
-* Your colleague exchanges himself with several other colleagues also about team borders.
+* In discussions your colleague is focused on the whole system and stops discussions on details.
+* When your colleague tries to explain a certain system, he uses a whiteboard and some drawings.
 
 ### Concrete
-* You are often surprised by the deep detail knowledge your colleague has about a language, a framework or something else.
-* If you are interested in the details of a specific component you know that this colleague is the real expert for it.
-* You sometimes wonder why several independent components of your colleague work perfectly fine for itself but do not optimally fit to each other as a kind of overall design.
-* In discussions about how to implement a requirement your colleague often has the concrete code to solve the problem in mind and does not delay himself with too much conceptual work.
-* You rarely find technical concepts of your colleague but technical code comments instead.
+* Your colleague can deal with legacy code very well.
+* If you are interested in the details of a specific component, you know that this colleague is the real expert for it.
+* You sometimes wonder why several independent components of your colleague work perfectly fine for themselves but do not optimally fit into some kind of big picture.
+* Your colleague often has the concrete code to solve the problem in mind and does not wast time with too much conceptual work.
+* When your colleague tries to explain a certain system, he shows you some code.
 
 ## Pragmatic vs. Idealistic
 
