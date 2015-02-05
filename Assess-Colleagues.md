@@ -6,18 +6,19 @@
 * You colleague doesn't document very much. In his defense, his codes doesn't need much of it anyway.
 * Your colleague avoids dependencies, libraries and complex language constructs.
 * Your colleague's solutions are simple and straight-forward but sometimes a bit nearsighted.
+discussion point is missing
 
 ### Powerful
 * Understanding you colleagues code can be a challenge.
 * Your colleague often talks about generalization and/or polymorphism.
 * You definitely need some documentation about the details or settings if you want to use an API of your colleague.
 * Your colleague sometimes surprises you with hidden features you did not know about.
-* Your colleague constantly thinks about performance, scalability, portability, flexibility and future requirements.
+* Your colleague constantly thinks about extensibility, flexibility, portability and future requirements.
 
 ## Abstract vs. Concrete
 
 ### Abstract
-* Your colleague never starts coding without thinking about the big picture.
+* Your colleague never starts coding without thinking about the big picture. You know that you can ask him where a specific part of a system can be found.
 * Your colleague likes classes for "small" concepts like ''Birthday'', ''CustomerNumber'', and ''EmailAddress''
 * Documentation of your colleague normally covers the concepts and the ideas but rarely the implementation details.
 * In discussions your colleague is focused on the whole system and stops discussions on details.
