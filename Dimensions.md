@@ -49,7 +49,7 @@ The main motivation of this dimension is doing it right or let it be. Sustainabi
 
 Downside of this dimension is that boosting works in two ways. Negative aspects will be boosted also and can worsen everything. To achieve a certain degree of perfection costs much effort and is not fitting to each situation. A typical goal like reaching completeness often ends in unnecessary complexity. There is a risk of loosing focus on real requirements or real goals by striving towards sustainability and perfection. Economical aspects will be often omitted. Followers can also tend to hyperbolism and this attitude may end up in religious discussions or in ones without an outcome.
 
-Typical applied principles for dimension idealistic are: UP, PSU, DRY, IH/E, furthermore being idealistic adds even more weight on the principles you favor because of the other dimensions
+Typical applied principles for dimension idealistic are: UP, PSU, DRY, IH/E, furthermore being idealistic adds even more weight on the principles you favor because of the other dimensions.
 Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): KISS, MIMC
 
 # Technologic
@@ -63,9 +63,10 @@ Irrelevant principles for this dimension are (maybe also interesting to have an 
 
 # Robustness
 
-Stabilität von Anwendungen und Systemen schützt vor vielen Risiken und Problemen. Jegliche Art von Veränderung birgt zunächst ein Risiko und die Begrenzung von Risiken bedeutet auch die Begrenzung von Veränderungen, wie neue Technologien oder unnötige Updates. In aller Regel werden Standards eingesetzt, um ein gewisses Maß an einheitlicher und fester Struktur zu definieren, was Halt gibt und vor unüberschaubarem Wildwuchs schützt. Diese Standards können dafür sorgen, dass Systeme einfacher verstanden werden. Es werden normalerweise nur Sachen eingesetzt, die sich bewährt haben oder zumindest einer Prüfung standgehalten haben. Jegliche Art von Magie, die zusätzliche Komplexität schafft wird vermieden und stattdessen mehr Zeit in die Absicherung von manipulativen Eingriffen investiert. Bugs können so meist schnell und genau lokalisiert und behoben werden, selbst, wenn man den Quellcode nicht kennt. Vertreter dieser Dimension denken oft an mehr als nur den Code selbst, sondern auch an: logging, exception handling, security, defensive programming, test strategy, etc.
+Stability of applications or systems prevents risks and protects from problems. Each kind of change typically contains a risk and limitation of risks also means to limitate changes like new technologies or unnecessary updates. To gain a certain level of homogenous and stable structure instead of heading towards to a chaotic zoo there is a need for standards. These standards lead to better understandable systems. In general only reality proven elements or those that stood a substantiated check will be used in practice. Any kind of magic that mainly increases complexity will be avoided or omitted. Instead of this effort will be invested in protecting oneself from manipulative intrusions. Consequences are that bugs can be investigated more precisely and fixed faster also if source code is unknown. Follower often think beyond the code itself for example about logging, exception handling, security, defensive programming, test strategy, etc.
 
-Stabilität zu erreichen bedeutet Aufwand und kostet natürlich auch Zeit. Im schlimmsten Fall verpasst man den Anschluss an neue Technologien, die vieles einfacher machen und man muss im Vergleich zu anderen deutlich mehr Zeit investieren. Das kann im direkten Vergleich zu Frust führen. Code kann durch Absicherungsmaßnahmen viel komplexer und schwerer zu verstehen werden. Vertreter dieser Dimension müssen aufpassen nicht als „Bremser“ wahrgenommen zu werden.
-Typische, angewandte Prinzipien für die Dimension Simple sind: ML, EUHM, UP, IH/E
-Nicht so relevante Prinzipien (die man sich mal anschauen sollte) für diese Dimension sind: KISS
+Reaching robustness demands effort and time. In the worst case it means to loose catching up new technologies that would make things easier or faster. In comparison with others that use new technologies it can lead to frustration. Protecting code often also leads to more complex or overweight code that is thus hard to understand. Follower have to take care not being noticed as a guy who slows down everything.
+
+Typical applied principles for dimension idealistic are: ML, EUHM, UP, IH/E
+Irrelevant principles for this dimension are (maybe also interesting to have an eye on it): KISS
 
