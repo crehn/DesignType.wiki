@@ -6,7 +6,6 @@
 * You colleague doesn't document very much. In his defense, his codes doesn't need much of it anyway.
 * Your colleague avoids dependencies, libraries and complex language constructs.
 * Your colleague's solutions are simple and straight-forward but sometimes a bit nearsighted.
-discussion point is missing
 
 ### Powerful
 * Understanding you colleagues code can be a challenge.
@@ -34,16 +33,18 @@ discussion point is missing
 ## Pragmatic vs. Idealistic
 
 ### Pragmatic
-* Your colleague does not really care about good coding style or the naming of identifiers.
 * You often have the feeling that your colleague is very time driven and omits every kind of waste.
-* Your colleague is very open minded about the concrete approach of solving an issue if it does not lead to a solution that sacrifices business needs for technical ideology.
+* Your colleague is very adaptable and open minded. You categorize him as someone you would not get a problem with.
 * If someone is needed to tackle an uprising problem no one knows about in detail (maybe because the responsible developer is on vacation) your colleague will be the right person to do it.
+* Your colleague often finds "solutions" you would not think about. He sacrifies typical design approaches and other restrictions (e.g. coding style, good identifiers, etc.) but never the requested requirements.
+* If there is a philosophical discussion your colleague tries to bring down all sides to earth motivated by reducing the waste of endless discussions without a goal (or he demonstrates his boredom).
 
 ### Idealistic
 * Your colleague is not satisfied before he is not absolutely convinced that it is the right way to proceed.
 * The code of your colleague reflects symmetry and correctness.
-* Your colleague doesn't like compromises.
+* Your colleague doesn't like compromises because he often finds a drawback in it.
 * Discussing with your colleague can be exhausting sometimes.
+* You sometimes get the feeling that your colleague handles newbies a bit condescending.
 
 ## Robust vs. Technologic
 
