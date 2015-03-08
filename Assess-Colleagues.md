@@ -1,18 +1,18 @@
 ## Simple vs. Powerful
 
 ### Simple
-* Your colleagues writes many but small classes and methods.
-* In discussions about which solution will fit best, your colleague argues for implementing all well known requirements instead of thinking too long about what could be.
+* Your colleague writes many but small classes and methods.
+* In discussions about which solution will fit best, your colleague argues for implementing only the well known requirements instead of thinking too long about which requirements may come up in the future.
 * You colleague doesn't document very much. In his defense, his codes doesn't need much of it anyway.
 * Your colleague avoids dependencies, libraries and complex language constructs.
 * Your colleague's solutions are simple and straight-forward but sometimes a bit nearsighted.
 
 ### Powerful
-* Understanding you colleagues code can be a challenge.
-* Your colleague often talks about generalization and/or polymorphism.
+* Understanding your colleague's code can be quite a challenge.
+* Your colleague often talks about protecting ones code from external changes and advocates clear abstraction layers.
 * You definitely need some documentation about the details or settings if you want to use an API of your colleague.
-* Your colleague sometimes surprises you with hidden features you did not know about.
-* Your colleague constantly thinks about extensibility, flexibility, portability and future requirements.
+* Your colleague likes runtime configurability, code generators, and build profiles.
+* Your colleague constantly thinks about extensibility, flexibility, portability, and future requirements.
 
 ## Abstract vs. Concrete
 
