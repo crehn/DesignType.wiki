@@ -17,17 +17,17 @@
 ## Abstract vs. Concrete
 
 ### Abstract
-* Your colleague never starts coding without thinking about the big picture. You know that you can ask him where a specific part of a system can be found.
-* Your colleague likes classes for "small" concepts like ''Birthday'', ''CustomerNumber'', and ''EmailAddress''
-* Documentation of your colleague normally covers the concepts and the ideas but rarely the implementation details.
+* Your colleague never starts coding without thinking about the big picture. Your colleague always knows where the right spot for implementing a certain piece of functionality is.
+* Your colleague likes classes for "small" concepts like ''Birthday'', ''CustomerNumber'', and ''EmailAddress''.
 * In discussions your colleague is focused on the whole system and stops discussions on details.
+* Documentation of your colleague normally covers the concepts and the ideas but rarely the implementation details.
 * When your colleague tries to explain a certain system, he uses a whiteboard and some drawings.
 
 ### Concrete
-* Your colleague can deal with legacy code very well.
-* If you are interested in the details of a specific component, you know that this colleague is the real expert for it.
-* You sometimes wonder why several independent components of your colleague work perfectly fine for themselves but do not optimally fit into some kind of big picture.
 * Your colleague often has the concrete code to solve the problem in mind and does not wast time with too much conceptual work.
+* Your colleague can deal with legacy code very well.
+* You sometimes wonder why several independent components of your colleague work perfectly fine for themselves but do not fit into some kind of big picture.
+* When your colleague talks about documentation, he thinks about code comments and JavaDoc/Doxygen/etc.
 * When your colleague tries to explain a certain system, he shows you some code.
 
 ## Pragmatic vs. Idealistic
