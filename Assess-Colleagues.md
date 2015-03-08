@@ -49,11 +49,11 @@
 ## Robust vs. Technologic
 
 ### Robust
-* You find much functionality in your colleagues code concerning with parameter verification, logging or exception handling (normally with homemade exception classes).
-* When you want to introduce a new technology, framework or library, you have to convince your colleague that there are substantial benefits.
+* You find much functionality in your colleagues code concerning with parameter verification, logging, and exception handling (normally with homemade exception classes).
+* When you want to introduce a new technology, framework, or library, you have to convince your colleague that there are substantial benefits. He seems to stick with "old" technology.
 * Your colleague often thinks about the consequences each change can imply.
-* Every productive change has to follow a deterministic plan if your colleague is in charge of doing it.
-* Your colleague often talks about stability and is very interested in guidelines or rule definitions that standardize specific common procedures.
+* You colleague is very wary of using reflection, aspect orientation, and other forms of "magic".
+* You colleague is eager to standardize everything: technology, architectures, coding styles, release procedures, etc. Once these standards are established, your colleague insists on following them.
 
 ### Technologic
 * You typically find one or more points in your colleague's code where you have to consult an external source like the Internet about this functionality or library he uses.
