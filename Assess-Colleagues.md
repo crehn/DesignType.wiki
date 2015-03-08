@@ -34,15 +34,15 @@
 
 ### Pragmatic
 * You often have the feeling that your colleague is very time driven and omits every kind of waste.
-* Your colleague is very adaptable and open minded. You categorize him as someone you would not get a problem with.
-* If someone is needed to tackle an uprising problem no one knows about in detail (maybe because the responsible developer is on vacation) your colleague will be the right person to do it.
-* Your colleague often finds "solutions" you would not think about. He sacrifies typical design approaches and other restrictions (e.g. coding style, good identifiers, etc.) but never the requested requirements.
-* If there is a philosophical discussion your colleague tries to bring down all sides to earth motivated by reducing the waste of endless discussions without a goal (or he demonstrates his boredom).
+* Your colleague is very adaptable and open minded. You normally don't have exhausting discussions with him.
+* Your colleague like using code snippets from the Internet.
+* Your colleague often finds "solutions" you would not think about. He sacrifices typical design approaches and other restrictions (e.g. coding style, good identifiers, comprehensive unit tests, etc.) but never the requested requirements.
+* If there is a debate on principles your colleague tries to bring all sides down to earth (or he is obviously bored by these discussions).
 
 ### Idealistic
-* Your colleague is not satisfied before he is not absolutely convinced that it is the right way to proceed.
-* The code of your colleague reflects symmetry and correctness.
-* Your colleague doesn't like compromises because he often finds a drawback in it.
+* Your colleague is not satisfied before he is not absolutely convinced that this is the right way to go.
+* Your colleague strives to produce high-quality code under all circumstances.
+* Your colleague doesn't like compromises. Misusing certain frameworks, patterns, or concepts is a nightmare to him.
 * Discussing with your colleague can be exhausting sometimes.
 * You sometimes get the feeling that your colleague handles newbies a bit condescending.
 
