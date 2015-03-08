@@ -56,8 +56,8 @@
 * You colleague is eager to standardize everything: technology, architectures, coding styles, release procedures, etc. Once these standards are established, your colleague insists on following them.
 
 ### Technologic
-* You typically find one or more points in your colleague's code where you have to consult an external source like the Internet about this functionality or library he uses.
-* You are often surprised by the huge amount of technologies, frameworks or libraries your colleague knows.
-* Your colleague often talks about something new he heard about and that he will try it out or what this could mean for several stakeholders (like developers, your company, someone else).
-* Your colleague typically does not fear changes and is willing to do it.
-* In discussions your colleague tries to convince others to move to a new framework or tool.
+* Your colleague constantly pushes towards adopting new technology. 
+* You find a large amount of technologies, frameworks, and libraries in your colleague's code.
+* The coding style or your colleague seems to constantly change.
+* Your colleague can get very enthusiastic about new ideas and technologies.
+* Your colleague does not fear changing and refactoring old code and does so frequently.
