@@ -1,3 +1,7 @@
+**Please change in the code directly. It's a nice and simple file just containing the statements (`assess_colleagues_statements.js`). This here is obsolete.**
+
+
+
 ## Simple vs. Powerful
 
 ### Simple
