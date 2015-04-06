@@ -1,3 +1,5 @@
+**Please change in the code directly. It's a nice and simple file just containing the statements (`test_yourself_statements.js`). This here is obsolete.**
+
 Legend: M = Mindset; D = Design; C = Code(style)
 
 # Simple vs. Powerful
