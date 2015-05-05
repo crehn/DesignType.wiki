@@ -452,13 +452,13 @@ Attributes
 * Powerful, Concrete, Pragmatic, Robust
 
 Description
-* 
+* The sorcerer likes to evoke powerful spells he can rely on its effect. This means that he is very focussed on the conrete details of his code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. He can sacrifice too generic approaches by more explicit ones for sake of delivering faster but there has to be someone forcing him. Work is over when his building block acts like he expects both in functionality as well as in stability.
 
 Your designs are
-* 
+* robust working and reusable solutions.
 
 Programming is
-* Voodoo
+* feeling the code grow to something magnificient
 
 Principles you probably like
 * GP
@@ -467,10 +467,12 @@ Principles you rather disregard
 * MP
 
 Strengths
-* 
+* Deliverables are stable and reusable.
+* He is good in adapting also to complex code as well as in optimizing existing one.
 
 Suggestions
-* 
+* You tend to loose the view for the big picture. Keep in mind how all elements belong to each other.
+* Keep time in mind. Personal satisfaction with a piece of software normally has an economical limit.
 
 Further reading
 * 
