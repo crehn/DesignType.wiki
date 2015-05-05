@@ -4,10 +4,10 @@ Attributes
 * Simple, Abstract, Pragmatic, Technologic
 
 Description
-* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. 
+* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. He picks up technologies with a focus on getting things done very fast without writing too much code by himself (also based on a natural lazyness) but also with a view on what fits together in a big picture. He does not aim on too much foresighted design but keeps things simple readable and understandable. Trade-offs are typically made for quick wins which may include design or layer violations. He also avoids too much magic like code manipulation during runtime or too many indirections and prefers explicit calls instead.
 
 Your designs are
-* natural simple focussing on combining several technologies or frameworks.
+* natural simple focusing on combining several technologies or frameworks.
 
 Programming is
 * a technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
@@ -19,13 +19,16 @@ Principles you rather disregard
 * UP 
 
 Strengths
-* Knows what is up to date with an good overview about pros and cons of several technologies.
+* Knows what is up to date with a good overview about pros and cons of several technologies.
 * Code and design are normally easy to understand.
 * Very fast in delivering solutions by using existing frameworks and combining it in a simple and pragmatic way.
+
  
 Suggestions
 * Keep interfaces more in focus to get your design more foresighted, flexible and especially exchangable for libraries. Otherwise requirement changes can lead to big refactoring session.
-* Use quality metrics for the architecture to avoid own violations of your design that can have big impacts to your systems.
+* Use quality metrics for the architecture to avoid own violations of your design that may have big impacts to your systems.
+* Keep an eye on stability. Not every new technology keeps its promises. And defensive programming maybe cost more effort but is often worth it.
+
 
 Further reading
 * 
@@ -39,7 +42,7 @@ Attributes
 * Simple, Abstract, Pragmatic, Robust
 
 Description
-* The Construction Manager loves to work like on a construction site. There is a plan, everybody works hand in hand to reach the aimed goal in a very quick and efficient manner also focused on working solutions that stand the test of (a certain) time. The most matching motto would be: Getting things done. 
+* The Construction Manager loves to work like on a construction site. There is a plan, everybody works hand in hand to reach the aimed goal in a very quick and efficient manner also focused on working solutions that stand the test of (a certain) time. The most matching motto is: Getting things done. He rather implements by himself then choosing the wrong and instable framework He knows very well about his abilities and has a natural aloofness to foreign technologies that did not proof its maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too much sophisticated and complex constructs in his design. He prefers simple craftsmanship that is finished first when his feeling about robustness has been fulfilled by either manual or automated tests regarding not only the happy path but also in variants.
 
 Your designs are
 * Reasonably planned without unnecessary complexity and stable in itself and at its interfaces.
@@ -58,9 +61,9 @@ Strengths
 * Code and design are normally easy to understand.
 
 Suggestions
-* Keep your technical knowledge up to date to avoid building to much by your own that an existing library could do.
+* Keep your technical knowledge up to date to avoid building too much by your own that an existing library could do.
 * Keep your design flexible and extensible if you will have an answer for continuous requirement changes.
-* Don't forget the trade offs you made for increasing development speed.
+* Don't forget the trade-offs you made for increasing development speed.
 
 Further reading
 * 
@@ -140,7 +143,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the internet. 
+* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the internet. He thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
 * Effective and always focussed on a current problem you want to solve.
@@ -160,9 +163,10 @@ Strengths
 * Knows a big bandwidth on instruments he can use or misuse for doing something.
 
 Suggestions
-* Try not to loose the big picture while focussing on problems step by step. Otherwise your design will get broken very quickly.
+* Try not to loose the big picture while focusing on problems step by step. Otherwise your design will get broken very quickly.
 * Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
 * Exchange yourself with your colleagues to stay a teamplayer and to keep your solutions fitting to the others.
+
 
 Further reading
 * The Duct Tape Programmer
@@ -175,7 +179,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Robust
 
 Description
-* The Craftsman focusses on software development as a craftsmanship and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. 
+* The Craftsman focuses on software development as a craftsmanship and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. His orientation is to deliver a working and very robust piece (e.g. module) of a software system without any flourish. Unnecessary or unrequested things will be omitted for keeping the result clean and well crafted. He is willing to do trade-offs if there is a concrete customer wish but one has to convince him if it will be contrary to his craftsmanship reputation. 
 
 Your designs are
 * aligned to your current order according to your craft. 
@@ -275,7 +279,7 @@ Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* For the Mage sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build.
+* For the Mage sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build. He continuously scans new technologies that empower his inventory especially with focus to be faster and more powerful than competitors. Generalized and extensible approaches offer this potential to him and are often picked up for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design.
 
 Your designs are
 * extensible and foresighted that even bigger requirement changes can be solved with less effort or optimally without code changes.
@@ -290,13 +294,15 @@ Principles you rather disregard
 * UP
 
 Strengths
-* Solutions are flexible to use and offer multiple extension points to add more functionalities or to exchange current used technologies.
-* It can save time in the long run when the whole infrastructure is available.
-* Interfaces typically stay stable.
+* Solutions are flexible to use and offer multiple extension points to add more functionality or to exchange current used technologies.
+* Foresighted solutions can save time in the long run when the whole infrastructure is available.
+* Interfaces/APIs typically remain stable.
 
 Suggestions
-* Simplify all areas where generic is not really necessary. It saves time and reduces complexity especially for others that are maybe not that fast in adapting to software of others.
-* Keep an eye on what you are mixing up. Too many combinations lead to instability or incompatibility.
+* Think about simplifying those areas where generic is not really necessary. It saves time and reduces complexity especially for others that are maybe not that fast in adapting complex code.
+* Keep an eye on what you are mixing up. Too many combinations lead to instability or incompatibility. Sometimes less is more.
+* Not every technology keeps its promises. Have a look also into the details and not only on the promised boosting effects.
+
 
 Further reading
 * 
@@ -310,7 +316,7 @@ Attributes
 * Powerful, Abstract, Pragmatic, Robust
 
 Description
-* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer!
+* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer! He uses time-tested technologies he also proved by himself. Each element of a system has its right place and its purpose and all have to play well with each other. Stability is an important topic for him because it will count on his reputation if his solution will prove the test of time or not. Pragmatic means in his context that there is a limit on all actions like planning, building, stabilizing and so on and this is the customers wish or the given circumstances like time and money.
 
 Your designs are
 * well planned and focused on customer needs with the oppurtunity to offer more than only the expected.
@@ -325,11 +331,14 @@ Principles you rather disregard
 * KISS
 
 Strengths
-* There is almost nothing an engineer cannot do.
+* There is almost nothing an engineer cannot do. Trust and reliability can be expected.
+* His solutions are well planned and he has a good structure or process to reach goals step by step.
 
 Suggestions
 * Good and planned solutions take time. Sometimes there is not enough available and you have to decide what part should be skipped. Be sure to skip the right things!
 * Engineers can become demotivated very fast if they will be less challenged.
+* Keep limits on track especially when they are not specified precisely because engineers tend to overengineer otherwise. 
+
 
 Further reading
 * 
@@ -408,7 +417,7 @@ Attributes
 * Powerful, Concrete, Pragmatic, Technologic
 
 Description
-* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focussed on a concrete task using any (dusky) technology that seems to be helpful.
+* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focussed on a concrete task using any (dusky) technology that seems to be helpful. He is driven by the incredible possibilities he can do just with a keyboard. He thinks in bits or in code and also takes shortcuts if there are any or if the pure way takes too long. Several interesting technologies will be investigated in detail to get to know how it really works and how the whole power can be unleashed.
 
 Your designs are
 * full of hidden gems. The combination of powerful elements and several technologies can become very complex.
@@ -429,7 +438,7 @@ Strengths
 Suggestions
 * Be careful with playing around it can consume time when you loose focus on the real goal.
 * Combinations of too many powerful artifacts can lead to complex and instable systems.
-* Keep an eye on the design. It is much more than linking artifacts together.
+* Keep an eye on the design and the interaction of all elements. It is much more than linking artifacts together.
 
 Further reading
 * 
