@@ -518,7 +518,7 @@ Attributes
 * Powerful, Concrete, Idealistic, Robust
 
 Description
-* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you\'ve created a masterpiece. You know the tiniest details of your code and certaily there are many of them. Your designs are sophisticated but they work perfectly fine.
+* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. You know the tiniest details of your code and certainly there are many of them. Your designs are sophisticated but they work perfectly fine.
 
 Your designs are
 * Full of carefully crafted details
@@ -536,7 +536,7 @@ Strengths
 * You are very good at writing code which exactly does what you want it to do
 
 Suggestions
-* Don't get lost in the details. Thers is some business which depends on you.
+* Don't get lost in the details. There is some business which depends on you.
 * Keep in mind that your colleagues may need to understand your code; it's not enough to make calling it foolproof; at some time in the future somebody else might have to make changes to your code for some or the other reason. Maybe you are sick or on vacation, maybe you've left the company, or maybe your code is so great that some other team likes to use and adapt it to their particular needs.
 
 Further reading
