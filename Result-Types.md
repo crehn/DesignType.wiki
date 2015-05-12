@@ -257,7 +257,7 @@ Programming is
 * Like growing a tree
 
 Principles you probably like
-* KISS, MIMC, DRY, UP, ECV
+* KISS, DRY, ECV, Gall's Law
 
 Principles you rather disregard
 * GP, ML, MP
@@ -365,10 +365,10 @@ Principles you probably like
 * GP, LC, MP, TdA/IE 
 
 Principles you rather disregard
-* KISS, RoE, IH/E, PSU
+* KISS, RoE, PSU
 
 Strengths
-* Given enough time Einstein can solve almost every problem.
+* Given enough time Einstein can solve almost any problem.
 
 Suggestions
 * Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
@@ -380,7 +380,7 @@ Further reading
 Notes
 * 
 
-## PAIR: The Architect (NAME NOT MATCHING (?))
+## PAIR: The Architect
 
 Attributes
 * Powerful, Abstract, Idealistic, Robust
@@ -395,7 +395,7 @@ Programming is
 * like building a house
 
 Principles you probably like
-* GP, LC, ML, MP, IH/E, PSU
+* GP, LC, ML, MP, IH/E
 
 Principles you rather disregard
 * KISS, RoE, Gall's Law
