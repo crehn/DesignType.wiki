@@ -170,8 +170,8 @@ Suggestions
 
 
 Further reading
-* The Duct Tape Programmer
-* Worse is better
+* The Duct Tape Programmer: http://www.joelonsoftware.com/items/2009/09/23.html
+* Worse is better: http://www.jwz.org/doc/worse-is-better.html
 
 
 ## SCPR: The Craftsman  
@@ -407,7 +407,7 @@ Suggestions
 * Your colleagues may like to start coding earlier than you. This is not necessarily a shortcoming. It's just another way of building software with its own advantages and disadvantages. Find a way to cooperate with them although they think differently.
 
 Further reading
-* 
+* http://www.joelonsoftware.com/articles/fog0000000018.html
 
 Notes
 * 
