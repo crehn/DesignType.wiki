@@ -4,7 +4,7 @@ Attributes
 * Simple, Abstract, Pragmatic, Technologic
 
 Description
-* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. He picks up technologies with a focus on getting things done very fast without writing too much code by himself (also based on a natural lazyness) but also with a view on what fits together in a big picture. He does not aim on too much foresighted design but keeps things simple readable and understandable. Trade-offs are typically made for quick wins which may include design or layer violations. He also avoids too much magic like code manipulation during runtime or too many indirections and prefers explicit calls instead.
+* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. He picks up technologies with a focus on getting things done very fast without writing too much code by himself (also based on a natural laziness) but also with a view on what fits together in a big picture. He does not aim on too much foresighted design but keeps things simple readable and understandable. Trade-offs are typically made for quick wins which may include design or layer violations. He also avoids too much magic like code manipulation during runtime or too many indirections and prefers explicit calls instead.
 
 Your designs are
 * natural simple focusing on combining several technologies or frameworks.
@@ -25,7 +25,7 @@ Strengths
 
  
 Suggestions
-* Keep interfaces more in focus to get your design more foresighted, flexible and especially exchangable for libraries. Otherwise requirement changes can lead to big refactoring session.
+* Keep interfaces more in focus to get your design more foresighted, flexible and especially exchangeable for libraries. Otherwise requirement changes can lead to big refactoring session.
 * Use quality metrics for the architecture to avoid own violations of your design that may have big impacts to your systems.
 * Keep an eye on stability. Not every new technology keeps its promises. And defensive programming maybe cost more effort but is often worth it.
 
@@ -248,7 +248,7 @@ Attributes
 * Simple, Concrete, Idealistic, Robust
 
 Description
-* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. By trimming at the right time the right branches, you'll get a nice tree that fulfills its purpose. 
+* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees donÄt follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape.
 
 Your designs are
 * Naturally growing and constantly improving and adapting to new requirements
@@ -260,7 +260,7 @@ Principles you probably like
 * KISS, MIMC, DRY, UP, ECV
 
 Principles you rather disregard
-* GP
+* GP, ML, MP
 
 Strengths
 * Gardeners can handle changing requirements and evolving software quite well.
