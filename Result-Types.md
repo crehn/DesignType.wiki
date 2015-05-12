@@ -77,7 +77,7 @@ Attributes
 * Simple, Abstract, Idealistic, Technologic
 
 Description
-Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned plotline is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. An author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors can be passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much.
+Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned plotline is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. An Author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors can be passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much.
 
 Your designs are
 * like a good novel -- well thought out and still elegant
@@ -89,7 +89,7 @@ Principles you probably like
 * KISS, MP, PSU, TdA/IE 
 
 Principles you rather disregard
-* 
+* GP, ECV
 
 Strengths
 * Elegant solutions, nicely balancing all relevant aspects of the problem
@@ -104,16 +104,16 @@ Further reading
 Notes
 * 
 
-## SAIR: The Director or The Professor
+## SAIR: The Space Probe Engineer
 
 Attributes
 * Simple, Abstract, Idealistic, Robust
 
 Description
-* 
+* Space probes show how great software can be. They can fly for a decade performing complex maneuvers, precisely find their way to ridiculously tiny pieces of rock in outer space and may even land on them automatically. Space probes are marvelous pieces of technology and the Space Probe Engineer strives to build software which is equally robust and does precisely what it is supposed to. He likes simple, no-frills solutions based on technology which stood the test of time. You can be sure: the code a Space Probe Engineer writes will be rock-solid.
 
 Your designs are
-* well-thought-out, standardized, and conservative
+* well-thought-out, standardized, robust, and conservative
 
 Programming is
 * A serious business
@@ -122,17 +122,18 @@ Principles you probably like
 * KISS, MIMC, ML, MP, IH/E, PSU, UP, TdA/IE 
 
 Principles you rather disregard
-* 
+* GP, ECV
 
 Strengths
-* 
+* You produce stable, high-quality software
 
 Suggestions
+* Not every piece of software is an aerospace application or needs to be built like one. 
 * Constantly put into question and reconsider what you think you know. There may be more than one truth.
-* Don't get left behind by evolving technology. Much may be hype but something is progress.
+* Don't get left behind by evolving technology. Much may be hype but something is actually progress.
 
 Further reading
-* 
+* https://en.wikipedia.org/wiki/Rosetta_(spacecraft)
 
 Notes
 * 
