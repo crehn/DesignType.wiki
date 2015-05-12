@@ -487,25 +487,28 @@ Attributes
 * Powerful, Concrete, Idealistic, Technologic
 
 Description
-* 
+* The code is the code is the code. The Artist loves code, feels code, breaths code. Coding is an art and you need to be an Artist to really understand that. Code can be beautiful and the Artist strives to create beauty in everything he writes. Beautiful code is sophisticated, nicely arranged and powerful in its expression. 
+Artistic code is thought-provoking. It makes you think and gives you new ideas every time you explore another aspect of it. Unfortunately not everybody is able to see its beauty. There are people who admire the Artist and others who 'll stay philistines.
 
 Your designs are
-* 
+* Artistic -- and artificial
 
 Programming is
 * An art
 
 Principles you probably like
-* GP, DRY
+* GP, DRY, LSP, ECV, DIP
 
 Principles you rather disregard
-* KISS, RoE, ML
+* KISS, MIMC, RoE, ML, MP, PLS, IAP
 
 Strengths
-* 
+* Artists care about their code, they strive for quality and foresighted, powerful solutions
 
 Suggestions
-* 
+* Keep in mind that software is meant to fulfill business needs. Producing beautiful software is nice but typically you are rather payed for producing business value. You may consider that sad but it's reality. Try to distinguish where you can produce art and where you have to restrain yourself. You don't have to give up beauty completely. If it makes you happy, then you should produce some art every now and then. A happy developer is always better and more productive than an unhappy one. You may tell that people who don't understand your passion. Just try and find a balance between beauty and business needs.
+* Others may find it difficult to understand your code. But one day this might be necessary. Maybe you are sick or on vacation, maybe you left the company for some reason. The colleague who gets to change or use your code has to get the chance to understand it -- even if he isn't an Artist like you. You may want to learn how to build simple and elegant solutions. There is beauty in simplicity, too.
+* You may find it difficult to agree with your colleagues when you argue about you code or some design decision to make. Some of your colleagues may be Artists too and just follow a different style. Others aren't Artists at all and have a totally different view on software development. Maybe your colleagues are wrong; but maybe they you are both right. Try and find out what is true and find a way to make a decision, a compromise and maybe even find consensus.
 
 Further reading
 * 
@@ -519,7 +522,7 @@ Attributes
 * Powerful, Concrete, Idealistic, Robust
 
 Description
-* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. You know the tiniest details of your code and certainly there are many of them. Your designs are sophisticated but they work perfectly fine.
+* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine.
 
 Your designs are
 * Full of carefully crafted details
