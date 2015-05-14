@@ -347,43 +347,10 @@ Further reading
 Notes
 * 
 
-## PAIT: Einstein
+## PAIT: The Architect
 
 Attributes
 * Powerful, Abstract, Idealistic, Technologic
-
-Description
-* Einstein can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands Einstein's code but one can be sure: it's a masterpiece.
-
-Your designs are
-* Well thought-out and sophisticated but sometimes a bit over the top.
-
-Programming is
-* Infinite
-
-Principles you probably like
-* GP, LC, MP, TdA/IE 
-
-Principles you rather disregard
-* KISS, RoE, PSU
-
-Strengths
-* Given enough time Einstein can solve almost any problem.
-
-Suggestions
-* Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
-* Keep in mind that your system shall fulfill some business needs. And 80% of the benefit now is often more more economical than a 100% solution later. Learn how to build software iteratively to provide benefits early on.
-
-Further reading
-* 
-
-Notes
-* 
-
-## PAIR: The Architect
-
-Attributes
-* Powerful, Abstract, Idealistic, Robust
 
 Description
 * A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time.
@@ -408,6 +375,39 @@ Suggestions
 
 Further reading
 * http://www.joelonsoftware.com/articles/fog0000000018.html
+
+Notes
+* 
+
+## PAIR: The Professor
+
+Attributes
+* Powerful, Abstract, Idealistic, Robust
+
+Description
+* The Professor can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands The Professor's code but one can be sure: it's a masterpiece.
+
+Your designs are
+* Well thought-out and sophisticated but sometimes a bit over the top.
+
+Programming is
+* Infinite
+
+Principles you probably like
+* GP, LC, MP, TdA/IE 
+
+Principles you rather disregard
+* KISS, RoE, PSU
+
+Strengths
+* Given enough time The Professor can solve almost any problem.
+
+Suggestions
+* Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
+* Keep in mind that your system shall fulfill some business needs. And 80% of the benefit now is often more more economical than a 100% solution later. Learn how to build software iteratively to provide benefits early on.
+
+Further reading
+* 
 
 Notes
 * 
