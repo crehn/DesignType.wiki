@@ -170,7 +170,7 @@ Suggestions
 
 
 Further reading
-* The Duct Tape Programmer: http://www.joelonsoftware.com/items/2009/09/23.html
+* Fire Fighters are sometimes called [duct tape programmers](http://www.joelonsoftware.com/items/2009/09/23.html). This is meant in a positive sense but [not everyone likes this attribute](http://www.jwz.org/blog/2009/09/that-duct-tape-silliness/) and of course, everything has [two sides)(http://jeffreypalermo.com/blog/debunking-the-duct-tape-programmer/). 
 * Worse is better: http://www.jwz.org/doc/worse-is-better.html
 
 
