@@ -374,7 +374,7 @@ Suggestions
 * Your colleagues may like to start coding earlier than you. This is not necessarily a shortcoming. It's just another way of building software with its own advantages and disadvantages. Find a way to cooperate with them although they think differently.
 
 Further reading
-* http://www.joelonsoftware.com/articles/fog0000000018.html
+* The Architect is a type of developer who has the potential of being loved or hated. Critics call him an  [architecture astronaut](http://www.joelonsoftware.com/articles/fog0000000018.html) while others [praise his foresightedness](http://quoderat.megginson.com/2007/01/04/in-praise-of-architecture-astronauts/).
 
 Notes
 * 
