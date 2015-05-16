@@ -4,10 +4,10 @@ Attributes
 * Simple, Abstract, Pragmatic, Technologic
 
 Description
-* The Technician loves to use the power of technologies combining it to something that helps him to achieve his goals in a very efficient manner. He picks up technologies with a focus on getting things done very fast without writing too much code by himself (also based on a natural laziness) but also with a view on what fits together in a big picture. He does not aim on too much foresighted design but keeps things simple readable and understandable. Trade-offs are typically made for quick wins which may include design or layer violations. He also avoids too much magic like code manipulation during runtime or too many indirections and prefers explicit calls instead.
+* The Technician loves to use the power of technologies and combines them to something that helps him achieve his goals in an efficient way. He picks technologies in order to get things done fast without writing too much own code. This can be seen as laziness but the Technician is also convinced that you shouldn't reinvent the wheel. Not all technologies fit together nicely so the Technician tries to take on a whole systems' view when composing them. He does not aim for too much foresighted designs but keeps things simple, readable, and understandable. Trade-offs are typically made for quick wins. Technology is meant to serve you, not to constrain you. In the end it's the result that counts not the number of lines you wrote. 
 
 Your designs are
-* natural simple focusing on combining several technologies or frameworks.
+* natural and simple; focusing on combining several technologies or frameworks.
 
 Programming is
 * a technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
@@ -16,25 +16,24 @@ Principles you probably like
 * KISS, MIMC, RoE 
 
 Principles you rather disregard
-* UP 
+* UP, ML, EUHM
 
 Strengths
 * Knows what is up to date with a good overview about pros and cons of several technologies.
 * Code and design are normally easy to understand.
-* Very fast in delivering solutions by using existing frameworks and combining it in a simple and pragmatic way.
-
+* Very fast in delivering solutions by using existing frameworks and combining them in a simple and pragmatic way.
  
 Suggestions
-* Keep interfaces more in focus to get your design more foresighted, flexible and especially exchangeable for libraries. Otherwise requirement changes can lead to big refactoring session.
-* Use quality metrics for the architecture to avoid own violations of your design that may have big impacts to your systems.
-* Keep an eye on stability. Not every new technology keeps its promises. And defensive programming maybe cost more effort but is often worth it.
-
+* Keep in mind that not all libraries and frameworks are stable. Be prepared that they change. Ideally your architecture allows you to exchange potentially unstable libraries for other ones without changing too much of your system. Otherwise requirement changes or version updates can lead to big refactoring sessions.
+* Use quality metrics for the architecture to avoid own violations of your design that may have a big impact on your systems.
+* Keep an eye on stability. Not every new technology keeps its promises. Also defensive programming maybe cost some time but is often worth it.
 
 Further reading
 * 
 
 Notes
-* 
+* Maybe the current definition of a technician is a bit too narrow. Certainly there are Technicians who just combine libraries and write some glue code. But there are also Technicians who don't. I would consider SF one of the latter ones.
+
 
 ## SAPR: The Construction Manager
 
@@ -42,10 +41,10 @@ Attributes
 * Simple, Abstract, Pragmatic, Robust
 
 Description
-* The Construction Manager loves to work like on a construction site. There is a plan, everybody works hand in hand to reach the aimed goal in a very quick and efficient manner also focused on working solutions that stand the test of (a certain) time. The most matching motto is: Getting things done. He rather implements by himself then choosing the wrong and instable framework He knows very well about his abilities and has a natural aloofness to foreign technologies that did not proof its maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too much sophisticated and complex constructs in his design. He prefers simple craftsmanship that is finished first when his feeling about robustness has been fulfilled by either manual or automated tests regarding not only the happy path but also in variants.
+* The Construction Manager loves to work like on a construction site. There is a plan and everybody works hand in hand to reach the aimed goal. He focuses on working solutions that are built on proven technologies. This ensures that the result will stand the test of time. The most matching motto is: Getting things done. He rather implements by himself than choosing the wrong and maybe instable framework. He knows very well about his abilities and has reservations about foreign technologies that did not proof their maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too many sophisticated and complex constructs in his design. He prefers simple craftsmanship which tells him not to finish before a certain level of robustness has been shown by manual or automated tests. Of course testing only the happy path is not enough here.
 
 Your designs are
-* Reasonably planned without unnecessary complexity and stable in itself and at its interfaces.
+* stable and reasonably planned without unnecessary complexity
 
 Programming is
 * Creating something out of dirt with your own hands.
@@ -61,8 +60,9 @@ Strengths
 * Code and design are normally easy to understand.
 
 Suggestions
-* Keep your technical knowledge up to date to avoid building too much by your own that an existing library could do.
-* Keep your design flexible and extensible if you will have an answer for continuous requirement changes.
+* Keep your technical knowledge up to date to avoid building too much on your own that an existing library could do.
+* Don't get left behind by evolving technology.
+* Keep your design flexible and extensible to be prepared for continuous requirement changes.
 * Don't forget the trade-offs you made for increasing development speed.
 
 Further reading
@@ -210,7 +210,6 @@ Further reading
 
 Notes
 * 
-
 
 ## SCIT: The Craftsman  
 
