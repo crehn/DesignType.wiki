@@ -147,7 +147,7 @@ Description
 * The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the internet. He thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
-* Effective and always focussed on a current problem you want to solve.
+* Effective and always focused on a current problem you want to solve.
 
 Programming is
 * Problem solving
@@ -160,7 +160,7 @@ Principles you rather disregard
 
 Strengths
 * Effective and efficient problem solver.
-* Code is normally easy to understand, design is more or less splited in problem cases.
+* Code is normally easy to understand, design is more or less split in problem cases.
 * Knows a big bandwidth on instruments he can use or misuse for doing something.
 
 Suggestions
@@ -174,73 +174,77 @@ Further reading
 * Worse is better: http://www.jwz.org/doc/worse-is-better.html
 
 
-## SCPR: The Craftsman  
+## SCPR: The Ninja
 
 Attributes
 * Simple, Concrete, Pragmatic, Robust
 
 Description
-* The Craftsman focuses on software development as a craftsmanship and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. His orientation is to deliver a working and very robust piece (e.g. module) of a software system without any flourish. Unnecessary or unrequested things will be omitted for keeping the result clean and well crafted. He is willing to do trade-offs if there is a concrete customer wish but one has to convince him if it will be contrary to his craftsmanship reputation. 
+* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market.
 
 Your designs are
-* aligned to your current order according to your craft. 
+* often unobtrusive but sometimes rough
 
 Programming is
-* applying your practiced skills.
+* the fulfillment of a task
 
 Principles you probably like
-* KISS, MIMC, RoE 
+* KISS, MIMC, RoE
 
 Principles you rather disregard
-* GP, MP, PSU, ML, TdA/IE 
+* GP, MP, ML
 
 Strengths
-* Delivers fast stable solutions oriented on customer needs.
-* Is very keen to develop according to his understanding of the craft.
+* Efficient and effective problem solvers
+* Can also work well with legacy code
 
 Suggestions
-* Keep an eye on what is happening left and right to stay up to date and to avoid focussing on your core capabilities only.
-* Try to widen your perspective to apply more than only your own perspective to the design.
+* Try not to be too violent. You shouldn't kill innocent bystanders and you shouldn't sacrifice architectural constraints in order to do a quick job. Remember that as a Ninja, you have to be quick *and* sneaky.
+* You are here to fulfill the task. Thats correct. But keep in mind that there may be an ultimate goal. Try to align your measures with that goal, too.
+* You most likely don't have a problem with your fellow Ninja colleagues. But there may also be other colleagues who aren't as fast and sneaky as you are. And that's totally fine. 
 
 Further reading
-* 
+* The Ninja is a nice far-east metaphor for a software developer. Although not strictly connected to Ninjas, there is a nice website containing many pseudo-far-east stories for software developers: [The Codeless Code](http://thecodelesscode.com)
 
 Notes
 * 
 
-## SCIT: The Poet
+
+## SCIT: The Craftsman  
 
 Attributes
 * Simple, Concrete, Idealistic, Technologic
 
 Description
-* There are numerous parts of a software system and each has its very own way of being a perfectly shaped and elegantly crafted piece of code. Good code is like a good poem: the more you read it the more you realize its beauty. A poet cares about every line of code, about every identifier and every method signature. 
+* The Craftsman sees software development as a craft and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. While he cares about his craft and never does a sloppy job, he also avoids cruft and prefers simple, no-frills solutions. Unnecessary or unrequested things will be omitted for keeping the result clean. Therefore he doesn't waste time on the drawing board and rather starts working right away to produce business value fast. Instead he relies on his professional skills and the practices he constantly trains and enhances. The Craftsman is aware that he is hired to produce business value. So he is willing to do trade-offs in order to fulfill the customer's requirements but only to the extend that doesn't harm his reputation as a professional craftsman.
 
 Your designs are
-* neat and tidy in every little bit
+* carefully crafted, simple, straightforward, and without bells and whistles
 
 Programming is
-* full of interesting details
+* a craft
 
 Principles you probably like
-* KISS, DRY, ECV
+* KISS, MIMC, RoE, SLA, SRP, ECV
 
 Principles you rather disregard
-* MP, ADP
+* GP, MP, PSU, ML, TdA/IE 
 
 Strengths
-* The code is easy to read and understand.
-* Poets optimize little details and produce simple, self-contained modules.
+* Delivers fast and stable solutions oriented on customer needs.
+* Is very keen to develop according to his understanding of the craft.
 
 Suggestions
-* A system is more than the sum of its parts. You may find yourself looking at the software with a magnifying glass only. Step back once in a while and think of the system as a whole.
-* Even if you prefer thinking directly in terms of code, this may not be the best way to communicate with your colleagues unless they have a similar way of thinking. Others may prefer getting an overview using a drawing of some kind. You don't have to depict every details (and you shouldn't) -- a rough sketch may be enough. But some people need that.
+* Try to step back every now and then and look at the system as a whole. 
+* Even if you don't need that, your colleagues may like having coarse architecture sketches or the like. The next time a colleague has a question, try using a white board to explain how the software works. This may help communicating software designs. Furthermore it might give you ideas on how to improve and simplify your designs even further.
 
 Further reading
-* 
+* Nowadays software development is frequently seen as a craft. Some say [software craftsmanship](https://en.wikipedia.org/wiki/Software_craftsmanship) rather than software engineering is a suitable metaphor to describe the development of high-quality software. The [Manifesto for Software Craftsmanship](http://manifesto.softwarecraftsmanship.org/) describes the values of software craftsmanship and presents a comprehensive list of links about the topic.
+* One of the most famous software craftsmen is Robert C. Martin (aka "Uncle Bob"). You may want to read his books and/or his [blog](http://blog.cleancoder.com/).
 
 Notes
 * 
+
 
 ## SCIR: The Gardener
 
