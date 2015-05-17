@@ -4,7 +4,7 @@ Attributes
 * Simple, Abstract, Pragmatic, Technologic
 
 Description
-* The Technician loves to use the power of technologies and combines them to something that helps him achieve his goals in an efficient way. He picks technologies in order to get things done fast without writing too much own code. This can be seen as laziness but the Technician is also convinced that you shouldn't reinvent the wheel. Not all technologies fit together nicely so the Technician tries to take on a whole systems' view when composing them. He does not aim for too much foresighted designs but keeps things simple, readable, and understandable. Trade-offs are typically made for quick wins. Technology is meant to serve you, not to constrain you. In the end it's the result that counts not the number of lines you wrote. 
+* The best invention of all time is the tool box. For each task there is the right tool and the Technician is sure that it is in the tool box. The Technician loves to use the power of technologies and combines them to something that helps him achieve his goals in an efficient way. This can be seen as laziness but the Technician is also convinced that you shouldn't reinvent the wheel. Not all technologies fit together nicely so the Technician tries to take on a whole systems' view when composing them. He does not aim for too much foresighted designs but keeps things simple, readable, and understandable. The Technician knows: If you want to be efficient, you should use the right tool, not as much tools as possible. Trade-offs are typically made for quick wins. Technology is meant to serve you, not to constrain you. In the end it's the result that counts not the number of lines you wrote. 
 
 Your designs are
 * natural and simple; focusing on combining several technologies or frameworks.
@@ -32,7 +32,7 @@ Further reading
 * 
 
 Notes
-* Maybe the current definition of a technician is a bit too narrow. Certainly there are Technicians who just combine libraries and write some glue code. But there are also Technicians who don't. I would consider SF one of the latter ones.
+* Maybe the current definition of a technician is a bit too narrow. Certainly there are Technicians who just combine libraries and write some glue code. But there are also Technicians who don't. I would consider SF one of the latter ones. For that reason I changed the working a bit and made the difference to the Magician clearer.
 
 
 ## SAPR: The Construction Manager
@@ -285,19 +285,19 @@ Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* For the Mage sufficiently advanced technology is indistinguishable from magic. And software is a particularly nice one. He knows much about complicated elements and loves to combine it to even more powerful arrangements others are not able to build. He continuously scans new technologies that empower his inventory especially with focus to be faster and more powerful than competitors. Generalized and extensible approaches offer this potential to him and are often picked up for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design.
+* For the Magician sufficiently advanced technology is indistinguishable from magic -- and software is a particularly nice one. Each library, each framework, and each technology is like a spell, a potion, or a wand. The more you know about them, the more of them you are able to use, the more powerful you are. By combining the right technologies you can solve almost any problem without much manual work. In that way you can build more complex and more powerful software than others are able to build. The Magician continuously looks for new technologies that may make him even more powerful. Generalized and extensible approaches offer this potential to him and are often picked for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design.
 
 Your designs are
-* extensible and foresighted that even bigger requirement changes can be solved with less effort or optimally without code changes.
+* extensible and foresighted
 
 Programming is
 * like magic
 
 Principles you probably like
-* GP
+* GP, LC
 
 Principles you rather disregard
-* UP
+* UP, ML, MIMC
 
 Strengths
 * Solutions are flexible to use and offer multiple extension points to add more functionality or to exchange current used technologies.
@@ -305,9 +305,9 @@ Strengths
 * Interfaces/APIs typically remain stable.
 
 Suggestions
-* Think about simplifying those areas where generic is not really necessary. It saves time and reduces complexity especially for others that are maybe not that fast in adapting complex code.
-* Keep an eye on what you are mixing up. Too many combinations lead to instability or incompatibility. Sometimes less is more.
-* Not every technology keeps its promises. Have a look also into the details and not only on the promised boosting effects.
+* Think about simplifying those areas where generality is not really necessary. It saves time and reduces complexity especially for others that are maybe not that fast in understanding complex code.
+* Keep an eye on what you combine. Too many dependencies lead to instability or problems with incompatible versions. Sometimes less is more.
+* Not every technology keeps its promises. Also have a look into the details and not only on the promised boosting effects.
 
 
 Further reading
