@@ -144,7 +144,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the internet. He thinks in code and continuously translates requirements into simple and effective methods.
+* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the Internet. He thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
 * Effective and always focused on a current problem you want to solve.
@@ -166,7 +166,7 @@ Strengths
 Suggestions
 * Try not to loose the big picture while focusing on problems step by step. Otherwise your design will get broken very quickly.
 * Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
-* Exchange yourself with your colleagues to stay a teamplayer and to keep your solutions fitting to the others.
+* Exchange yourself with your colleagues to stay a team player and to keep your solutions fitting to the others.
 
 
 Further reading
@@ -322,10 +322,10 @@ Attributes
 * Powerful, Abstract, Pragmatic, Robust
 
 Description
-* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer! He uses time-tested technologies he also proved by himself. Each element of a system has its right place and its purpose and all have to play well with each other. Stability is an important topic for him because it will count on his reputation if his solution will prove the test of time or not. Pragmatic means in his context that there is a limit on all actions like planning, building, stabilizing and so on and this is the customers wish or the given circumstances like time and money.
+* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer! He uses time-tested technologies he also examined by himself. Each element of a system has its right place and its purpose and all have to play well with each other. Stability is an important topic for him because it will influence his reputation  whether his solution will stand the test of time or not. Nvertheless the Engineer is also pragmatic in the sense that there is a limit on all actions like planning, building, stabilizing and so on, which is the customer's wish or the given circumstances like time and money.
 
 Your designs are
-* well planned and focused on customer needs with the oppurtunity to offer more than only the expected.
+* well planned and focused on customer needs with the opportunity to offer more than only the expected.
 
 Programming is
 * An engineering discipline.
@@ -337,13 +337,13 @@ Principles you rather disregard
 * KISS
 
 Strengths
-* There is almost nothing an engineer cannot do. Trust and reliability can be expected.
+* There is almost nothing an engineer cannot do. Proficiency and reliability can be expected.
 * His solutions are well planned and he has a good structure or process to reach goals step by step.
 
 Suggestions
 * Good and planned solutions take time. Sometimes there is not enough available and you have to decide what part should be skipped. Be sure to skip the right things!
-* Engineers can become demotivated very fast if they will be less challenged.
-* Keep limits on track especially when they are not specified precisely because engineers tend to overengineer otherwise. 
+* Engineers can become demotivated very fast if they are not challenged enough.
+* Engineers tend to overengineer. Keep the project constraints in mind -- especially if they are not specified precisely. 
 
 
 Further reading
@@ -423,7 +423,7 @@ Attributes
 * Powerful, Concrete, Pragmatic, Technologic
 
 Description
-* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focussed on a concrete task using any (dusky) technology that seems to be helpful. He is driven by the incredible possibilities he can do just with a keyboard. He thinks in bits or in code and also takes shortcuts if there are any or if the pure way takes too long. Several interesting technologies will be investigated in detail to get to know how it really works and how the whole power can be unleashed.
+* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focused on a concrete task using any (dusky) technology that seems to be helpful. He is driven by the incredible possibilities he can do just with a keyboard. He thinks in bits or in code and also takes shortcuts if there are any or if the pure way takes too long. Several interesting technologies will be investigated in detail to get to know how it really works and how the whole power can be unleashed.
 
 Your designs are
 * full of hidden gems. The combination of powerful elements and several technologies can become very complex.
@@ -439,7 +439,7 @@ Principles you rather disregard
 
 Strengths
 * Solutions are up to date with current technologies. He even knows about upcoming things.
-* Good isolated components can be extremly powerful, revolutionize concepts and replace existing components.
+* Good isolated components can be extremely powerful, revolutionize concepts and replace existing components.
 
 Suggestions
 * Be careful with playing around it can consume time when you loose focus on the real goal.
@@ -458,13 +458,13 @@ Attributes
 * Powerful, Concrete, Pragmatic, Robust
 
 Description
-* The sorcerer likes to evoke powerful spells he can rely on its effect. This means that he is very focussed on the conrete details of his code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. He can sacrifice too generic approaches by more explicit ones for sake of delivering faster but there has to be someone forcing him. Work is over when his building block acts like he expects both in functionality as well as in stability.
+* The sorcerer likes to cast powerful spells and he can rely on their effect. This means that he is very focused on the concrete details of his code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. He can sacrifice too generic approaches by more explicit ones for sake of delivering faster but there has to be someone forcing him. Work is over when his building block acts like he expects both in functionality as well as in stability.
 
 Your designs are
 * robust working and reusable solutions.
 
 Programming is
-* feeling the code grow to something magnificient
+* feeling the code grow to something magnificent
 
 Principles you probably like
 * GP
