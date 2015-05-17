@@ -458,33 +458,35 @@ Attributes
 * Powerful, Concrete, Pragmatic, Robust
 
 Description
-* The sorcerer likes to cast powerful spells and he can rely on their effect. This means that he is very focused on the concrete details of his code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. He can sacrifice too generic approaches by more explicit ones for sake of delivering faster but there has to be someone forcing him. Work is over when his building block acts like he expects both in functionality as well as in stability.
+* The sorcerer likes to cast powerful spells and he can rely on their effect. This means that he is very focused on the concrete details of the code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. If you demand, the Sorcerer can be very pragmatic in his means. This can result in violating architectural constraints or in sacrificing some of the generality for some more explicit solutions.
 
 Your designs are
-* robust working and reusable solutions.
+* like a good magic potion: edible, not overly exact but surely powerful
 
 Programming is
 * feeling the code grow to something magnificent
 
 Principles you probably like
-* GP
+* GP, ML
 
 Principles you rather disregard
-* MP
+* MP, KISS, UP, PSU
 
 Strengths
-* Deliverables are stable and reusable.
-* He is good in adapting also to complex code as well as in optimizing existing one.
+* Sorcerers can work well with large complex code bases and legacy code.
+* They are also good in optimizing existing one.
 
 Suggestions
-* You tend to loose the view for the big picture. Keep in mind how all elements belong to each other.
-* Keep time in mind. Personal satisfaction with a piece of software normally has an economical limit.
+* Sorcerers tend to loose the view for the big picture. Step back once in a while and look if something can be improved. Maybe you will realize that something is unnecessary. You may then remove it and exchange it for something more helpful.
+* You may like low-level (performance) optimizations. This may be fun but it's often better to optimize readability first and do low-level optimizations only when you are sure that you need them.
+* Keep time in mind. Personal satisfaction is a good thing as it keeps you motivated and efficient. On the other hand there are normally economical constraints. Find a suitable compromise.
 
 Further reading
 * 
 
 Notes
-* 
+* A part of the Sorcerers are those who like using pointers and all this low-level stuff in order to "optimize" something or just because they can. So I don't think we can say that their deliverables are "stable and reusable", etc. For that reason, I've changed the description an bit.
+
 
 ## PCIT: The Artist
 
