@@ -395,7 +395,7 @@ Attributes
 * Powerful, Abstract, Idealistic, Technologic
 
 Description
-* The Professor can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands The Professor's code but one can be sure: it's a masterpiece.
+* The Professor can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands The Professor's code but one can be sure: it's a masterpiece. He is aware of all the new technologic achievements and examines it to get a better understanding and also to use it for his purposes. He is excited by the academical challenge of a task which can be more interesting than the particular customers needs. Aimed his target he keeps on until it is solved.
 
 Your designs are
 * Well thought-out and sophisticated but sometimes a bit over the top.
@@ -410,7 +410,7 @@ Principles you rather disregard
 * KISS, RoE, PSU
 
 Strengths
-* Given enough time The Professor can solve almost any problem.
+* Given enough time the Professor can solve almost any problem.
 
 Suggestions
 * Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
