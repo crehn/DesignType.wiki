@@ -138,13 +138,13 @@ Further reading
 Notes
 * 
 
-## SCPT: The Fire Fighter (MacGyver)
+## SCPR: The Fire Fighter
 
 Attributes
-* Simple, Concrete, Pragmatic, Technologic
+* Simple, Concrete, Pragmatic, Robust
 
 Description
-* The Fire Fighter can fix anything with a string of duct tape. When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He knows many technologic possibilities but is also grounded enough to consult helpful code snippets from the Internet. He thinks in code and continuously translates requirements into simple and effective methods.
+* The Fire Fighter acts fast and effective to extinguish a fire or to rescue the world.  When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He relies on well known and proven technologies like his axe in his hand he absolutely knows what he is able to provoke with. And to be honest sometimes his life depends on his instruments which is the main reason why it has to be well proven. Being aware that any occurring event needs a quick solution he thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
 * Effective and always focused on a current problem you want to solve.
@@ -161,26 +161,27 @@ Principles you rather disregard
 Strengths
 * Effective and efficient problem solver.
 * Code is normally easy to understand, design is more or less split in problem cases.
-* Knows a big bandwidth on instruments he can use or misuse for doing something.
+* Knows his instruments and its abilities very well.
 
 Suggestions
 * Try not to loose the big picture while focusing on problems step by step. Otherwise your design will get broken very quickly.
 * Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
 * Exchange yourself with your colleagues to stay a team player and to keep your solutions fitting to the others.
 
-
 Further reading
 * Fire Fighters are sometimes called [duct tape programmers](http://www.joelonsoftware.com/items/2009/09/23.html). This is meant in a positive sense but [not everyone likes this attribute](http://www.jwz.org/blog/2009/09/that-duct-tape-silliness/) and of course, everything has [two sides)(http://jeffreypalermo.com/blog/debunking-the-duct-tape-programmer/). 
 * Worse is better: http://www.jwz.org/doc/worse-is-better.html
 
+Notes
+* The fire fighter is not technologic a ninja instead: yes 
 
-## SCPR: The Ninja
+## SCPT: The Ninja
 
 Attributes
-* Simple, Concrete, Pragmatic, Robust
+* Simple, Concrete, Pragmatic, Technologic
 
 Description
-* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market.
+* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market. Being hired to fulfill a specific job it does not matter how dirty they do it. In the end the result counts. But achieving their goal also means that they are very familiar with all the traditional but also the modern instruments and technologies of their guild.
 
 Your designs are
 * often unobtrusive but sometimes rough
@@ -196,10 +197,11 @@ Principles you rather disregard
 
 Strengths
 * Efficient and effective problem solvers
+* Achieve their assigned goal with all available means
 * Can also work well with legacy code
 
 Suggestions
-* Try not to be too violent. You shouldn't kill innocent bystanders and you shouldn't sacrifice architectural constraints in order to do a quick job. Remember that as a Ninja, you have to be quick *and* sneaky.
+* Try not to be too violent. You shouldn't kill innocent bystanders and you shouldn't sacrifice architectural constraints or stability in order to do a quick job. Remember that as a Ninja, you have to be quick *and* sneaky.
 * You are here to fulfill the task. Thats correct. But keep in mind that there may be an ultimate goal. Try to align your measures with that goal, too.
 * You most likely don't have a problem with your fellow Ninja colleagues. But there may also be other colleagues who aren't as fast and sneaky as you are. And that's totally fine. 
 
@@ -217,7 +219,7 @@ Attributes
 * Simple, Concrete, Idealistic, Technologic
 
 Description
-* The Craftsman sees software development as a craft and wants to master his discipline. He is reliable in his art and delivers customer oriented solutions. While he cares about his craft and never does a sloppy job, he also avoids cruft and prefers simple, no-frills solutions. Unnecessary or unrequested things will be omitted for keeping the result clean. Therefore he doesn't waste time on the drawing board and rather starts working right away to produce business value fast. Instead he relies on his professional skills and the practices he constantly trains and enhances. The Craftsman is aware that he is hired to produce business value. So he is willing to do trade-offs in order to fulfill the customer's requirements but only to the extend that doesn't harm his reputation as a professional craftsman.
+* The Craftsman sees software development as a craft and wants to master his discipline. He is reliable in his art. While he cares about his craft and never does a sloppy job, he also avoids cruft and prefers simple, no-frills solutions. Unnecessary or unrequested things will be omitted for keeping the result clean. Therefore he doesn't waste time on the drawing board and rather starts working right away to produce business value in a well crafted manner. Instead he relies on his professional skills and his practices he constantly trains and enhances to stay on a state of the art level of his craft. The Craftsman is aware that he is hired to produce business value. So he is willing to do trade-offs in order to fulfill the customer's requirements but only to the extend that doesn't harm his reputation as a professional craftsman.
 
 Your designs are
 * carefully crafted, simple, straightforward, and without bells and whistles
@@ -232,7 +234,7 @@ Principles you rather disregard
 * GP, MP, PSU, ML, TdA/IE 
 
 Strengths
-* Delivers fast and stable solutions oriented on customer needs.
+* Delivers well crafted solutions oriented on customer needs with state of the art technologies.
 * Is very keen to develop according to his understanding of the craft.
 
 Suggestions
@@ -352,7 +354,7 @@ Further reading
 Notes
 * 
 
-## PAIT: The Architect
+## PAIR: The Architect
 
 Attributes
 * Powerful, Abstract, Idealistic, Technologic
@@ -382,9 +384,9 @@ Further reading
 * The Architect is a type of developer who has the potential of being loved or hated. Critics call him an  [architecture astronaut](http://www.joelonsoftware.com/articles/fog0000000018.html) while others [praise his foresightedness](http://quoderat.megginson.com/2007/01/04/in-praise-of-architecture-astronauts/).
 
 Notes
-* 
+* from an architect I would expect that he designs stable solutions that stand the test of time (especially considering NFRs also). A prof is more experimentally. This is why I switched the last char.
 
-## PAIR: The Professor
+## PAIT: The Professor
 
 Attributes
 * Powerful, Abstract, Idealistic, Robust
@@ -417,19 +419,19 @@ Further reading
 Notes
 * 
 
-## PCPT: The Necromancer
+## PCPT: The Chef
 
 Attributes
 * Powerful, Concrete, Pragmatic, Technologic
 
 Description
-* The Necromancer is master of the black magic of coding. He loves to build up extremely powerful artifacts focused on a concrete task using any (dusky) technology that seems to be helpful. He is driven by the incredible possibilities he can do just with a keyboard. He thinks in bits or in code and also takes shortcuts if there are any or if the pure way takes too long. Several interesting technologies will be investigated in detail to get to know how it really works and how the whole power can be unleashed.
+* The chef loves to cook an awesome tasting meal with all the spices and ingredients that are available to compose. Several combinations of spices can lead to varying tastes and makes it even more interesting to try it out. And imagine all the different methodologies to cook, to blanch, to barbeque, etc. The chef is very familiar with all these technologies that enable him to enhance the perfect taste experience. But all of this aims to satisfy the guest as his customer which means that a meal has to be served before it is too cold or the guest has left the restaurant with growling stomach. For this he takes in account to also use some shortcuts like flavor enhancer from time to time or in other words: prepared code snippets. Focusing on one dish sometimes means to loose overview about the whole menu but in fact means to deliver a harmonious self-contained one.
 
 Your designs are
-* full of hidden gems. The combination of powerful elements and several technologies can become very complex.
+* a sweet arrangement of powerful elements and several technologies that can become very complex.
 
 Programming is
-* fun! It is part of your life essence.
+* tasting fun! It is part of your life essence.
 
 Principles you probably like
 * GP
