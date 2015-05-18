@@ -535,6 +535,7 @@ Attributes
 
 Description
 * A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine.
+TOO SHORT: Extension follows soon.
 
 Your designs are
 * Full of carefully crafted details
