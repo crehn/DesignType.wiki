@@ -255,7 +255,7 @@ Attributes
 * Simple, Concrete, Idealistic, Robust
 
 Description
-* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees donÄt follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape.
+* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees don't follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape.
 
 Your designs are
 * Naturally growing and constantly improving and adapting to new requirements
