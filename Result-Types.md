@@ -41,7 +41,7 @@ Attributes
 * Simple, Abstract, Pragmatic, Robust
 
 Description
-* The Construction Manager loves to work like on a construction site. There is a plan and everybody works hand in hand to reach the aimed goal. He focuses on working solutions that are built on proven technologies. This ensures that the result will stand the test of time. The most matching motto is: Getting things done. He rather implements by himself than choosing the wrong and maybe instable framework. He knows very well about his abilities and has reservations about foreign technologies that did not proof their maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too many sophisticated and complex constructs in his design. He prefers simple craftsmanship which tells him not to finish before a certain level of robustness has been shown by manual or automated tests. Of course testing only the happy path is not enough here.
+* The Construction Manager loves to work like on a construction site. There is a plan and everybody works hand in hand to reach the aimed goal. He focuses on working solutions that are built on proven technologies. This ensures that the result will stand the test of time. The most matching motto is: Getting things done. He rather implements by himself than choosing the wrong and maybe instable framework. He knows very well about his abilities and has reservations about foreign technologies that did not proof their maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too many sophisticated and complex constructs in his design. He prefers simple craftsmanship which tells him not to finish before a certain level of robustness has been shown by manual or automated tests. 
 
 Your designs are
 * stable and reasonably planned without unnecessary complexity
@@ -77,7 +77,7 @@ Attributes
 * Simple, Abstract, Idealistic, Technologic
 
 Description
-Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned plotline is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. An Author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors can be passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much.
+Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned story line is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. This also means to use state of the art technologies or in an authors words: using modern ways of composing the story line e.g. by using another way of story telling. An Author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors are passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much. 
 
 Your designs are
 * like a good novel -- well thought out and still elegant
@@ -92,17 +92,20 @@ Principles you rather disregard
 * GP, ECV
 
 Strengths
-* Elegant solutions, nicely balancing all relevant aspects of the problem
+* Solutions are not only adressing the requirements but are elegant too.
+* Keeps all aspects in mind, also the interaction of several components.
+* Up to date with state of the art technologies and its facettes.
 
 Suggestions
-* Try not to loose focus on business needs
-* Learn to accept imperfect solutions
+* Try not to loose focus on business needs. Often elegance is not expected but expensive in effort and time.
+* Learn to accept imperfect solutions.
+* Try to work step by step while the latter one makes it nice and all others before are supposed to make it work.
 
 Further reading
 *  
 
 Notes
-* 
+* MW: not really sure if Simple (and Technologic) is matching. Both lacks in description.
 
 ## SAIR: The Space Probe Engineer
 
@@ -110,7 +113,7 @@ Attributes
 * Simple, Abstract, Idealistic, Robust
 
 Description
-* Space probes show how great software can be. They can fly for a decade performing complex maneuvers, precisely find their way to ridiculously tiny pieces of rock in outer space and may even land on them automatically. Space probes are marvelous pieces of technology and the Space Probe Engineer strives to build software which is equally robust and does precisely what it is supposed to. He likes simple, no-frills solutions based on technology which stood the test of time. You can be sure: the code a Space Probe Engineer writes will be rock-solid.
+* Space probe engineers show how great software can be. They can fly for a decade performing complex maneuvers, precisely find their way to ridiculously tiny pieces of rock in outer space and may even land on them automatically. Space probes are marvelous pieces of technology and the Space Probe Engineer strives to build software which is equally robust and does precisely what it is supposed to. He likes simple, no-frills solutions based on technology which stood the test of time and keeping the big picture in mind all the time. You can be sure: the code a Space Probe Engineer writes will be rock-solid.
 
 Your designs are
 * well-thought-out, standardized, robust, and conservative
@@ -125,10 +128,11 @@ Principles you rather disregard
 * GP, ECV
 
 Strengths
-* You produce stable, high-quality software
+* You produce stable, high-quality software.
+* You do not forget anything you have to do (maybe by using your own Todo-list).
 
 Suggestions
-* Not every piece of software is an aerospace application or needs to be built like one. 
+* Not every piece of software is an aerospace application or needs to be built like one. Unimportant things can be omitted!
 * Constantly put into question and reconsider what you think you know. There may be more than one truth.
 * Don't get left behind by evolving technology. Much may be hype but something is actually progress.
 
@@ -144,7 +148,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Robust
 
 Description
-* The Fire Fighter acts fast and effective to extinguish a fire or to rescue the world.  When there is a problem, he is the one to find a simple and efficient solution for it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He relies on well known and proven technologies like his axe in his hand he absolutely knows what he is able to provoke with. And to be honest sometimes his life depends on his instruments which is the main reason why it has to be well proven. Being aware that any occurring event needs a quick solution he thinks in code and continuously translates requirements into simple and effective methods.
+* The Fire Fighter acts fast and effective to extinguish a fire or to rescue the world. When there is a problem, he is the one to find a simple and efficient solution for it like using an axe to open a closed door or to put water on fire to extinguish it. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He relies on well known and proven technologies like his axe in his hand he absolutely knows what he is able to provoke with. And to be honest sometimes his life depends on his instruments which is the main reason why it has to be well proven. Being aware that any occurring event needs a quick solution he thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
 * Effective and always focused on a current problem you want to solve.
@@ -181,13 +185,13 @@ Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market. Being hired to fulfill a specific job it does not matter how dirty they do it. In the end the result counts. But achieving their goal also means that they are very familiar with all the traditional but also the modern instruments and technologies of their guild.
+* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market or unrealized business needs for technologic gameplay. Being hired to fulfill a specific job it does not matter how dirty they do it. In the end the result counts. But achieving their goal also means that they are very familiar with all the traditional but also the modern instruments and technologies of their guild.
 
 Your designs are
 * often unobtrusive but sometimes rough
 
 Programming is
-* the fulfillment of a task
+* the fulfillment of a task with fun on acting
 
 Principles you probably like
 * KISS, MIMC, RoE
@@ -234,7 +238,7 @@ Principles you rather disregard
 * GP, MP, PSU, ML, TdA/IE 
 
 Strengths
-* Delivers well crafted solutions oriented on customer needs with state of the art technologies.
+* Delivers well crafted solutions with state of the art technologies.
 * Is very keen to develop according to his understanding of the craft.
 
 Suggestions
@@ -255,7 +259,7 @@ Attributes
 * Simple, Concrete, Idealistic, Robust
 
 Description
-* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees don't follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape.
+* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees don't follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape. Health of its plants is a very impotant thing for him. This is why he always assures that everything works fine and is stable. The love to his babies can make him doing more than necessary.
 
 Your designs are
 * Naturally growing and constantly improving and adapting to new requirements
@@ -270,10 +274,13 @@ Principles you rather disregard
 * GP, ML, MP
 
 Strengths
-* Gardeners can handle changing requirements and evolving software quite well.
+* You can handle changing requirements and evolving software quite well.
+* You are caring about the things you do and involve yourself with heardblood.
 
 Suggestions
-* Sometimes it is necessary to think about the future. How will the tree grow? What might get into the way? It will grow even better if you consider future changes to an appropriate extent.
+* Don't forget to stay up to date with new technologies. It often helps you getting things done more effective and/or more efficient.
+* Learn to put things in the trash even if it is/was your baby.
+* Respect the business needs as part of the overall perspective. Don't focus too much on specific detail needs. 
 
 Further reading
 * 
