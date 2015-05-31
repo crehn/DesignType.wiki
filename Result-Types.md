@@ -294,7 +294,7 @@ Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* For the Magician sufficiently advanced technology is indistinguishable from magic -- and software is a particularly nice one. Each library, each framework, and each technology is like a spell, a potion, or a wand. The more you know about them, the more of them you are able to use, the more powerful you are. By combining the right technologies you can solve almost any problem without much manual work. In that way you can build more complex and more powerful software than others are able to build. The Magician continuously looks for new technologies that may make him even more powerful. Generalized and extensible approaches offer this potential to him and are often picked for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design.
+* For the Magician sufficiently advanced technology is indistinguishable from magic -- and software is a particularly nice one. Each library, each framework, and each technology is like a spell, a potion, or a wand. The more you know about them, the more of them you are able to use, the more powerful you are. By combining the right technologies you can solve almost any problem without much manual work. In that way you can build more complex and more powerful software than others are able to build. The Magician continuously looks for new technologies that may make him even more powerful. Generalized and extensible approaches offer this potential to him and are often picked for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design and especially to reach his aims.
 
 Your designs are
 * extensible and foresighted
@@ -331,7 +331,7 @@ Attributes
 * Powerful, Abstract, Pragmatic, Robust
 
 Description
-* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer! He uses time-tested technologies he also examined by himself. Each element of a system has its right place and its purpose and all have to play well with each other. Stability is an important topic for him because it will influence his reputation  whether his solution will stand the test of time or not. Nvertheless the Engineer is also pragmatic in the sense that there is a limit on all actions like planning, building, stabilizing and so on, which is the customer's wish or the given circumstances like time and money.
+* The Engineer investigates the right solution by creating a good plan. His toolbox contains powerful instruments gained by many years of studies and experience. His typical motto is: There's nothing to fear for an engineer! He uses time-tested technologies he also examined by himself. Each element of a system has its right place and its purpose and all have to play well with each other. Stability is an important topic for him because it will influence his reputation whether his solution will stand the test of time or not. Nevertheless the Engineer is also pragmatic in the sense that there is a limit on all actions like planning, building, stabilizing and so on, which is the customer's wish or the given circumstances like time and money.
 
 Your designs are
 * well planned and focused on customer needs with the opportunity to offer more than only the expected.
@@ -367,7 +367,7 @@ Attributes
 * Powerful, Abstract, Idealistic, Robust
 
 Description
-* A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time. An architect picks up technologies with care because he wants to assure that his system fulfills the non functional requirements as well as standing the test of time. He has an eye for the collaboration and interaction of particular elements and plans it conscientiously.
+* A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time. An architect picks up technologies with care because he wants to assure that his system fulfills the non functional requirements as well as standing the test of time. He has an eye for the collaboration and interaction of particular elements and plans it conscientiously. He is able to offer several extensible solutions in varying designs as part of his acquired potfolio which sometimes seem to be a bit unworldly (for normal customers).
 
 Your designs are
 * planned and well-thought-out
@@ -418,6 +418,7 @@ Principles you rather disregard
 
 Strengths
 * Given enough time the Professor can solve almost any problem.
+* He has a very good (and often experienced) overview on state of the art technologies.
 
 Suggestions
 * Even if you don't have any problems with complex software, your colleagues may not be as smart as you. Avoiding complexity is often better than coping with it. Learn how to do that. Writing complex software may be fun but making software simple can be an interesting challenge too.
@@ -454,7 +455,7 @@ Strengths
 * Good isolated components can be extremely powerful, revolutionize concepts and replace existing components.
 
 Suggestions
-* Be careful with playing around it can consume time when you loose focus on the real goal.
+* Be careful with playing around. It can consume time when you loose focus on the real goal.
 * Combinations of too many powerful artifacts can lead to complex and instable systems.
 * Keep an eye on the design and the interaction of all elements. It is much more than linking artifacts together.
 
@@ -470,7 +471,7 @@ Attributes
 * Powerful, Concrete, Pragmatic, Robust
 
 Description
-* The sorcerer likes to cast powerful spells and he can rely on their effect. This means that he is very focused on the concrete details of the code and optimizes it regarding outcome and stability. He prefers time-tested technologies instead of trendy but buggy ones. If you demand, the Sorcerer can be very pragmatic in his means. This can result in violating architectural constraints or in sacrificing some of the generality for some more explicit solutions.
+* The sorcerer likes to cast powerful spells he can rely on their effect. And an effect is only worthwile when it is composed of several layers of interfluencing magic. This means that he is very focused on the concrete details of the code and optimizes it regarding its outcome and stability. He prefers ancient wisdom or in other words: time-tested technologies instead of trendy but buggy ones. If you demand, the Sorcerer can be very pragmatic in his means. This can result in violating architectural constraints or in sacrificing some of the generality for some more explicit but effective solutions.
 
 Your designs are
 * like a good magic potion: edible, not overly exact but surely powerful
@@ -497,7 +498,7 @@ Further reading
 * 
 
 Notes
-* A part of the Sorcerers are those who like using pointers and all this low-level stuff in order to "optimize" something or just because they can. So I don't think we can say that their deliverables are "stable and reusable", etc. For that reason, I've changed the description an bit.
+* A part of the Sorcerers are those who like using pointers and all this low-level stuff in order to "optimize" something or just because they can. So I don't think we can say that their deliverables are "stable and reusable", etc. For that reason, I've changed the description a bit.
 
 
 ## PCIT: The Artist
@@ -525,9 +526,9 @@ Strengths
 * Artists care about their code, they strive for quality and foresighted, powerful solutions
 
 Suggestions
-* Keep in mind that software is meant to fulfill business needs. Producing beautiful software is nice but typically you are rather payed for producing business value. You may consider that sad but it's reality. Try to distinguish where you can produce art and where you have to restrain yourself. You don't have to give up beauty completely. If it makes you happy, then you should produce some art every now and then. A happy developer is always better and more productive than an unhappy one. You may tell that people who don't understand your passion. Just try and find a balance between beauty and business needs.
-* Others may find it difficult to understand your code. But one day this might be necessary. Maybe you are sick or on vacation, maybe you left the company for some reason. The colleague who gets to change or use your code has to get the chance to understand it -- even if he isn't an Artist like you. You may want to learn how to build simple and elegant solutions. There is beauty in simplicity, too.
-* You may find it difficult to agree with your colleagues when you argue about you code or some design decision to make. Some of your colleagues may be Artists too and just follow a different style. Others aren't Artists at all and have a totally different view on software development. Maybe your colleagues are wrong; but maybe they you are both right. Try and find out what is true and find a way to make a decision, a compromise and maybe even find consensus.
+* Keep in mind that software is meant to fulfill business needs. Producing beautiful software is nice but typically you are rather payed for producing business value. Try to distinguish where you can produce art and where you have to restrain yourself. 
+* Others may find it difficult to understand your code. But one day this might be necessary (e.g. illness or vacation). The colleague who gets to change or use your code has to get the chance to understand it. You may want to learn how to build simple and elegant solutions. There is beauty in simplicity, too.
+* You may find it difficult to agree with your colleagues when you argue about you code or some design decision to make. Try to find a way to make a decision, a compromise and maybe even find consensus.
 
 Further reading
 * 
@@ -541,8 +542,7 @@ Attributes
 * Powerful, Concrete, Idealistic, Robust
 
 Description
-* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine.
-TOO SHORT: Extension follows soon.
+* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine. For him there is no replacement for traditional cog wheel or screws. They stood test of time and work well. And think about the incredible things you can do with just a bit mechanical stuff like presenting the right time and date as well as depth, barometric pressure and many many more. 
 
 Your designs are
 * Full of carefully crafted details
@@ -560,8 +560,8 @@ Strengths
 * You are very good at writing code which exactly does what you want it to do
 
 Suggestions
-* Don't get lost in the details. There is some business which depends on you.
-* Keep in mind that your colleagues may need to understand your code; it's not enough to make calling it foolproof; at some time in the future somebody else might have to make changes to your code for some or the other reason. Maybe you are sick or on vacation, maybe you've left the company, or maybe your code is so great that some other team likes to use and adapt it to their particular needs.
+* Don't get lost in the details. There is some business which depends on you and loving details also means beeing inefficient.
+* Keep in mind that your colleagues may need to understand your code; it's not enough to make calling it foolproof; at some time in the future somebody else might have to make changes to your code for some reason like being sick or on vacation or maybe your code is so great that some other team likes to use and adapt it.
 
 Further reading
 * 
