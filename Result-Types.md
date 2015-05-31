@@ -7,10 +7,10 @@ Description
 * The best invention of all time is the tool box. For each task there is the right tool and the Technician is sure that it is in the tool box. The Technician loves to use the power of technologies and combines them to something that helps him achieve his goals in an efficient way. This can be seen as laziness but the Technician is also convinced that you shouldn't reinvent the wheel. Not all technologies fit together nicely so the Technician tries to take on a whole systems' view when composing them. He does not aim for too much foresighted designs but keeps things simple, readable, and understandable. The Technician knows: If you want to be efficient, you should use the right tool, not as much tools as possible. Trade-offs are typically made for quick wins. Technology is meant to serve you, not to constrain you. In the end it's the result that counts not the number of lines you wrote. 
 
 Your designs are
-* natural and simple; focusing on combining several technologies or frameworks.
+* natural and simple using exactly the right tools for the job
 
 Programming is
-* a technical task that adds glue code or domain specific state or behavior to the technologic infrastructure.
+* a technical task which is based on selecting the right tools
 
 Principles you probably like
 * KISS, MIMC, RoE 
@@ -32,7 +32,7 @@ Further reading
 * 
 
 Notes
-* Maybe the current definition of a technician is a bit too narrow. Certainly there are Technicians who just combine libraries and write some glue code. But there are also Technicians who don't. I would consider SF one of the latter ones. For that reason I changed the working a bit and made the difference to the Magician clearer.
+* 
 
 
 ## SAPR: The Construction Manager
@@ -41,7 +41,7 @@ Attributes
 * Simple, Abstract, Pragmatic, Robust
 
 Description
-* The Construction Manager loves to work like on a construction site. There is a plan and everybody works hand in hand to reach the aimed goal. He focuses on working solutions that are built on proven technologies. This ensures that the result will stand the test of time. The most matching motto is: Getting things done. He rather implements by himself than choosing the wrong and maybe instable framework. He knows very well about his abilities and has reservations about foreign technologies that did not proof their maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too many sophisticated and complex constructs in his design. He prefers simple craftsmanship which tells him not to finish before a certain level of robustness has been shown by manual or automated tests. 
+* The Construction Manager loves to work like on a construction site. There is a plan and everybody works hand in hand to reach the aimed goal. He focuses on working solutions that are built on proven technologies. This ensures that the result will stand the test of time. The most matching motto is: Getting things done. He rather implements by himself than choosing the wrong and maybe unstable framework. He knows very well about his abilities and has reservations about foreign technologies that did not proof their maturity over a certain period of time. He also focuses more on the interaction of particular modules instead of having too many sophisticated and complex constructs in his design. He prefers simple craftsmanship which tells him not to finish before a certain level of robustness has been shown by manual or automated tests. 
 
 Your designs are
 * stable and reasonably planned without unnecessary complexity
@@ -77,7 +77,7 @@ Attributes
 * Simple, Abstract, Idealistic, Technologic
 
 Description
-Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned story line is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. This also means to use state of the art technologies or in an authors words: using modern ways of composing the story line e.g. by using another way of story telling. An Author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors are passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much. 
+Writing software is like writing a book: It's planning and crafting and creating. All these three aspects need to be there and neither may be neglected. A novel without a carefully planned story line is boring and a piece of software without a carefully thought-about architecture is chaotic. A novelist who isn't skilled in the craft of writing will produce an amateurish result -- just like a software developer. And anything lacking the magic bits of artistic spirit will be mediocre at most. An author might use neologisms, experiment with new forms of story telling and constantly thinks of how to surprise the readers. For software development this means that The Author likes to use new technologies in order to write something that hasn't been imagined before. An Author cares about his work and thinks "it's great" and "it's awful" in alternation. Authors are passionate and enthusiastic and usually produce good work but sometimes they love their art a bit too much. 
 
 Your designs are
 * like a good novel -- well thought out and still elegant
@@ -92,14 +92,14 @@ Principles you rather disregard
 * GP, ECV
 
 Strengths
-* Solutions are not only adressing the requirements but are elegant too.
+* Solutions are not only addressing the requirements but are elegant too.
 * Keeps all aspects in mind, also the interaction of several components.
-* Up to date with state of the art technologies and its facettes.
+* Up to date with state of the art technologies and its facets.
 
 Suggestions
 * Try not to loose focus on business needs. Often elegance is not expected but expensive in effort and time.
 * Learn to accept imperfect solutions.
-* Try to work step by step while the latter one makes it nice and all others before are supposed to make it work.
+* A good novelist knows: It's hard but necessary to start with something mediocre that's working. The key is to polish over and over again as new requirements, insights and ideas emerge.
 
 Further reading
 *  
@@ -107,13 +107,14 @@ Further reading
 Notes
 * MW: not really sure if Simple (and Technologic) is matching. Both lacks in description.
 
+
 ## SAIR: The Space Probe Engineer
 
 Attributes
 * Simple, Abstract, Idealistic, Robust
 
 Description
-* Space probe engineers show how great software can be. They can fly for a decade performing complex maneuvers, precisely find their way to ridiculously tiny pieces of rock in outer space and may even land on them automatically. Space probes are marvelous pieces of technology and the Space Probe Engineer strives to build software which is equally robust and does precisely what it is supposed to. He likes simple, no-frills solutions based on technology which stood the test of time and keeping the big picture in mind all the time. You can be sure: the code a Space Probe Engineer writes will be rock-solid.
+* Space probes show how great software can be. They can fly for a decade performing complex maneuvers, precisely find their way to ridiculously tiny pieces of rock in outer space and may even land on them automatically. Space probes are marvelous pieces of technology and the Space Probe Engineer strives to build software which is equally robust and does precisely what it is supposed to. He likes simple, no-frills solutions based on technology which stood the test of time and keeping the big picture in mind all the time. You can be sure: the code a Space Probe Engineer writes will be rock-solid.
 
 Your designs are
 * well-thought-out, standardized, robust, and conservative
