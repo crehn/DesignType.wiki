@@ -511,7 +511,7 @@ Attributes
 
 Description
 * The code is the code is the code. The Artist loves code, feels code, breaths code. Coding is an art and you need to be an Artist to really understand that. Code can be beautiful and the Artist strives to create beauty in everything he writes. Beautiful code is sophisticated, nicely arranged and powerful in its expression. 
-Artistic code is thought-provoking. It makes you think and gives you new ideas every time you explore another aspect of it. Unfortunately not everybody is able to see its beauty. There are people who admire the Artist and others who 'll stay philistines.
+Artistic code is thought-provoking. It makes you think and gives you new ideas every time you explore another aspect of it. Unfortunately not everybody is able to see its beauty. There are people who admire the Artist and others who'll stay philistines.
 
 Your designs are
 * Artistic -- and artificial
@@ -529,9 +529,9 @@ Strengths
 * Artists care about their code, they strive for quality and foresighted, powerful solutions
 
 Suggestions
-* Keep in mind that software is meant to fulfill business needs. Producing beautiful software is nice but typically you are rather payed for producing business value. Try to distinguish where you can produce art and where you have to restrain yourself. 
+* Keep in mind that software is meant to fulfill business needs. Producing beautiful software is nice but typically you are payed for producing business value. Try to distinguish where you can produce art and where you have to restrain yourself. 
 * Others may find it difficult to understand your code. But one day this might be necessary (e.g. illness or vacation). The colleague who gets to change or use your code has to get the chance to understand it. You may want to learn how to build simple and elegant solutions. There is beauty in simplicity, too.
-* You may find it difficult to agree with your colleagues when you argue about you code or some design decision to make. Try to find a way to make a decision, a compromise and maybe even find consensus.
+* You may find it difficult to agree with your colleagues when you argue about your code or some design decision to make. Try to find a way to make a decision, a compromise and maybe even find consensus.
 
 Further reading
 * 
@@ -545,7 +545,7 @@ Attributes
 * Powerful, Concrete, Idealistic, Robust
 
 Description
-* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine. For him there is no replacement for traditional cog wheel or screws. They stood test of time and work well. And think about the incredible things you can do with just a bit mechanical stuff like presenting the right time and date as well as depth, barometric pressure and many many more. 
+* A good system works precisely, just like a swiss clockwork. When every tiny cog wheel moves as it is suppose to, you can be sure that you've created a masterpiece. A clockmaker knows the tiniest details of his code and certainly there are many of them. His designs are sophisticated but they work perfectly fine. For him there is no replacement for traditional cog wheels and screws. They stood the test of time and work well. And think about the incredible things you can do with just a bit mechanical stuff like presenting the right time and date as well as depth, barometric pressure and much more. 
 
 Your designs are
 * Full of carefully crafted details
@@ -563,8 +563,8 @@ Strengths
 * You are very good at writing code which exactly does what you want it to do
 
 Suggestions
-* Don't get lost in the details. There is some business which depends on you and loving details also means beeing inefficient.
-* Keep in mind that your colleagues may need to understand your code; it's not enough to make calling it foolproof; at some time in the future somebody else might have to make changes to your code for some reason like being sick or on vacation or maybe your code is so great that some other team likes to use and adapt it.
+* Don't get lost in the details. There is some business which depends on you and loving details can also mean to be inefficient.
+* Keep in mind that your colleagues may need to understand your code; it's not enough to make calling it foolproof; at some time in the future somebody else might have to make changes to your code for some reason; or maybe your code is so great that some other team likes to use and adapt it.
 
 Further reading
 * 
