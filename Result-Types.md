@@ -158,7 +158,7 @@ Programming is
 * Problem solving
 
 Principles you probably like
-* KISS, RoE DRY, EUHM
+* KISS, RoE, DRY
 
 Principles you rather disregard
 * MP, PSU, ML, IH/E, UP, TdA/IE 
@@ -369,7 +369,7 @@ Attributes
 * Powerful, Abstract, Idealistic, Robust
 
 Description
-* A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time. An architect picks up technologies with care because he wants to assure that his system fulfills the non functional requirements as well as standing the test of time. He has an eye for the collaboration and interaction of particular elements and plans it conscientiously. He is able to offer several extensible solutions in varying designs as part of his acquired potfolio which sometimes seem to be a bit unworldly (for normal customers).
+* A software system is like a house: it has several levels, there are several plans and several aspects that need to be considered. Lastly a system that shall be used, needs to be build on a stable foundation as it has to last for a long time. An architect picks technologies with care because he wants to assure that his system fulfills the non functional requirements and stands the test of time. He has an eye for the collaboration and interaction of particular elements and plans it conscientiously. He is able to offer several extensible solutions in varying designs as part of his acquired portfolio which sometimes seem to be a bit unworldly (for normal customers).
 
 Your designs are
 * planned and well-thought-out
@@ -385,18 +385,19 @@ Principles you rather disregard
 
 Strengths
 * Architects communicate their ideas and think foresightedly.
-* Solutions are well planned und elements aligned to each other
+* Solutions are well planned and elements aligned to each other
 
 Suggestions
 * Your colleagues may like to start coding earlier than you. This is not necessarily a shortcoming. It's just another way of building software with its own advantages and disadvantages. Find a way to cooperate with them although they think differently.
-* Not everything has to be perfect. Perfection costs effort and time and these are things you normally not have when you have to fulfill customers needs. Try to find these things you can make trade-offs you can live with.
-* Don't loose focus on the details and make you hands dirty from time to time to keep you familiar with current state of coding.
+* Not everything has to be perfect. Perfection costs effort and time and these are things you normally don't have. Try to find these things so you can make trade-offs you can live with.
+* Don't loose focus on the details and get your hands dirty from time to time to keep you familiar with the current state of coding.
 
 Further reading
-* The Architect is a type of developer who has the potential of being loved or hated. Critics call him an  [architecture astronaut](http://www.joelonsoftware.com/articles/fog0000000018.html) while others [praise his foresightedness](http://quoderat.megginson.com/2007/01/04/in-praise-of-architecture-astronauts/).
+* 
 
 Notes
-* from an architect I would expect that he designs stable solutions that stand the test of time (especially considering NFRs also). A prof is more experimentally. This is why I switched the last char.
+* 
+
 
 ## PAIT: The Professor
 
@@ -404,7 +405,7 @@ Attributes
 * Powerful, Abstract, Idealistic, Technologic
 
 Description
-* The Professor can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands The Professor's code but one can be sure: it's a masterpiece. He is aware of all the new technologic achievements and examines it to get a better understanding and also to use it for his purposes. He is excited by the academical challenge of a task which can be more interesting than the particular customers needs. Aimed his target he keeps on until it is solved.
+* The Professor can find a solution for even the hardest problems. It may take a while but a well-thought-out solution will be there, eventually. Not everybody understands The Professor's code but one can be sure: it's a masterpiece. He is aware of all the new technologic achievements and examines them to get a better understanding and also to use them for his purposes. He is excited by the academical challenge of a task which can be more interesting than the particular customers' needs and he won't surrender until it is solved.
 
 Your designs are
 * Well thought-out and sophisticated but sometimes a bit over the top.
@@ -427,7 +428,7 @@ Suggestions
 * Keep in mind that your system shall fulfill some business needs. And 80% of the benefit now is often more more economical than a 100% solution later. Learn how to build software iteratively to provide benefits early on.
 
 Further reading
-* 
+* The Professor is a type of developer who has the potential of being loved or hated. Critics call him an [architecture astronaut](http://www.joelonsoftware.com/articles/fog0000000018.html) while others [praise his foresightedness](http://quoderat.megginson.com/2007/01/04/in-praise-of-architecture-astronauts/).
 
 Notes
 * 
