@@ -261,7 +261,7 @@ Attributes
 * Simple, Concrete, Idealistic, Robust
 
 Description
-* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees don't follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way software Gardener knows when to change a piece of code such that it stays in a healthy shape. Health of its plants is a very impotant thing for him. This is why he always assures that everything works fine and is stable. The love to his babies can make him doing more than necessary.
+* A piece of software is like a tree. It grows naturally and it needs to be trimmed regularly. Gardeners like refactoring because they know that there won't be an ingenious master plan which will solve all future problems. Software needs to grow and constantly adapt to the changing environment. Also trees don't follow a master plan when they grow. Depending on its age, condition and environment a tree needs to be watered, fertilized, trained, or trimmed and a gardener knows when to do what. In the same way a software Gardener knows when to change a piece of code such that it stays in a healthy shape. The health of its plants is a very important thing to him. This is why he always assures that everything works fine and is stable. The love to his plants can make him do more than necessary.
 
 Your designs are
 * Naturally growing and constantly improving and adapting to new requirements
@@ -277,11 +277,11 @@ Principles you rather disregard
 
 Strengths
 * You can handle changing requirements and evolving software quite well.
-* You are caring about the things you do and involve yourself with heardblood.
+* You are caring about the things you do and pour your heart and soul into them.
 
 Suggestions
-* Don't forget to stay up to date with new technologies. It often helps you getting things done more effective and/or more efficient.
-* Learn to put things in the trash even if it is/was your baby.
+* Don't forget to stay up to date with new technologies. They often help you getting things done more effective and efficient.
+* Learn throw things away even if it is/was your baby.
 * Respect the business needs as part of the overall perspective. Don't focus too much on specific detail needs. 
 
 Further reading
@@ -296,7 +296,7 @@ Attributes
 * Powerful, Abstract, Pragmatic, Technologic
 
 Description
-* For the Magician sufficiently advanced technology is indistinguishable from magic -- and software is a particularly nice one. Each library, each framework, and each technology is like a spell, a potion, or a wand. The more you know about them, the more of them you are able to use, the more powerful you are. By combining the right technologies you can solve almost any problem without much manual work. In that way you can build more complex and more powerful software than others are able to build. The Magician continuously looks for new technologies that may make him even more powerful. Generalized and extensible approaches offer this potential to him and are often picked for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design and especially to reach his aims.
+* For the Magician sufficiently advanced technology is indistinguishable from magic -- and software is a particularly nice one. Each library, each framework, and each technology is like a spell, a potion, or a wand. The more you know about them, the more of them you are able to use, the more powerful you are. By combining the right technologies you can solve almost any problem without much manual work. In that way you can build more complex and more powerful software than others are able to build. The Magician continuously looks for new technologies that may make him even more powerful. Generalized and extensible approaches offer this potential to him and are often picked for his solutions. He can handle complexity very well but is also interested to put only elements together that fit to each other or to the system design. Nevertheless he counts on effect, not beauty.
 
 Your designs are
 * extensible and foresighted
@@ -311,7 +311,7 @@ Principles you rather disregard
 * UP, ML, MIMC
 
 Strengths
-* Solutions are flexible to use and offer multiple extension points to add more functionality or to exchange current used technologies.
+* Solutions are flexible to use and offer multiple extension points to add more functionality or to exchange currently used technologies.
 * Foresighted solutions can save time in the long run when the whole infrastructure is available.
 * Interfaces/APIs typically remain stable.
 
@@ -320,12 +320,12 @@ Suggestions
 * Keep an eye on what you combine. Too many dependencies lead to instability or problems with incompatible versions. Sometimes less is more.
 * Not every technology keeps its promises. Also have a look into the details and not only on the promised boosting effects.
 
-
 Further reading
 * 
 
 Notes
 * 
+
 
 ## PAPR: The Engineer
 
