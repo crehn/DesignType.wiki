@@ -187,13 +187,13 @@ Attributes
 * Simple, Concrete, Pragmatic, Technologic
 
 Description
-* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market or unrealized business needs for technologic gameplay. Being hired to fulfill a specific job it does not matter how dirty they do it. In the end the result counts. But achieving their goal also means that they are very familiar with all the traditional but also the modern instruments and technologies of their guild.
+* Ninjas are famous for their clout while remaining completely unseen. They sneak into the codebase, do their job in a quick and pragmatic way, and commit their changes before others even realize that a new requirement had popped up. Ninjas are extremely effective and efficient in what they do. On the other hand Ninjas take no prisoners and when something gets in the way, they aren't afraid of using violence. So sometimes they tend to sacrifice architecture for time to market. Being hired to fulfill a specific job it does not matter how much blood is spilled. In the end the result counts. But achieving their goal also means that they are very familiar with all the traditional but also the modern instruments and technologies of their guild.
 
 Your designs are
 * often unobtrusive but sometimes rough
 
 Programming is
-* the fulfillment of a task with fun on acting
+* the fulfillment of a task -- and it's fun
 
 Principles you probably like
 * KISS, MIMC, RoE
