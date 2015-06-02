@@ -439,7 +439,7 @@ Attributes
 * Powerful, Concrete, Pragmatic, Technologic
 
 Description
-* The chef loves to cook an awesome tasting meal with all the spices and ingredients that are available to compose. Several combinations of spices can lead to varying tastes and makes it even more interesting to try it out. And imagine all the different methodologies to cook, to blanch, to barbeque, etc. The chef is very familiar with all these technologies that enable him to enhance the perfect taste experience. But all of this aims to satisfy the guest as his customer which means that a meal has to be served before it is too cold or the guest has left the restaurant with growling stomach. For this he takes in account to also use some shortcuts like flavor enhancer from time to time or in other words: prepared code snippets. Focusing on one dish sometimes means to loose overview about the whole menu but in fact means to deliver a harmonious self-contained one.
+* The chef loves to cook an awesome tasting meal with all the spices and ingredients that are available to him. Several combinations of spices can lead to varying tastes and make it even more interesting to try them out. And imagine all the different methodologies to cook, to blanch, to barbecue, etc. The Chef is very familiar with all these technologies that enable him to reach the perfect taste experience. But all of this aims to satisfy the guest as his customer which means that a meal has to be served before it is too cold or the guest has left the restaurant with a growling stomach. For doing so he might also use some shortcuts like flavor enhancer from time to time or in other words: prepared code snippets. Focusing on one dish sometimes means to loose overview about the whole menu but in fact it means to deliver a harmonious self-contained one.
 
 Your designs are
 * a sweet arrangement of powerful elements and several technologies that can become very complex.
@@ -474,7 +474,7 @@ Attributes
 * Powerful, Concrete, Pragmatic, Robust
 
 Description
-* The sorcerer likes to cast powerful spells he can rely on their effect. And an effect is only worthwile when it is composed of several layers of interfluencing magic. This means that he is very focused on the concrete details of the code and optimizes it regarding its outcome and stability. He prefers ancient wisdom or in other words: time-tested technologies instead of trendy but buggy ones. If you demand, the Sorcerer can be very pragmatic in his means. This can result in violating architectural constraints or in sacrificing some of the generality for some more explicit but effective solutions.
+* The sorcerer likes to cast powerful spells and he can rely on their effect. And an effect is only worthwhile when it is composed of several layers of swirly thaumaturgic energy. This means that he is very focused on the concrete details of the code and optimizes it regarding its outcome and stability. He prefers ancient wisdom or in other words: time-tested technologies instead of trendy but buggy ones. If you demand, the Sorcerer can be very pragmatic in his means. This can result in violating architectural constraints or in sacrificing some of the generality for some more explicit but effective solutions.
 
 Your designs are
 * like a good magic potion: edible, not overly exact but surely powerful
@@ -501,7 +501,7 @@ Further reading
 * 
 
 Notes
-* A part of the Sorcerers are those who like using pointers and all this low-level stuff in order to "optimize" something or just because they can. So I don't think we can say that their deliverables are "stable and reusable", etc. For that reason, I've changed the description a bit.
+* 
 
 
 ## PCIT: The Artist
