@@ -10,7 +10,7 @@ Your designs are
 * natural and simple using exactly the right tools for the job
 
 Programming is
-* a technical task which is based on selecting the right toolshttps://www.youtube.com/user/thonsabfluss?feature=mhee
+* a technical task which is based on selecting the right tools
 
 Principles you probably like
 * KISS, MIMC, RoE 
@@ -149,7 +149,7 @@ Attributes
 * Simple, Concrete, Pragmatic, Robust
 
 Description
-* Some house is burning, three children are still in there. Everybody is screaming and acting nervously. Some people find these kind of situations paralyzing. The Fire Fighter is different here. When a house is burning -- and surely in software development this is a quite common case -- he neither wastes time in endless discussions nor he is afraid of using his ax to get through some locked door in order to rescue the children. When there is a fire or a project which absolutely has to be finished by tomorrow no matter what, The Fire Fighter is the guy you are looking for. He uses simple and effective solutions to do what needs to be done. This also means that he might violate architectural constraints or simply anything that gets in the way. While others may still be dreaming of a big system which can do anything, he has already solved the problem and begins looking around where the next problem is that needs to be fixed. He relies on well known and proven technologies like the ax in his hand. And sometimes his life depends on his instruments which is the main reason why they has to be well proven. Being aware that any occurring event needs a quick solution he thinks in code and continuously translates requirements into simple and effective methods.
+* The Fire Fighter acts fast and effective to extinguish a fire or to rescue the world. When there is a problem, he is the one to find a simple and efficient solution for it like using an axe to open a closed door or to put water on fire to extinguish it. This also means that he might violate architectural constraints or simply anything that gets in the way. He doesn't like endless discussions without getting anything done. While others may still be dreaming of a big system which can do anything he has already solved the problem and begins looking around where the next problem can be fixed. He relies on well known and proven technologies like his axe in his hand he absolutely knows what he is able to provoke with. And to be honest sometimes his life depends on his instruments which is the main reason why it has to be well proven. Being aware that any occurring event needs a quick solution he thinks in code and continuously translates requirements into simple and effective methods.
 
 Your designs are
 * Effective and always focused on a current problem you want to solve.
@@ -171,14 +171,14 @@ Strengths
 Suggestions
 * Try not to loose the big picture while focusing on problems step by step. Otherwise your design will break very quickly.
 * Don't forget to refactor. Otherwise all those simple enhancements may result in something complicated.
-* Keep in mind that you are working in a team and you can only be efficient and effective if your team is efficient and effective. Talk to them regularly and try to build up some common understanding of how to evolve the software.
+* Keep in mind that you are working in a team and this can only be effective and efficient when everybody works hand in hand and has the same or a similar understanding of the way of working.
 
 Further reading
 * Fire Fighters are sometimes called [duct tape programmers](http://www.joelonsoftware.com/items/2009/09/23.html). This is meant in a positive sense but [not everyone likes this attribute](http://www.jwz.org/blog/2009/09/that-duct-tape-silliness/) and of course, everything has [two sides)(http://jeffreypalermo.com/blog/debunking-the-duct-tape-programmer/). 
 * Worse is better: http://www.jwz.org/doc/worse-is-better.html
 
 Notes
-* 
+* the additional text was a bit too heroic without any further content...
 
 
 ## SCPT: The Ninja
