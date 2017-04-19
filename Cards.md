@@ -21,6 +21,12 @@
 * Technologic
 * Robust
 
+For each card:
+* Principle name
+* Description/argument
+* Complementary principles
+* Contrary principles
+
 ## Other Cards
 * Need a Break
 * Second Opinion 
