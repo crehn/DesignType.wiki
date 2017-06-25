@@ -22,10 +22,26 @@
   * IH/E    // ?
   * ML
 * Abstract
-  * MP
-  * TdA/IE
-  * UP
-  * LC
+  * MP: Model Principle
+    * The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
+    * Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
+    * Links:
+  * TdA: Tell, don't Ask
+    * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
+    * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
+    * Links: 
+  * UP: Uniformity Principle
+    * Solve similar problems in the same way. This is more understandable and maintainable.
+    * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
+    * Links:
+  * LC: Low Coupling
+    * Tight coupling creates ripple-effects and makes the code less maintainable.
+    * 
+    * Links:
+  * Architectural Constraints
+    * Don't violate architectural constraints. They ensure that the software stays maintainable.
+    * Avoid cyclic dependencies, forbidden dependencies, deprecated calls, etc.
+    * Links:
 * Concrete
 * Idealistic
 * Pragmatic
