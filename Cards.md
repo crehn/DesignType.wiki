@@ -30,30 +30,39 @@
     * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
     * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
-  * UP: Uniformity Principle
-    * Solve similar problems in the same way. This is more understandable and maintainable.
-    * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
-    * Links:
   * LC: Low Coupling
     * Tight coupling creates ripple-effects and makes the code less maintainable.
     * 
     * Links:
+  * HC: High Cohesion
+    * 
+    * 
+    * Links
+* Concrete
+* Idealistic
   * Architectural Constraints
     * Don't violate architectural constraints. They ensure that the software stays maintainable.
     * Avoid cyclic dependencies, forbidden dependencies, deprecated calls, etc.
     * Links:
-* Concrete
-* Idealistic
+  * UP: Uniformity Principle
+    * Solve similar problems in the same way. This is more understandable and maintainable.
+    * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
+    * Links:
 * Pragmatic
   * YAGNI
 * Technologic
+  * Don't invent the wheel twice
+  * The pain will be bigger if we wait
+  * 
 * Robust
 
-For each card:
-* Principle name
-* Description/argument
-* Complementary principles
-* Contrary principles
+Missing:
+* ML => Powerful?
+* GP => Powerful
+* ECV => Powerful?
+* IH/E
+
+
 
 ## Other Cards
 * Need a Break
