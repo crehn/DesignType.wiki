@@ -52,8 +52,21 @@
   * YAGNI
 * Technologic
   * Don't invent the wheel twice
+    *
+    *
+    * Links: KISS, GP
   * The pain will be bigger if we wait
-  * 
+    *
+    *
+    * Links:  
+  * We will never know if we don't try
+    *
+    *
+    * Links:
+  * Don't get left behind
+    *
+    * Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
+    * Links
 * Robust
 
 Missing:
@@ -69,3 +82,6 @@ Missing:
 * Second Opinion 
 * Flip a Coin
   * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
+* Client has to decide
+  * The client who calls the API
+  * The client who pays you
