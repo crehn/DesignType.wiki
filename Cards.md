@@ -39,6 +39,7 @@
     * 
     * Links
 * Concrete
+  * DRY
 * Idealistic
   * Architectural Constraints
     * Don't violate architectural constraints. They ensure that the software stays maintainable.
@@ -48,6 +49,14 @@
     * Solve similar problems in the same way. This is more understandable and maintainable.
     * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
+  * Bad quality kills us in the long run
+    *
+    *
+    * Links
+  * Do not missuse
+    *
+    *
+    * Links
 * Pragmatic
   * YAGNI
 * Technologic
