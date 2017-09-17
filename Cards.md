@@ -48,7 +48,16 @@
     * Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
 * Concrete
-  * DRY
+  * DRY: Don't Repeat Yourself
+    * Avoid duplication
+    * Extract method, extract class, polymorphism, template method, strategy pattern, ...
+    * Links: 
+  * ECV: Encapsulate the Concept that Varies
+    * If you see variation, extract it into a more generic class
+    * Let code grow naturally, use refactorings like extract method, use GoF patterns,, ...
+    * Links: 
+  * ?
+  * ?
 * Idealistic
   * Architectural Constraints
     * Don't violate architectural constraints. They ensure that the software stays maintainable.
