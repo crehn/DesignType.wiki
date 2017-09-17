@@ -17,10 +17,19 @@
     * Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
 * Powerful
-  * GP
-  * ECV
-  * IH/E    // ?
-  * ML
+  * GP: Generalization Principle
+    * Forsighted, Generic solutions are reusable and future requirements will also be addressed
+    * Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
+    * Links: 
+  * FP: Flexibility Principle
+    * Flexible solutions can be changed in the future more easily
+    * Use configurability, have stable APIs, decouple from other services, ...
+    * Links:
+  * ML: Murphy's Law
+    * Avoid possibilities for something to go wrong or to get misused
+    * Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
+    * Links: MP
+  * IH/E, ECV    // ?
 * Abstract
   * MP: Model Principle
     * The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
@@ -94,3 +103,8 @@ Missing:
 * Client has to decide
   * The client who calls the API
   * The client who pays you
+
+
+## Scenarios to test against
+* Microservice vs. monolith?
+* Abstract from framework/API by using an additional abstraction layer
