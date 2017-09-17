@@ -39,14 +39,14 @@
     * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
     * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
-  * LC: Low Coupling
-    * Tight coupling creates ripple-effects and makes the code less maintainable.
-    * 
+  * Architectural Constraints
+    * Establish architectural constraints, obey and check them
+    * Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
-  * HC: High Cohesion
-    * 
-    * 
-    * Links
+  * LC, HC: Low Coupling, High Cohesion
+    * Tight coupling and low cohesion creates ripple-effects and makes the code less maintainable.
+    * Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * Links:
 * Concrete
   * DRY
 * Idealistic
@@ -88,10 +88,8 @@
 * Robust
 
 Missing:
-* ML => Powerful?
-* GP => Powerful
 * ECV => Powerful?
-* IH/E
+* IH/E => Powerful?
 
 
 
