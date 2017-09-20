@@ -113,14 +113,27 @@ Missing:
 
 
 ## Other Cards
-* Need a Break
-* Second Opinion 
-* Flip a Coin
-  * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
-* Client has to decide
-  * The client who calls the API
-  * The client who pays you
-
+* Action
+  * Need a Break
+    * I cannot concentrate anymore.
+  * Second Opinion 
+    * We cannot agree. Let's get some help.
+  * Team decision
+    * The decision is too important to take alone. Let's have the whole team decide.
+  * Flip a Coin
+    * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
+  * Client Decides
+    * The client who calls the API knows best how the ideal API should look like.
+  * Product Owner Decides
+    * This has a significant impact on functionality. The product owner should at least be involved in the decision.
+  * Missing Information
+    * Do we have enough information to make the decision? Maybe we should first gather more information
+  * Defer Decision
+    * Do we need to make this decision now? Let's defer the decision. Our future selves will know more.
+  * Research
+    * Has somebody already solved the problem? Maybe there is a pattern? Let's do some research
+  * Divide and Conquer
+    * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
 
 ## Scenarios to test against
 * Microservice vs. monolith?
