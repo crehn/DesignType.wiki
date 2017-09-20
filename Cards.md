@@ -29,7 +29,8 @@
     * Flexible solutions can be changed in the future more easily
     * Use configurability, have stable APIs, decouple from other services, ...
     * Links:
-  * IH/E, ECV    // ?
+  * ?
+  * ?
 * Abstract
   * MP: Model Principle
     * The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
@@ -132,7 +133,6 @@
     * Links
 
 Missing:
-* ECV => Powerful?
 * IH/E => Powerful?
 * EUHM
 * IAP
