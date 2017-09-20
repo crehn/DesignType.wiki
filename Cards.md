@@ -116,9 +116,9 @@
     * Links
 * Robust
   * Experience and Knowledge
-   * If we use the technology, we have the most experience with, we will be faster and have fewer bugs.
-   * Stick to old but known technology, don't experiment
-   * Links:
+    * If we use the technology, we have the most experience with, we will be faster and have fewer bugs.
+    * Stick to old but known technology, don't experiment
+    * Links:
   * Risk
     * Experimenting can be risky
     * Unstable software, more bugs, unknown problems
