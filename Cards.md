@@ -25,10 +25,6 @@
     * Flexible solutions can be changed in the future more easily
     * Use configurability, have stable APIs, decouple from other services, ...
     * Links:
-  * ML: Murphy's Law
-    * Avoid possibilities for something to go wrong or to get misused
-    * Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
-    * Links: MP
   * IH/E, ECV    // ?
 * Abstract
   * MP: Model Principle
@@ -105,6 +101,22 @@
     * Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
     * Links
 * Robust
+  * Experience and Knowledge
+   * If we use the technology, we have the most experience with, we will be faster and have fewer bugs.
+   * Stick to old but known technology, don't experiment
+   * Links:
+  * Risk
+    * Experimenting can be risky
+    * Unstable software, more bugs, unknown problems
+    * Links:
+  * ML: Murphy's Law
+    * Avoid possibilities for something to go wrong or to get misused
+    * Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
+    * Links: MP
+  * Standards
+    * Sticking to standards makes systems easier to understand and reduces bugs
+    * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
+    * Links
 
 Missing:
 * ECV => Powerful?
