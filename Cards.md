@@ -95,7 +95,10 @@
     * This is not what the customer pays us for!
     * Don't implement something that is not requested.
     * Links:
-  * ?
+  * In the Concrete Case
+    * Your arguments are valid but in the concrete case the advantages won't be important
+    *
+    * Links:
   * ?
 * Technologic
   * Don't invent the wheel twice
