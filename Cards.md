@@ -134,6 +134,12 @@ Missing:
     * Has somebody already solved the problem? Maybe there is a pattern? Let's do some research
   * Divide and Conquer
     * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
+* Questions
+  * What's the best solution for the client?
+  * How important is the decision?
+  * Is there a third solution?
+  * What will happen if we make the wrong decision?
+  * What will happen if we don't decide right now?
 
 ## Scenarios to test against
 * Microservice vs. monolith?
