@@ -60,7 +60,10 @@
     * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
     * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
-  * ?
+  * Let it Grow
+    * Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
+    * Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
+    * Links:
 * Idealistic
   * UP: Uniformity Principle
     * Solve similar problems in the same way. This is more understandable and maintainable.
@@ -68,7 +71,7 @@
     * Links:
   * Bad quality kills us in the long run
     * It may be faster now but we need to be fast tomorrow, too.
-    *
+    * Refactor continuously, adhere to the architecture, don't be lazy
     * Links
   * A penny saved is a penny got
     * It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
