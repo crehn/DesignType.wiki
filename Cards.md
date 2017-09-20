@@ -89,19 +89,19 @@
   * YAGNI
 * Technologic
   * Don't invent the wheel twice
-    *
-    *
+    * If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
+    * Use established libraries, frameworks; have a look at research papers
     * Links: KISS, GP
-  * The pain will be bigger if we wait
-    *
-    *
+  * If it hurts, do it more often.
+    * Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait
+    * Update dependencies regularly, refactor continuously, merge often, release early, release often
     * Links:  
   * We will never know if we don't try
-    *
-    *
+    * Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
+    * Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
     * Links:
   * Don't get left behind
-    *
+    * If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.
     * Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
     * Links
 * Robust
