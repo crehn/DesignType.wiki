@@ -35,17 +35,17 @@
     * The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
     * Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
     * Links:
-  * TdA: Tell, don't Ask
-    * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
-    * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
-    * Links: 
   * Architectural Constraints
     * Establish architectural constraints, obey and check them
     * Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
-  * LC, HC: Low Coupling, High Cohesion
-    * Tight coupling and low cohesion creates ripple-effects and makes the code less maintainable.
+  * LC: Low Coupling
+    * Tight coupling creates ripple-effects and makes the code less maintainable.
     * Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * Links:
+  * HC: High Cohesion
+    * Low cohesion means unrelated functionality can interfere with each other.
+    * Have separate methods/classes/packages/artifacts/systems for separate functionality.
     * Links:
 * Concrete
   * DRY: Don't Repeat Yourself
@@ -56,7 +56,10 @@
     * If you see variation, extract it into a more generic class
     * Let code grow naturally, use refactorings like extract method, use GoF patterns,, ...
     * Links: 
-  * ?
+  * TdA: Tell, don't Ask
+    * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
+    * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
+    * Links: 
   * ?
 * Idealistic
   * UP: Uniformity Principle
