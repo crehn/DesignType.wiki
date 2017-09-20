@@ -29,7 +29,10 @@
     * Flexible solutions can be changed in the future more easily
     * Use configurability, have stable APIs, decouple from other services, ...
     * Links:
-  * ?
+  * NFR: Non-Functional Requirments
+    * Performance, scalability, portability, etc. have to be considered before and during implementation.
+    * 
+    * Links
   * ?
 * Abstract
   * MP: Model Principle
