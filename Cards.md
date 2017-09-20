@@ -18,7 +18,7 @@
     * Links:
 * Powerful
   * GP: Generalization Principle
-    * Forsighted, Generic solutions are reusable and future requirements will also be addressed
+    * Foresighted, Generic solutions are reusable and future requirements will also be addressed
     * Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Links: 
   * FP: Flexibility Principle
@@ -59,21 +59,25 @@
   * ?
   * ?
 * Idealistic
-  * Architectural Constraints
-    * Don't violate architectural constraints. They ensure that the software stays maintainable.
-    * Avoid cyclic dependencies, forbidden dependencies, deprecated calls, etc.
-    * Links:
   * UP: Uniformity Principle
     * Solve similar problems in the same way. This is more understandable and maintainable.
     * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
   * Bad quality kills us in the long run
-    *
+    * It may be faster now but we need to be fast tomorrow, too.
     *
     * Links
-  * Do not missuse
-    *
-    *
+  * A penny saved is a penny got
+    * It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
+    * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
+    * Links:
+  * Don't misuse
+    * Using APIs in odd ways can be fragile and hard to understand
+    * Adhere to conventions of frameworks, don't depend on undocumented behavior
+    * Links
+  * No shortcuts
+    * A workaround typically means, there is a better solution
+    * Don't ignore warning, don't implement workarounds, don't deactivate checks
     * Links
 * Pragmatic
   * YAGNI
