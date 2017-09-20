@@ -16,6 +16,10 @@
     * Explicit solutions are less error-prone and easier to understand and debug
     * Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
+  * PLS: Principle of Least Surprise
+    * "Clever" solutions which are surprising are harder to understand, harder to debug and contain contain more bugs.
+    * Avoid complex language features, strive for readability instead of brevity
+    * Links:
 * Powerful
   * GP: Generalization Principle
     * Foresighted, Generic solutions are reusable and future requirements will also be addressed
@@ -82,7 +86,16 @@
     * Don't ignore warning, don't implement workarounds, don't deactivate checks
     * Links
 * Pragmatic
-  * YAGNI
+  * Time to Market
+    * Going online soon, means to have value soon. We can refactor later.
+    * Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
+    * Links:
+  * Customer Focus
+    * This is not what the customer pays us for!
+    * Don't implement something that is not requested.
+    * Links:
+  * ?
+  * ?
 * Technologic
   * Don't invent the wheel twice
     * If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
@@ -121,8 +134,9 @@
 Missing:
 * ECV => Powerful?
 * IH/E => Powerful?
-
-
+* EUHM
+* IAP
+* PSU
 
 ## Other Cards
 * Action
