@@ -139,10 +139,7 @@
     * Links
 
 Missing:
-* IH/E => Powerful?
-* EUHM
-* IAP
-* PSU
+* IH/E, EUHM, IAP, PSU
 
 ## Other Cards
 * Action
