@@ -138,8 +138,7 @@
     * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
     * Links
 
-Missing:
-* IH/E, EUHM, IAP, PSU
+Missing: IH/E, EUHM, IAP, PSU
 
 ## Other Cards
 * Action
