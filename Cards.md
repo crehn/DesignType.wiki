@@ -174,5 +174,4 @@ Missing:
   * What will happen if we don't decide right now?
 
 ## Scenarios to test against
-* Microservice vs. monolith?
-* Abstract from framework/API by using an additional abstraction layer
+* Microservice vs. monolith? * Abstract from framework/API by using an additional abstraction layer
