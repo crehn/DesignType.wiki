@@ -1,108 +1,167 @@
 ## Dimension Cards
+
+Common comments:
+* MW: would prefer a bit more concrete arguments. Only having the definition of principles is often too abstract. The "why" must not be missing.
+* MW: could not remember all changes we discussed like some moves of principles from abstract to somewhere? Can you?
+
 * Simple
   * KISS: Keep It Simple Stupid
-    * Simple means readable and maintainable. Overengineering is harmful.
-    * Avoid inheritance, low-level optimization, complex algorithms, fancy language features, configurability, ...
+    * CR: Simple means readable and maintainable. Overengineering is harmful.
+    * MW: Keep the code as simple as possible makes it easy to read and easy to understand anytime.
+    * Examples: Avoid inheritance, low-level optimization, complex algorithms, fancy language features, configurability, ...
     * Links: 
+    * Complementary arguments: UP
+    * Commments/Discuss: 
   * MIMC: More Is More Complex
-    * Complexity is bad, complexity concentrated in one spot is worse
-    * Avoid having many classes/methods/parameters/dependencies as well as large classes/methods, ...
+    * CR: Complexity is bad, complexity concentrated in one spot is worse
+    * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
+    * Examples: Avoid having many classes/methods/parameters/dependencies as well as large classes/methods, ...
     * Links: 
-  * YAGNI: You ain't gonna need it
-    * It's a waste of time and you even have to maintain it
-    * Avoid implementing unrequested features, unused configurability, ...
+    * Commments/Discuss: yours is only a statement but no argument. Cause is missing.
+  * ~~YAGNI: You ain't gonna need it~~
+    * CR: It's a waste of time and you even have to maintain it
+    * Examples: Avoid implementing unrequested features, unused configurability, ...
     * Links:
+    * Commments/Discuss: MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
   * RoE: Rule of Explicitness
-    * Explicit solutions are less error-prone and easier to understand and debug
-    * Avoid configurability, indirection (events, listeners, observers, etc.)
+    * CR: Explicit solutions are less error-prone and easier to understand and debug.
+    * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
+    * Commments/Discuss: MW: hmm, are also faster to write, so could be also pragmatic...
   * PLS: Principle of Least Surprise
-    * "Clever" solutions which are surprising are harder to understand, harder to debug and contain contain more bugs.
-    * Avoid complex language features, strive for readability instead of brevity
+    * CR: "Clever" solutions which are surprising are harder to understand, harder to debug and contain more bugs.
+    * MW: Every fancy feature often comes with a bad surprises like harder to understand/debug or bugs.
+    * Examples: Avoid complex language features, strive for readability instead of brevity
     * Links:
+    * Commments/Discuss:
 * Powerful
   * GP: Generalization Principle
-    * Foresighted, Generic solutions are reusable and future requirements will also be addressed
-    * Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
+    * CR: Foresighted, Generic solutions are reusable and future requirements will also be addressed
+    * MW: Generalizing the concrete allows to reuse functionality and solve more than one problem only
+    * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
+    * Examples MW: Collections, Logging APIs, etc.
     * Links: 
+    * Commments/Discuss: MW: main argument should be reusability only, extensibility or flexibility is a separate one
   * FP: Flexibility Principle
-    * Flexible solutions can be changed in the future more easily
-    * Use configurability, have stable APIs, decouple from other services, ...
+    * CR: Flexible solutions can be changed in the future more easily
+    * MW: For a next version in future potential impediments should be considered now and not then
+    * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
+    * Commments/Discuss: MW: yours is a bit abstract. I would prefer something more concrete.
   * NFR: Non-Functional Requirments
-    * Performance, scalability, portability, etc. have to be considered before and during implementation.
-    * 
+    * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
+    * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
     * Links
-  * ?
+    * Commments/Discuss: MW: ...
+  * Extensibility
+    * MW: Extensions/Configurations should be addable easily and without necessity to change existing code.
+    * Examples: Template Method, Strategy pattern, Chain of responsibility, Decorator, etc.
+    * Links
+    * Commments/Discuss: MW: ...
 * Abstract
   * MP: Model Principle
-    * The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
-    * Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
+    * CR: The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
+    * MW: The structure of the solution should be similar to the structure of the problem. This reduces synthetic and hard to understand entities.
+    * Examples: Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
     * Links:
+    * Commments/Discuss: 
   * Architectural Constraints
-    * Establish architectural constraints, obey and check them
-    * Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
+    * CR: Establish architectural constraints, obey and check them
+    * MW: Architectural constraints help to avoid misusage of code because this can lead to very bad side effects.
+    * Examples: Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
+    * Commments/Discuss: 
   * LC: Low Coupling
-    * Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
+    * Examples: Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
+    * Commments/Discuss: MW: like it. Would add: maintainable and reusable.
   * HC: High Cohesion
-    * Low cohesion means unrelated functionality can interfere with each other.
-    * Have separate methods/classes/packages/artifacts/systems for separate functionality.
+    * CR: Low cohesion means unrelated functionality can interfere with each other.
+    * MW: Everything that is related should be kept together for easier locating and less interferences with other code.
+    * Examples: Have separate methods/classes/packages/artifacts/systems for separate functionality.
     * Links:
+    * Commments/Discuss:
 * Concrete
   * DRY: Don't Repeat Yourself
-    * Avoid duplication
-    * Extract method, extract class, polymorphism, template method, strategy pattern, ...
+    * CR: Avoid duplication
+    * MW: There is no need to have same functionality twice. Reusability means to extract it and use it multiplied instead of spreading (eventually buggy) code.
+    * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
+    * Examples MW: Build helper classes; Avoid multiple problems by one bug
     * Links: 
+    * Commments/Discuss: MW: like your examples more but my last one as a hint too.
   * ECV: Encapsulate the Concept that Varies
-    * If you see variation, extract it into a more generic class
-    * Let code grow naturally, use refactorings like extract method, use GoF patterns,, ...
+    * CR: If you see variation, extract it into a more generic class
+    * MW: Encapsulating the varying parts helps building stable parts that are not effected by ripple effects due to changes.
+    * Examples: Let code grow naturally, use refactorings like extract method, use GoF patterns, ...
+    * Examples MW: Use abstract classes or interfaces or the like to encapsulate
     * Links: 
+    * Commments/Discuss:
   * TdA: Tell, don't Ask
-    * Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
-    * Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
+    * CR: Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
+    * MW: Instead of asking a module to give some information and store changes afterwards, delegation of work to the module who has all information and can work independently puts functionality where it is located best.
+    * Examples: Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
-  * Let it Grow
-    * Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
-    * Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
+    * Commments/Discuss:
+  * Let it Grow / Evolutionary Design
+    * CR: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
+    * MW: Design often grows over time when things get more precised. The best time talking about design is maybe not yet but should kept in mind.
+    * Examples: Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
     * Links:
+    * Commments/Discuss: like your definition more but my title ;)
 * Idealistic
   * UP: Uniformity Principle
-    * Solve similar problems in the same way. This is more understandable and maintainable.
-    * Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
+    * CR: Solve similar problems in the same way. This is more understandable and maintainable.
+    * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
+    * Commments/Discuss: MW: would add: same way and use recognizable structures
   * Bad quality kills us in the long run
-    * It may be faster now but we need to be fast tomorrow, too.
-    * Refactor continuously, adhere to the architecture, don't be lazy
+    * CR: It may be faster now but we need to be fast tomorrow, too.
+    * MW: Bad quality frustrates maintainers, increases bug handling time, needs huge efforts for changes and often starts with one broken window.
+    * Examples: Refactor continuously, adhere to the architecture, don't be lazy
+    * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
+    * Commments/Discuss: MW: yours is too abstract for me.
   * A penny saved is a penny got
-    * It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
+    * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
     * Links:
+    * Commments/Discuss: MW: great
   * Don't misuse
     * Using APIs in odd ways can be fragile and hard to understand
     * Adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
+    * Commments/Discuss: MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
   * No shortcuts
     * A workaround typically means, there is a better solution
     * Don't ignore warning, don't implement workarounds, don't deactivate checks
     * Links
+    * Commments/Discuss: MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
 * Pragmatic
   * Time to Market
-    * Going online soon, means to have value soon. We can refactor later.
-    * Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
+    * CR: Going online soon, means to have value soon. We can refactor later.
+    * MW: Working software that earns money saves the base for further improvements. To weight between speed and perfectionism is continouosly important.
+    * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
+    * Examples MW: prioritize averything and anytime and weight it up to the alternatives. 
     * Links:
+    * Commments/Discuss:
   * Customer Focus
-    * This is not what the customer pays us for!
-    * Don't implement something that is not requested.
+    * CR: This is not what the customer pays us for!
+    * MW: If something is not requested it won't be needed and also won't be payed. It costs time and introduces risk of failures.
+    * Examples: Don't implement something that is not requested.
+    * Examples MW: Have a look at the requirements or at the contract. 
     * Links:
+    * Commments/Discuss:
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     *
     * Links:
-  * ?
+    * Commments/Discuss:???
+  * Good is good enough
+    * Loosing in details often only takes time but does not delivers any advantage.
+  * Fail fast / get Feedback often
+    * Deliver often gives fast and authentic feedback of those who use it and not of developers that are not the real target group.
+  * not really finished pragmatic, have to distinguish a bit better all arguments.
 * Technologic
   * Don't invent the wheel twice
     * If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
