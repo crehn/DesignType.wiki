@@ -222,33 +222,41 @@ Common comments:
 Missing: IH/E, EUHM, IAP, PSU
 
 ## Other Cards
+
+* MW: just to remember: an action should instruct someone doing soemthing. No soft phrases. 
+
 * Action
   * Need a Break
-    * I cannot concentrate anymore.
+    * I cannot concentrate anymore. Let us have a short break.
   * Second Opinion 
     * We cannot agree. Let's get some help.
   * Team decision
-    * The decision is too important to take alone. Let's have the whole team decide.
+    * The decision is too important to take alone. Let's have the whole team decide (e.g. by a dot vote).
   * Flip a Coin
     * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
   * Client Decides
     * The client who calls the API knows best how the ideal API should look like.
+    * MW: Instead of defining it ourselves let us ask our clients how they will use it and if it will fit to their considerations and use cases.
   * Product Owner Decides
-    * This has a significant impact on functionality. The product owner should at least be involved in the decision.
+    * This has a significant impact on functionality or business. Let us involve the product owner in the decision.
   * Missing Information
-    * Do we have enough information to make the decision? Maybe we should first gather more information
+    * Do we have enough information to make the decision? Let us gather more information (e.g. digging deeper into the system or by requirements engineering).
   * Defer Decision
     * Do we need to make this decision now? Let's defer the decision. Our future selves will know more.
   * Research
-    * Has somebody already solved the problem? Maybe there is a pattern? Let's do some research
+    * Has somebody already solved the problem? Maybe there is a pattern? Let's do some research.
   * Divide and Conquer
     * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
 * Questions
   * What's the best solution for the client?
+  * What would be the best for the customer?
   * How important is the decision?
   * Is there a third solution?
   * What will happen if we make the wrong decision?
   * What will happen if we don't decide right now?
+  * Is there an architectural constraint we missed?
+  * Do we miss each others point?
+  * Are we on the right way or did we miss the focus? 
 
 ## Scenarios to test against
 * Microservice vs. monolith? * Abstract from framework/API by using an additional abstraction layer
