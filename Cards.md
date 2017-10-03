@@ -140,9 +140,9 @@ Common comments:
 * Pragmatic
   * Time to Market
     * CR: Going online soon, means to have value soon. We can refactor later.
-    * MW: Working software that earns money saves the base for further improvements. To weight between speed and perfectionism is continouosly important.
+    * MW: Working software that earns money saves the base for further improvements. To weight between speed and perfectionism is continuously important.
     * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
-    * Examples MW: prioritize averything and anytime and weight it up to the alternatives. 
+    * Examples MW: prioritize everything and anytime and weight it up to the alternatives. Don't loose yourself in details.
     * Links:
     * Commments/Discuss:
   * Customer Focus
@@ -154,14 +154,22 @@ Common comments:
     * Commments/Discuss:
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
-    *
+    * 
     * Links:
-    * Commments/Discuss:???
+    * Commments/Discuss: MW: would I replace by the next one.
   * Good is good enough
-    * Loosing in details often only takes time but does not delivers any advantage.
+    * MW: Loosing in details or alternative solutions often only takes time but does not deliver any advantage. To weight between value and effort is continuously important.
+    * Examples: avoid complex refactoring without any measurable value; senseless metrics like 100% test coverage, unit tests for getter/setter; completely rewriting because fit better to own style
+    * Links:
+    * Commments/Discuss:
+  * Make or buy
+    * MW: Doing it by your own normally takes most time. Someone often has a solution you can buy or adept and save time.
+    * Examples: use code snippets, templates or libraries; evaluate licensed software as well
+    * Links:
+    * Commments/Discuss: 
   * Fail fast / get Feedback often
-    * Deliver often gives fast and authentic feedback of those who use it and not of developers that are not the real target group.
-  * not really finished pragmatic, have to distinguish a bit better all arguments.
+    * MW: Deliver often gives fast and authentic feedback of those who use it and not of developers that are not the real target group.
+    * Commments/Discuss: maybe not that important
 * Technologic
   * Don't invent the wheel twice
     * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
@@ -198,13 +206,18 @@ Common comments:
     * Links:
    * Commments/Discuss: yours was to abstract for me.
   * ML: Murphy's Law
-    * Avoid possibilities for something to go wrong or to get misused
-    * Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
+    * CR: Avoid possibilities for something to go wrong or to get misused
+    * MW: Any possibility to use it in another way then the intended can lead to misusage or problems. Intuitive and precisely solutions as well as checks avoid such problems.
+    * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
+    * Examples MW: use logging, apply metrics
     * Links: MP
-  * Standards
-    * Sticking to standards makes systems easier to understand and reduces bugs
+   * Commments/Discuss: MW: explained a bit more detailed.
+  * Apply Standards
+    * CR: Sticking to standards makes systems easier to understand and reduces bugs
+    * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and less bugs.
     * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
     * Links
+   * Commments/Discuss: MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
 
 Missing: IH/E, EUHM, IAP, PSU
 
