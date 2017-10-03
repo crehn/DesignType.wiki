@@ -164,30 +164,39 @@ Common comments:
   * not really finished pragmatic, have to distinguish a bit better all arguments.
 * Technologic
   * Don't invent the wheel twice
-    * If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
-    * Use established libraries, frameworks; have a look at research papers
+    * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
+    * MW: Many challenges have already been implemented. Doing it again is a waste of time and often leads to more worse solutions than already established ones.
+    * Examples: Use established libraries, frameworks; have a look at research papers
     * Links: KISS, GP
+    * Commments/Discuss:
   * If it hurts, do it more often.
-    * Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait
-    * Update dependencies regularly, refactor continuously, merge often, release early, release often
+    * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
+    * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
     * Links:  
+    * Commments/Discuss: MW: great.
   * We will never know if we don't try
-    * Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
-    * Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
+    * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
+    * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
     * Links:
+    * Commments/Discuss: MW: great.
   * Don't get left behind
-    * If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.
-    * Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
+    * CR: If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.
+    * MW: New achievements come with the opportunity to do things better, faster, with less effort, etc. Progress must not be ignored in a competitive environment.
+    * Examples CR: Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
     * Links
+    * Commments/Discuss: MW: would give it another direction. The power of the new things is missing instead
 * Robust
-  * Experience and Knowledge
-    * If we use the technology, we have the most experience with, we will be faster and have fewer bugs.
-    * Stick to old but known technology, don't experiment
+  * Existing Knowledge and Experience
+    * If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
+    * Examples: Stick to old but known technology, don't experiment
     * Links:
-  * Risk
-    * Experimenting can be risky
-    * Unstable software, more bugs, unknown problems
+    * Commments/Discuss: MW: added "Comprehension of knowledge bandwidth should be respected as well."
+  * Instability Risk
+    * CR: Experimenting can be risky
+    * MW: Breaking new things or the one you have no experience with often come with childhood disease or other unknown problems.
+    * Examples: Unstable software, beta versions, more bugs, unknown problems
     * Links:
+   * Commments/Discuss: yours was to abstract for me.
   * ML: Murphy's Law
     * Avoid possibilities for something to go wrong or to get misused
     * Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
