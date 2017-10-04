@@ -91,7 +91,7 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Examples: Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * Examples: Use additional layer, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
     * Commments/Discuss: 
       * MW: like it. Would add: maintainable and reusable.
@@ -141,37 +141,46 @@ Common comments:
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
     * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
-    * Commments/Discuss: MW: would add: same way and use recognizable structures
+    * Commments/Discuss: 
+      * MW: would add: same way and use recognizable structures
+      * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
     * CR: It may be faster now but we need to be fast tomorrow, too.
     * MW: Bad quality frustrates maintainers, increases bug handling time, needs huge efforts for changes and often starts with one broken window.
     * Examples: Refactor continuously, adhere to the architecture, don't be lazy
     * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
-    * Commments/Discuss: MW: yours is too abstract for me.
+    * Commments/Discuss: 
+      * MW: yours is too abstract for me.
+      * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
   * A penny saved is a penny got
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
     * Links:
     * Commments/Discuss: MW: great
-  * Don't misuse
+  * ~~Don't misuse~~
     * Using APIs in odd ways can be fragile and hard to understand
     * Adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
-    * Commments/Discuss: MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
+    * Commments/Discuss: 
+     * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
+     * CR: OK. I've merged this into "no shortcuts."
   * No shortcuts
     * A workaround typically means, there is a better solution
-    * Don't ignore warning, don't implement workarounds, don't deactivate checks
+    * Don't ignore warning, don't implement workarounds, don't deactivate checks, adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
-    * Commments/Discuss: MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
+    * Commments/Discuss: 
+      * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
+      * CR: merged.
 * Pragmatic
   * Time to Market
     * CR: Going online soon, means to have value soon. We can refactor later.
-    * MW: Working software that earns money saves the base for further improvements. To weight between speed and perfectionism is continuously important.
+    * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
     * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
     * Examples MW: prioritize everything and anytime and weight it up to the alternatives. Don't loose yourself in details.
     * Links:
     * Commments/Discuss:
+      * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
     * MW: If something is not requested it won't be needed and also won't be payed. It costs time and introduces risk of failures.
@@ -179,24 +188,30 @@ Common comments:
     * Examples MW: Have a look at the requirements or at the contract. 
     * Links:
     * Commments/Discuss:
+      * CR: Your description is longer. But why should it be better?
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
     * Links:
-    * Commments/Discuss: MW: would I replace by the next one.
+    * Commments/Discuss: 
+      * MW: would I replace by the next one.
+      * CR: I like this argument more because it is a pragmatic argument that often convinces me.
   * Good is good enough
-    * MW: Loosing in details or alternative solutions often only takes time but does not deliver any advantage. To weight between value and effort is continuously important.
+    * MW: Getting lost in details or alternative solutions often only takes time but does not deliver any advantage. To balance value and effort is continuously important.
     * Examples: avoid complex refactoring without any measurable value; senseless metrics like 100% test coverage, unit tests for getter/setter; completely rewriting because fit better to own style
     * Links:
     * Commments/Discuss:
-  * Make or buy
+      * CR: This is essentially the same as customer focus, isn't it?
+  * ~~Make or buy~~
     * MW: Doing it by your own normally takes most time. Someone often has a solution you can buy or adept and save time.
     * Examples: use code snippets, templates or libraries; evaluate licensed software as well
     * Links:
     * Commments/Discuss: 
+      * CR: this is not an argument but one of the solutions which might be discussed. Can be a question or an action but if faced with a concrete design decision between two solution one would never use this as an argument for one of them.
   * Fail fast / get Feedback often
-    * MW: Deliver often gives fast and authentic feedback of those who use it and not of developers that are not the real target group.
-    * Commments/Discuss: maybe not that important
+    * MW: Deliver often gives fast and authentic feedback from those who use it and not only from developers who are not the real target group.
+    * Commments/Discuss: 
+      * MW: maybe not that important
 * Technologic
   * Don't invent the wheel twice
     * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
