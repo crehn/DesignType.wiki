@@ -81,50 +81,61 @@ Common comments:
     * Examples: Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
     * Links:
     * Commments/Discuss: 
+      * CR: I like simplicity in explanations. What's so bad with "makes the coed easier to understand"?
   * Architectural Constraints
-    * CR: Establish architectural constraints, obey and check them
+    * CR: Establish architectural constraints, obey and check them. A strict structure keeps the code maintainable and avoids bugs.
     * MW: Architectural constraints help to avoid misusage of code because this can lead to very bad side effects.
     * Examples: Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
-    * Commments/Discuss: 
+    * Commments/Discuss:
+      * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Examples: Use additional layer, indirection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
-    * Commments/Discuss: MW: like it. Would add: maintainable and reusable.
+    * Commments/Discuss: 
+      * MW: like it. Would add: maintainable and reusable.
+      * It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
-    * MW: Everything that is related should be kept together for easier locating and less interferences with other code.
+    * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
     * Examples: Have separate methods/classes/packages/artifacts/systems for separate functionality.
     * Links:
     * Commments/Discuss:
+      * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding coe better. But thats because HC often comes with MP.
 * Concrete
   * DRY: Don't Repeat Yourself
-    * CR: Avoid duplication
-    * MW: There is no need to have same functionality twice. Reusability means to extract it and use it multiplied instead of spreading (eventually buggy) code.
+    * CR: Duplications makes changing the code cumbersome and leads to bugs.
+    * MW: There is no need to have the same functionality twice. Reusability means to extract it and use it multiple times instead of spreading (eventually buggy) code.
     * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
     * Examples MW: Build helper classes; Avoid multiple problems by one bug
     * Links: 
-    * Commments/Discuss: MW: like your examples more but my last one as a hint too.
+    * Commments/Discuss: 
+      * MW: like your examples more but my last one as a hint too.
+      * CR: Helper classes are bad design, a workaround you use when you can find no better solution. We should not advertise that. I've also improved my description and included your hint.
   * ECV: Encapsulate the Concept that Varies
-    * CR: If you see variation, extract it into a more generic class
+    * CR: Encapsulating the varying parts helps building stable structures that are not overengineered.
     * MW: Encapsulating the varying parts helps building stable parts that are not effected by ripple effects due to changes.
-    * Examples: Let code grow naturally, use refactorings like extract method, use GoF patterns, ...
+    * Examples: Let code grow naturally, use refactorings like extract method, use GoF patterns, abstract classes, polymorphism ...
     * Examples MW: Use abstract classes or interfaces or the like to encapsulate
     * Links: 
     * Commments/Discuss:
+      * CR: I like your description, so I copied and enhanced it.
   * TdA: Tell, don't Ask
-    * CR: Pushing computations down to the classes which have the data distributes functionality and reduces complexity in those classes which are already large.
-    * MW: Instead of asking a module to give some information and store changes afterwards, delegation of work to the module who has all information and can work independently puts functionality where it is located best.
+    * CR: Instead of asking a module for information, changing it, and putting it back afterwards, better just  delegate. This reduces complexity in those classes which are already large.
+    * MW: Instead of asking a module for information and storing the changes afterwards, delegation of work to the module which has all the information and can work independently puts functionality where it is located best.
     * Examples: Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
     * Commments/Discuss:
-  * Let it Grow / Evolutionary Design
+      * CR: I like your discription better than mine, so I copied and simplified it.
+  * ~~Let it Grow~~ / Evolutionary Design
     * CR: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
-    * MW: Design often grows over time when things get more precised. The best time talking about design is maybe not yet but should kept in mind.
+    * MW: Design often grows over time when things get more defined. The best time talking about design is maybe not now ~~but should kept in mind~~.
     * Examples: Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
     * Links:
-    * Commments/Discuss: like your definition more but my title ;)
+    * Commments/Discuss:
+      * MW: like your definition more but my title ;)
+      * CR Deal!
 * Idealistic
   * UP: Uniformity Principle
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
