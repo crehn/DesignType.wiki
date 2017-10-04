@@ -223,10 +223,11 @@ Common comments:
 * Technologic
   * Don't invent the wheel twice
     * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
-    * MW: Many challenges have already been implemented. Doing it again is a waste of time and often leads to more worse solutions than already established ones.
+    * MW: Many challenges have already been implemented. Doing it again is a waste of time and often leads to  worse solutions than already established ones.
     * Examples: Use established libraries, frameworks; have a look at research papers
     * Links: KISS, GP
     * Commments/Discuss:
+      * Why should your sentence be better? 
   * If it hurts, do it more often.
     * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
     * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
@@ -238,36 +239,47 @@ Common comments:
     * Links:
     * Commments/Discuss: MW: great.
   * Don't get left behind
-    * CR: If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.
+    * ~~CR: If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.~~
     * MW: New achievements come with the opportunity to do things better, faster, with less effort, etc. Progress must not be ignored in a competitive environment.
     * Examples CR: Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
     * Links
-    * Commments/Discuss: MW: would give it another direction. The power of the new things is missing instead
+    * Commments/Discuss: 
+      * MW: would give it another direction. The power of the new things is missing instead
+      * CR: good!
 * Robust
   * Existing Knowledge and Experience
-    * If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
+    * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
+    * MW: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
     * Examples: Stick to old but known technology, don't experiment
     * Links:
-    * Commments/Discuss: MW: added "Comprehension of knowledge bandwidth should be respected as well."
+    * Commments/Discuss: 
+      * MW: added "Comprehension of knowledge bandwidth should be respected as well."
+      * CR: Sorry, but I don't understand what this should mean.
   * Instability Risk
     * CR: Experimenting can be risky
-    * MW: Breaking new things or the one you have no experience with often come with childhood disease or other unknown problems.
-    * Examples: Unstable software, beta versions, more bugs, unknown problems
+    * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
+    * Examples: Unstable software, beta versions, more bugs, unknown problems, teething problems
     * Links:
-   * Commments/Discuss: yours was to abstract for me.
+   * Commments/Discuss: 
+     * MW: yours was to abstract for me.
+     * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
     * CR: Avoid possibilities for something to go wrong or to get misused
-    * MW: Any possibility to use it in another way then the intended can lead to misusage or problems. Intuitive and precisely solutions as well as checks avoid such problems.
+    * MW: Any possibility to use it in another ways than the intended one can lead to misuse or problems. Intuitive and precise solutions as well as checks avoid such problems.
     * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
     * Examples MW: use logging, apply metrics
     * Links: MP
-   * Commments/Discuss: MW: explained a bit more detailed.
+   * Commments/Discuss: 
+     * MW: explained a bit more detailed.
+     * CR: Sorry but I don't think this is better understandable. Even with corrected grammar. Concerning examples: are these typical design decisions? It's robust behavior, for sure, but...
   * Apply Standards
     * CR: Sticking to standards makes systems easier to understand and reduces bugs
-    * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and less bugs.
+    * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and fewer bugs.
     * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
     * Links
-   * Commments/Discuss: MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
+   * Commments/Discuss: 
+     * MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
+     * CR: I don't understand what you mean.
 
 Missing: IH/E, EUHM, IAP, PSU
 
@@ -309,4 +321,5 @@ Missing: IH/E, EUHM, IAP, PSU
   * Are we on the right way or did we miss the focus? 
 
 ## Scenarios to test against
-* Microservice vs. monolith? * Abstract from framework/API by using an additional abstraction layer
+* Microservice vs. monolith? 
+* Abstract from framework/API by using an additional abstraction layer
