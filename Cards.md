@@ -25,7 +25,9 @@ Common comments:
     * CR: It's a waste of time and you even have to maintain it
     * Examples: Avoid implementing unrequested features, unused configurability, ...
     * Links:
-    * Commments/Discuss: MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
+    * Commments/Discuss: 
+      * MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
+      * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
   * RoE: Rule of Explicitness
     * CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
@@ -212,6 +214,12 @@ Common comments:
     * MW: Deliver often gives fast and authentic feedback from those who use it and not only from developers who are not the real target group.
     * Commments/Discuss: 
       * MW: maybe not that important
+      * CR: problem is: you won't get feedback for any design decision that is not at the interface.
+  * YAGNI: You ain't gonna need it
+    * CR: It's a waste of time and you even have to maintain it
+    * Examples: Avoid implementing unrequested features, unused configurability, ...
+    * Links:
+    * Commments/Discuss: 
 * Technologic
   * Don't invent the wheel twice
     * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
