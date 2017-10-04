@@ -6,18 +6,21 @@ Common comments:
 
 * Simple
   * KISS: Keep It Simple Stupid
-    * CR: Simple means readable and maintainable. Overengineering is harmful.
-    * MW: Keep the code as simple as possible makes it easy to read and easy to understand anytime.
+    * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
+    * MW: Keeping the code as simple as possible makes it easy to read and easy to understand.
     * Examples: Avoid inheritance, low-level optimization, complex algorithms, fancy language features, configurability, ...
     * Links: 
     * Complementary arguments: UP
     * Commments/Discuss: 
+      * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
   * MIMC: More Is More Complex
-    * CR: Complexity is bad, complexity concentrated in one spot is worse
+    * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
     * Examples: Avoid having many classes/methods/parameters/dependencies as well as large classes/methods, ...
     * Links: 
-    * Commments/Discuss: yours is only a statement but no argument. Cause is missing.
+    * Commments/Discuss: 
+      * MW: yours is only a statement but no argument. Cause is missing.
+      * CR: You solution describes rather KISS than MIMC. To be honest, that's the problem with mine, too. I've tried to improve that.
   * ~~YAGNI: You ain't gonna need it~~
     * CR: It's a waste of time and you even have to maintain it
     * Examples: Avoid implementing unrequested features, unused configurability, ...
@@ -27,37 +30,50 @@ Common comments:
     * CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
-    * Commments/Discuss: MW: hmm, are also faster to write, so could be also pragmatic...
+    * Commments/Discuss: 
+      * MW: hmm, are also faster to write, so could be also pragmatic...
+      * Faster to write (time to market) is the pragatic argument; explict is the simple argument
   * PLS: Principle of Least Surprise
-    * CR: "Clever" solutions which are surprising are harder to understand, harder to debug and contain more bugs.
-    * MW: Every fancy feature often comes with a bad surprises like harder to understand/debug or bugs.
+    * CR: In interface design, always do the least surprising thing. Surprises create bugs.
+    * MW: Fancy features often come with bad surprises like being harder to understand/debug or bugs.
     * Examples: Avoid complex language features, strive for readability instead of brevity
     * Links:
     * Commments/Discuss:
+      * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
   * GP: Generalization Principle
-    * CR: Foresighted, Generic solutions are reusable and future requirements will also be addressed
-    * MW: Generalizing the concrete allows to reuse functionality and solve more than one problem only
+    * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed
+    * MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
-    * Commments/Discuss: MW: main argument should be reusability only, extensibility or flexibility is a separate one
+    * Commments/Discuss: 
+      * MW: main argument should be reusability only, extensibility or flexibility is a separate one
+      * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
-    * Commments/Discuss: MW: yours is a bit abstract. I would prefer something more concrete.
+    * Commments/Discuss: 
+     * MW: yours is a bit abstract. I would prefer something more concrete.
+     * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
     * Links
-    * Commments/Discuss: MW: ...
-  * Extensibility
+    * Commments/Discuss: 
+    * CR: no improvement in my eyes. Furthermore I don't like the "upfront" which sounds like this principle is irrelevant during implementation.
+  * ~~Extensibility~~
     * MW: Extensions/Configurations should be addable easily and without necessity to change existing code.
     * Examples: Template Method, Strategy pattern, Chain of responsibility, Decorator, etc.
     * Links
-    * Commments/Discuss: MW: ...
+    * Commments/Discuss: 
+      * CR: See GP
+  * Reusability Principle
+    * A reusable solution saves time in the future.
+    * Examples: Extract a separate function, class, library, service; develop a framework
+    * Links:
 * Abstract
   * MP: Model Principle
     * CR: The structure of the solution should be similar to the structure of the problem. This makes the code easier to understand.
