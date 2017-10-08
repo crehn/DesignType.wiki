@@ -7,12 +7,14 @@ Common comments:
 * Simple
   * KISS: Keep It Simple Stupid
     * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
-    * MW: Keeping the code as simple as possible makes it easy to read and easy to understand.
+    * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
+    * Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.
     * Examples: Avoid inheritance, low-level optimization, complex algorithms, fancy language features, configurability, ...
     * Links: 
     * Complementary arguments: UP
     * Commments/Discuss: 
       * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
+      * MW: let us take your abstract. I added the concrete one. 
   * MIMC: More Is More Complex
     * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
@@ -44,14 +46,16 @@ Common comments:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
   * GP: Generalization Principle
-    * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed
+    * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed.
     * MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem
+    * Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
     * Commments/Discuss: 
       * MW: main argument should be reusability only, extensibility or flexibility is a separate one
       * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
+      * MW: think we should sharpen the difference to the other principles...
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
@@ -93,11 +97,13 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
+    * Concrete MW: Decoupling e.g. by additional layers, indirection, dependency injections, messaging or the like frees oneself from deep knowledge about other modules, makes much more independant from others changes and supports a better reuse of modules.  
     * Examples: Use additional layer, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
     * Commments/Discuss: 
       * MW: like it. Would add: maintainable and reusable.
       * It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
+      * MW: did the conrete one
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
@@ -108,13 +114,15 @@ Common comments:
 * Concrete
   * DRY: Don't Repeat Yourself
     * CR: Duplications makes changing the code cumbersome and leads to bugs.
-    * MW: There is no need to have the same functionality twice. Reusability means to extract it and use it multiple times instead of spreading (eventually buggy) code.
+    * ~~MW: There is no need to have the same functionality twice. Reusability means to extract it and use it multiple times instead of spreading (eventually buggy) code.~~
+    * Concrete MW: Having a functionality more than once means to update or bugfix it at every occurence which is more error-prone and more effort. Use of refactoring like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
     * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
     * Examples MW: Build helper classes; Avoid multiple problems by one bug
     * Links: 
     * Commments/Discuss: 
       * MW: like your examples more but my last one as a hint too.
       * CR: Helper classes are bad design, a workaround you use when you can find no better solution. We should not advertise that. I've also improved my description and included your hint.
+      * MW: added my concrete one
   * ECV: Encapsulate the Concept that Varies
     * CR: Encapsulating the varying parts helps building stable structures that are not overengineered.
     * MW: Encapsulating the varying parts helps building stable parts that are not effected by ripple effects due to changes.
