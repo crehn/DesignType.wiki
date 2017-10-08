@@ -9,12 +9,13 @@ Common comments:
     * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
     * Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.
-    * Examples: Avoid inheritance, low-level optimization, complex algorithms, fancy language features, configurability, ...
+    * Examples CR: Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, ...
     * Links: 
     * Complementary arguments: UP
     * Commments/Discuss: 
       * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
       * MW: let us take your abstract. I added the concrete one. 
+      * CR: Sorry, but your first sentence is barely understandable. I don't know what you are trying to say so correcting grammar is difficult for me. The time-saving aspect is pragmatic, not simple. In fact: sometimes simple solutions are harder and take more time to some up with. 
   * MIMC: More Is More Complex
     * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
@@ -56,6 +57,7 @@ Common comments:
       * MW: main argument should be reusability only, extensibility or flexibility is a separate one
       * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
       * MW: think we should sharpen the difference to the other principles...
+      * CR: I'm not sure about "sharpening the difference". Depends on what you mean by that. Concerning the "concrete MW": is completely lacks examples. That's not helpful.
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
