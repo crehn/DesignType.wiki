@@ -12,7 +12,7 @@ Common comments:
     * Examples CR: Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, ...
     * Links: 
     * Complementary arguments: UP
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
       * MW: let us take your abstract. I added the concrete one. 
       * CR: Sorry, but your first sentence is barely understandable. I don't know what you are trying to say so correcting grammar is difficult for me. The time-saving aspect is pragmatic, not simple. In fact: sometimes simple solutions are harder and take more time to some up with. 
@@ -21,21 +21,21 @@ Common comments:
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
     * Examples: Avoid having many classes/methods/parameters/dependencies as well as large classes/methods, ...
     * Links: 
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: yours is only a statement but no argument. Cause is missing.
       * CR: You solution describes rather KISS than MIMC. To be honest, that's the problem with mine, too. I've tried to improve that.
   * ~~YAGNI: You ain't gonna need it~~
     * CR: It's a waste of time and you even have to maintain it
     * Examples: Avoid implementing unrequested features, unused configurability, ...
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
       * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
   * RoE: Rule of Explicitness
     * CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: hmm, are also faster to write, so could be also pragmatic...
       * Faster to write (time to market) is the pragatic argument; explict is the simple argument
   * PLS: Principle of Least Surprise
@@ -43,7 +43,7 @@ Common comments:
     * MW: Fancy features often come with bad surprises like being harder to understand/debug or bugs.
     * Examples: Avoid complex language features, strive for readability instead of brevity
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
   * GP: Generalization Principle
@@ -53,7 +53,7 @@ Common comments:
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: main argument should be reusability only, extensibility or flexibility is a separate one
       * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
       * MW: think we should sharpen the difference to the other principles...
@@ -63,20 +63,20 @@ Common comments:
     * MW: For a next version in future potential impediments should be considered now and not then
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: yours is a bit abstract. I would prefer something more concrete.
       * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * CR: no improvement in my eyes. Furthermore I don't like the "upfront" which sounds like this principle is irrelevant during implementation.
   * ~~Extensibility~~
     * MW: Extensions/Configurations should be addable easily and without necessity to change existing code.
     * Examples: Template Method, Strategy pattern, Chain of responsibility, Decorator, etc.
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * CR: See GP
   * Reusability Principle
     * A reusable solution saves time in the future.
@@ -88,21 +88,21 @@ Common comments:
     * MW: The structure of the solution should be similar to the structure of the problem. This reduces synthetic and hard to understand entities.
     * Examples: Put code where it belongs naturally. Have classes like `Library` instead of `BookManager`. 
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * CR: I like simplicity in explanations. What's so bad with "makes the coed easier to understand"?
   * Architectural Constraints
     * CR: Establish architectural constraints, obey and check them. A strict structure keeps the code maintainable and avoids bugs.
     * MW: Architectural constraints help to avoid misusage of code because this can lead to very bad side effects.
     * Examples: Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Concrete MW: Decoupling e.g. by additional layers, indirection, dependency injection, messaging or the like frees oneself from deep knowledge about other modules, makes much more independent from changes and supports a better reuse of modules.  
     * Examples: Use additional layers, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: like it. Would add: maintainable and reusable.
       * CR: It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
       * MW: did the concrete one
@@ -112,7 +112,7 @@ Common comments:
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
     * Examples: Have separate methods/classes/packages/artifacts/systems for separate functionality.
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding coe better. But thats because HC often comes with MP.
 * Concrete
   * DRY: Don't Repeat Yourself
@@ -122,7 +122,7 @@ Common comments:
     * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
     * Examples MW: Build helper classes; Avoid multiple problems by one bug
     * Links: 
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: like your examples more but my last one as a hint too.
       * CR: Helper classes are bad design, a workaround you use when you can find no better solution. We should not advertise that. I've also improved my description and included your hint.
       * MW: added my concrete one
@@ -133,21 +133,21 @@ Common comments:
     * Examples: Let code grow naturally, use refactorings like extract method, use GoF patterns, abstract classes, polymorphism ...
     * Examples MW: Use abstract classes or interfaces or the like to encapsulate
     * Links: 
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: I like your description, so I copied and enhanced it.
   * TdA: Tell, don't Ask
     * CR: Instead of asking a module for information, changing it, and putting it back afterwards, better just  delegate. This reduces complexity in those classes which are already large.
     * MW: Instead of asking a module for information and storing the changes afterwards, delegation of work to the module which has all the information and can work independently puts functionality where it is located best.
     * Examples: Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: I like your discription better than mine, so I copied and simplified it.
   * ~~Let it Grow~~ / Evolutionary Design
     * CR: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
     * MW: Design often grows over time when things get more defined. The best time talking about design is maybe not now ~~but should kept in mind~~.
     * Examples: Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * MW: like your definition more but my title ;)
       * CR Deal!
 * Idealistic
@@ -155,7 +155,7 @@ Common comments:
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
     * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: would add: same way and use recognizable structures
       * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
@@ -164,7 +164,7 @@ Common comments:
     * Examples: Refactor continuously, adhere to the architecture, don't be lazy. Otherwise maintainers will be frustrated and produce even worse code which leads to even more problems.
     * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: yours is too abstract for me.
       * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
       * MW: ok rewrote mine as concrete one
@@ -173,19 +173,19 @@ Common comments:
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
     * Links:
-    * Commments/Discuss: MW: great
+    * Comments/Discuss: MW: great
   * ~~Don't misuse~~
     * Using APIs in odd ways can be fragile and hard to understand
     * Adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: OK. I've merged this into "no shortcuts."
   * No shortcuts
     * A workaround typically means, there is a better solution
     * Don't ignore warning, don't implement workarounds, don't deactivate checks, adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: merged.
 * Pragmatic
@@ -195,7 +195,7 @@ Common comments:
     * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
     * Examples MW: prioritize everything and anytime and weight it up to the alternatives. Don't loose yourself in details.
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
@@ -203,7 +203,7 @@ Common comments:
     * ~~Examples: Don't implement something that is not requested.~~
     * ~~Examples MW: Have a look at the requirements or at the contract.~~
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: Your description is longer. But why should it be better?
       * MW: done from my side.
       * CR: I've added "maintaining it"; A failure is rather an incident. A fault is a bug; What do you mean by "Also think about who is owner or responsible for additions." 
@@ -211,65 +211,66 @@ Common comments:
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: would I replace by the next one.
       * CR: I like this argument more because it is a pragmatic argument that often convinces me.
   * Good is good enough
     * MW: Getting lost in details or alternative solutions often only takes time but does not deliver any advantage. To balance value and effort is continuously important.
     * Examples: avoid complex refactoring without any measurable value; senseless metrics like 100% test coverage, unit tests for getter/setter; completely rewriting because fit better to own style
     * Links:
-    * Commments/Discuss:
+    * Comments/Discuss:
       * CR: This is essentially the same as customer focus, isn't it?
   * ~~Make or buy~~
     * MW: Doing it by your own normally takes most time. Someone often has a solution you can buy or adept and save time.
     * Examples: use code snippets, templates or libraries; evaluate licensed software as well
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * CR: this is not an argument but one of the solutions which might be discussed. Can be a question or an action but if faced with a concrete design decision between two solution one would never use this as an argument for one of them.
   * Fail fast / get Feedback often
     * MW: Deliver often gives fast and authentic feedback from those who use it and not only from developers who are not the real target group.
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: maybe not that important
       * CR: problem is: you won't get feedback for any design decision that is not at the interface.
   * YAGNI: You ain't gonna need it
     * CR: It's a waste of time and you even have to maintain it
     * Examples: Avoid implementing unrequested features, unused configurability, ...
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
 * Technologic
   * Don't invent the wheel twice
     * CR: If it's already solved, it's probably solved in a better way than we will manage to do in the time we have
     * MW: Many challenges have already been implemented. Doing it again is a waste of time and often leads to  worse solutions than already established ones.
     * Examples: Use established libraries, frameworks; have a look at research papers
     * Links: KISS, GP
-    * Commments/Discuss:
+    * Comments/Discuss:
       * Why should your sentence be better? 
   * If it hurts, do it more often.
     * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
     * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
     * Links:  
-    * Commments/Discuss: MW: great.
+    * Comments/Discuss: MW: great.
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
     * Links:
-    * Commments/Discuss: MW: great.
+    * Comments/Discuss: MW: great.
   * Don't get left behind
-    * ~~CR: If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.~~
+    * CR: Progress must not be ignored in a competitive environment.
     * MW: New achievements come with great opportunities.
     * Concrete MW: Doing things better, faster, with less effort, etc is exactly the advantage of new technologies we should respect. Progress must not be ignored in a competitive environment. Also think about running out of support and having the cool stuff instead of the dusty boring ones.
-    * Examples CR: Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
+    * Examples CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be around for much longer, old versions may not be downloadable anymore, old docs are harder to find, and new people don't know the old stuff anymore.
     * Links
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: would give it another direction. The power of the new things is missing instead
       * CR: good!
+      * CR: Are you sure you wanted to say achievement? Does not make much sense here. How about this instead?
 * Robust
   * Existing Knowledge and Experience
     * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
     * MW: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
     * Examples: Stick to old but known technology, don't experiment
     * Links:
-    * Commments/Discuss: 
+    * Comments/Discuss: 
       * MW: added "Comprehension of knowledge bandwidth should be respected as well."
       * CR: Sorry, but I don't understand what this should mean.
   * Instability Risk
@@ -277,26 +278,27 @@ Common comments:
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
     * Examples: Unstable software, beta versions, more bugs, unknown problems, teething problems
     * Links:
-   * Commments/Discuss: 
-     * MW: yours was to abstract for me.
-     * CR: As I've said, I think abstract is good here. 
+    * Comments/Discuss: 
+      * MW: yours was to abstract for me.
+      * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
     * CR: Avoid possibilities for something to go wrong or to get misused
     * Concrete MW: To avoid misuse one can restrict usage by less complexity, methods, parameters, combinations or by adding precise documentation, usage of a common naming scheme and defensive programming. Best would be that the intuitive way is the correct one.
-    * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
+    * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity. If something can go wrong, it eventually will go wrong, so better avoid that.
     * Examples MW: use logging, apply metrics
     * Links: MP
-   * Commments/Discuss: 
-     * MW: explained a bit more detailed.
-     * CR: Sorry but I don't think this is better understandable. Even with corrected grammar. Concerning examples: are these typical design decisions? It's robust behavior, for sure, but...
+    * Comments/Discuss: 
+      * MW: explained a bit more detailed.
+      * CR: Sorry but I don't think this is better understandable. Even with corrected grammar. Concerning examples: are these typical design decisions? It's robust behavior, for sure, but...
+      * CR: Best would be that there is no way to do it wrong. If there is a counterintuitive wrong way, somebody will use it. How can you restrict usage by less complexity?
   * Apply Standards
     * CR: Sticking to standards makes systems easier to understand and reduces bugs
     * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and fewer bugs.
     * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
     * Links
-   * Commments/Discuss: 
-     * MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
-     * CR: I don't understand what you mean.
+    * Comments/Discuss: 
+      * MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
+      * CR: I don't understand what you mean.
 
 Missing: IH/E, EUHM, IAP, PSU
 
