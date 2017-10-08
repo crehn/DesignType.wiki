@@ -160,14 +160,15 @@ Common comments:
       * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
     * CR: It may be faster now but we need to be fast tomorrow, too.
-    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge efforts for changes and often starts with one broken window. Don't let it begin by adhering metrics, applying code reviews and continuous refactoring.
-    * Examples: Refactor continuously, adhere to the architecture, don't be lazy
+    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge effort for changes and often starts with one broken window. Don't let it begin by adhering metrics, applying code reviews and continuous refactoring.
+    * Examples: Refactor continuously, adhere to the architecture, don't be lazy. Otherwise maintainers will be frustrated and produce even worse code which leads to even more problems.
     * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
     * Commments/Discuss: 
       * MW: yours is too abstract for me.
       * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
       * MW: ok rewrote mine as concrete one
+      * CR: I don't know if there is enough space on the card to explain the broken window theory, etc. Your statements may be understandable for you and me but I guess not for others. I've tried to incorporate your ideas into my examples. BTW: you cannot adhere to metrics. You can only check them. You cannot adhere to your body weight either.
   * A penny saved is a penny got
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
@@ -178,8 +179,8 @@ Common comments:
     * Adhere to conventions of frameworks, don't depend on undocumented behavior
     * Links
     * Commments/Discuss: 
-     * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
-     * CR: OK. I've merged this into "no shortcuts."
+      * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
+      * CR: OK. I've merged this into "no shortcuts."
   * No shortcuts
     * A workaround typically means, there is a better solution
     * Don't ignore warning, don't implement workarounds, don't deactivate checks, adhere to conventions of frameworks, don't depend on undocumented behavior
@@ -198,13 +199,14 @@ Common comments:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
-    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing afterwards) and introduces risk of failures. Also think about who is owner or responsible for additions. 
+    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it) and introduces a risk of faults. Also think about who is owner or responsible for additions. 
     * ~~Examples: Don't implement something that is not requested.~~
     * ~~Examples MW: Have a look at the requirements or at the contract.~~
     * Links:
     * Commments/Discuss:
       * CR: Your description is longer. But why should it be better?
       * MW: done from my side.
+      * CR: I've added "maintaining it"; A failure is rather an incident. A fault is a bug; What do you mean by "Also think about who is owner or responsible for additions." 
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
