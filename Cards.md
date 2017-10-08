@@ -64,14 +64,14 @@ Common comments:
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
     * Commments/Discuss: 
-     * MW: yours is a bit abstract. I would prefer something more concrete.
-     * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
+      * MW: yours is a bit abstract. I would prefer something more concrete.
+      * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
     * Links
     * Commments/Discuss: 
-    * CR: no improvement in my eyes. Furthermore I don't like the "upfront" which sounds like this principle is irrelevant during implementation.
+      * CR: no improvement in my eyes. Furthermore I don't like the "upfront" which sounds like this principle is irrelevant during implementation.
   * ~~Extensibility~~
     * MW: Extensions/Configurations should be addable easily and without necessity to change existing code.
     * Examples: Template Method, Strategy pattern, Chain of responsibility, Decorator, etc.
@@ -99,13 +99,14 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Concrete MW: Decoupling e.g. by additional layers, indirection, dependency injections, messaging or the like frees oneself from deep knowledge about other modules, makes much more independant from others changes and supports a better reuse of modules.  
-    * Examples: Use additional layer, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * Concrete MW: Decoupling e.g. by additional layers, indirection, dependency injection, messaging or the like frees oneself from deep knowledge about other modules, makes much more independent from changes and supports a better reuse of modules.  
+    * Examples: Use additional layers, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
     * Commments/Discuss: 
       * MW: like it. Would add: maintainable and reusable.
-      * It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
-      * MW: did the conrete one
+      * CR: It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
+      * MW: did the concrete one
+      * CR: It's not concrete enough. If you want to provide something helpful beyond examples of how to decouple, we could explain why decoupling improves maintainability. You started doing so by mentioning that LC makes you independent from changes (i.e. it reduces ripple-effects). 
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
@@ -117,7 +118,7 @@ Common comments:
   * DRY: Don't Repeat Yourself
     * CR: Duplications makes changing the code cumbersome and leads to bugs.
     * ~~MW: There is no need to have the same functionality twice. Reusability means to extract it and use it multiple times instead of spreading (eventually buggy) code.~~
-    * Concrete MW: Having a functionality more than once means to update or bugfix it at every occurence which is more error-prone and more effort. Use of refactoring like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
+    * Concrete MW: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
     * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
     * Examples MW: Build helper classes; Avoid multiple problems by one bug
     * Links: 
@@ -125,6 +126,7 @@ Common comments:
       * MW: like your examples more but my last one as a hint too.
       * CR: Helper classes are bad design, a workaround you use when you can find no better solution. We should not advertise that. I've also improved my description and included your hint.
       * MW: added my concrete one
+      * CR: OK. It's a bit wordy but it's definitely new and helpful information.
   * ECV: Encapsulate the Concept that Varies
     * CR: Encapsulating the varying parts helps building stable structures that are not overengineered.
     * MW: Encapsulating the varying parts helps building stable parts that are not effected by ripple effects due to changes.
