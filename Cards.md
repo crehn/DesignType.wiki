@@ -156,13 +156,14 @@ Common comments:
       * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
     * CR: It may be faster now but we need to be fast tomorrow, too.
-    * MW: Bad quality frustrates maintainers, increases bug handling time, needs huge efforts for changes and often starts with one broken window.
+    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge efforts for changes and often starts with one broken window. Don't let it begin by adhering metrics, applying code reviews and continuous refactoring.
     * Examples: Refactor continuously, adhere to the architecture, don't be lazy
     * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
     * Commments/Discuss: 
       * MW: yours is too abstract for me.
       * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
+      * MW: ok rewrote mine as concrete one
   * A penny saved is a penny got
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
@@ -193,12 +194,13 @@ Common comments:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
-    * MW: If something is not requested it won't be needed and also won't be payed. It costs time and introduces risk of failures.
-    * Examples: Don't implement something that is not requested.
-    * Examples MW: Have a look at the requirements or at the contract. 
+    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing afterwards) and introduces risk of failures. Also think about who is owner or responsible for additions. 
+    * ~~Examples: Don't implement something that is not requested.~~
+    * ~~Examples MW: Have a look at the requirements or at the contract.~~
     * Links:
     * Commments/Discuss:
       * CR: Your description is longer. But why should it be better?
+      * MW: done from my side.
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
@@ -248,7 +250,8 @@ Common comments:
     * Commments/Discuss: MW: great.
   * Don't get left behind
     * ~~CR: If there is a huge gap between the technology level of the code and the level of the environment, maintainability suffers.~~
-    * MW: New achievements come with the opportunity to do things better, faster, with less effort, etc. Progress must not be ignored in a competitive environment.
+    * MW: New achievements come with great opportunities.
+    * Concrete MW: Doing things better, faster, with less effort, etc is exactly the advantage of new technologies we should respect. Progress must not be ignored in a competitive environment. Also think about running out of support and having the cool stuff instead of the dusty boring ones.
     * Examples CR: Old versions not for download, old docs harder to find, new people don't know this anymore, bugs are already fixed, ...
     * Links
     * Commments/Discuss: 
@@ -273,7 +276,7 @@ Common comments:
      * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
     * CR: Avoid possibilities for something to go wrong or to get misused
-    * MW: Any possibility to use it in another ways than the intended one can lead to misuse or problems. Intuitive and precise solutions as well as checks avoid such problems.
+    * Concrete MW: To avoid misuse one can restrict usage by less complexity, methods, parameters, combinations or by adding precise documentation, usage of a common naming scheme and defensive programming. Best would be that the intuitive way is the correct one.
     * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity
     * Examples MW: use logging, apply metrics
     * Links: MP
