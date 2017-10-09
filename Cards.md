@@ -9,7 +9,7 @@ Common comments:
     * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
     * ~~Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.~~
-    * Concrete MW: Think about code you will have to maintain. Everything that is complex, obscure and ambiguous will lead you to frustration and hence to more bugs. Though it may take time making it simple isn't it worthwhile?
+    * Concrete MW: Think about code you will have to maintain. Everything that is complex, obscure and ambiguous will lead you to frustration and hence to more bugs. ~~Though it may take time making it simple isn't it worthwhile?~~ Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability.
     * Examples CR: Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, ...
     * Links: 
     * Complementary arguments: UP
@@ -52,7 +52,7 @@ Common comments:
     * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed.
     * ~~MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem~~
     * ~~Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.~~
-    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design.
+    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. Reach it by using abstractions, configurability, indirection, GoF patterns, polymorphism and the like,
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
@@ -103,7 +103,7 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Concrete MW: Decoupling frees oneself from internal knowledge about other modules, makes much more independent from other ones changes and supports a better and easier reuse of modules. This maybe means working more with abstractions but exactly this eases maintainability.
+    * Concrete MW: Decoupling frees oneself from internal knowledge about other modules, makes much more independent from other ones changes and supports a better and easier reuse of modules. ~~This maybe means working more with abstractions but exactly this eases maintainability.~~ Additional layers, indirection, dependency injection, observers, messaging, etc help to decouple.
     * Examples: Use additional layers, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
     * Comments/Discuss: 
