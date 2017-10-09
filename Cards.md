@@ -8,7 +8,8 @@ Common comments:
   * KISS: Keep It Simple Stupid
     * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
-    * Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.
+    * ~~Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.~~
+    * Concrete MW: Think about code you will have to maintain. Everything that is complex, obscure and ambiguous will lead you to frustration and hence to more bugs. Though it may take time making it simple isn't it worthwhile?
     * Examples CR: Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, ...
     * Links: 
     * Complementary arguments: UP
@@ -16,6 +17,7 @@ Common comments:
       * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
       * MW: let us take your abstract. I added the concrete one. 
       * CR: Sorry, but your first sentence is barely understandable. I don't know what you are trying to say so correcting grammar is difficult for me. The time-saving aspect is pragmatic, not simple. In fact: sometimes simple solutions are harder and take more time to some up with. 
+      * MW: ok got me - better this way?
   * MIMC: More Is More Complex
     * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
@@ -49,7 +51,8 @@ Common comments:
   * GP: Generalization Principle
     * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed.
     * ~~MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem~~
-    * Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.
+    * ~~Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.~~
+    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design.
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
@@ -58,6 +61,7 @@ Common comments:
       * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
       * MW: think we should sharpen the difference to the other principles...
       * CR: I'm not sure about "sharpening the difference". Depends on what you mean by that. Concerning the "concrete MW": is completely lacks examples. That's not helpful.
+      * MW: changed it but the why is more important for me here than the exampels, maybe those can be put into the wiki as explanation.
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
@@ -99,7 +103,7 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Concrete MW: Decoupling e.g. by additional layers, indirection, dependency injection, messaging or the like frees oneself from deep knowledge about other modules, makes much more independent from changes and supports a better reuse of modules.  
+    * Concrete MW: Decoupling frees oneself from internal knowledge about other modules, makes much more independent from other ones changes and supports a better and easier reuse of modules. This maybe means working more with abstractions but exactly this eases maintainability.
     * Examples: Use additional layers, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
     * Links:
     * Comments/Discuss: 
@@ -107,6 +111,7 @@ Common comments:
       * CR: It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
       * MW: did the concrete one
       * CR: It's not concrete enough. If you want to provide something helpful beyond examples of how to decouple, we could explain why decoupling improves maintainability. You started doing so by mentioning that LC makes you independent from changes (i.e. it reduces ripple-effects). 
+      * MW: tried more why...
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
@@ -160,7 +165,7 @@ Common comments:
       * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
     * CR: It may be faster now but we need to be fast tomorrow, too.
-    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge effort for changes and often starts with one broken window. Don't let it begin by adhering metrics, applying code reviews and continuous refactoring.
+    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge effort for changes and often starts while being careless once. Don't let it begin by using metrics, adhering to the architecture, applying code reviews and continuous refactoring.
     * Examples: Refactor continuously, adhere to the architecture, don't be lazy. Otherwise maintainers will be frustrated and produce even worse code which leads to even more problems.
     * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
     * Links
@@ -199,7 +204,7 @@ Common comments:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
-    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it) and introduces a risk of faults. Also think about who is owner or responsible for additions. 
+    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it), introduces a risk of faults and puts you in charge for it. Continuously remember what was requested e.g. by looking into the requirements or into the contract. 
     * ~~Examples: Don't implement something that is not requested.~~
     * ~~Examples MW: Have a look at the requirements or at the contract.~~
     * Links:
@@ -256,9 +261,10 @@ Common comments:
     * Comments/Discuss: MW: great.
   * Don't get left behind
     * CR: Progress must not be ignored in a competitive environment.
-    * MW: New achievements come with great opportunities.
-    * Concrete MW: Doing things better, faster, with less effort, etc is exactly the advantage of new technologies we should respect. Progress must not be ignored in a competitive environment. Also think about running out of support and having the cool stuff instead of the dusty boring ones.
-    * Examples CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be around for much longer, old versions may not be downloadable anymore, old docs are harder to find, and new people don't know the old stuff anymore.
+    * ~~MW: Progress comes with great opportunities.~~
+    * ~~Concrete MW: Doing things better, faster, with less effort, etc. is exactly the advantage of new technologies we should respect. Progress must not be ignored in a competitive environment. Also think about running out of support and having the cool stuff instead of the dusty boring ones.~~
+    * Concrete MW: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer. Continuously challenge existing solutions by evaluating alternatives.
+    * Examples CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer, old versions may not be downloadable anymore, old docs are harder to find, and new people don't know the old stuff anymore.
     * Links
     * Comments/Discuss: 
       * MW: would give it another direction. The power of the new things is missing instead
@@ -282,8 +288,9 @@ Common comments:
       * MW: yours was to abstract for me.
       * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
-    * CR: Avoid possibilities for something to go wrong or to get misused
-    * Concrete MW: To avoid misuse one can restrict usage by less complexity, methods, parameters, combinations or by adding precise documentation, usage of a common naming scheme and defensive programming. Best would be that the intuitive way is the correct one.
+    * CR: Avoid possibilities for something to go wrong or to get misused.
+    * ~~Concrete MW: To avoid misuse one can restrict usage by less complexity, methods, parameters, combinations or by adding precise documentation, usage of a common naming scheme and defensive programming. Best would be that the intuitive way is the correct one.~~
+    * Concrete MW: If you allow to inject malicious code into a string someone will do it. Allow anybody only to do it the right way and exclude all other ways. Helpful is usage of defensive programming, immutability, a common naming scheme as well as to avoid duplication and complexity.
     * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity. If something can go wrong, it eventually will go wrong, so better avoid that.
     * Examples MW: use logging, apply metrics
     * Links: MP
