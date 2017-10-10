@@ -49,10 +49,10 @@ Common comments:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
   * GP: Generalization Principle
-    * CR: Foresighted, generic solutions are reusable and future requirements will also be addressed.
+    * CR: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
     * ~~MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem~~
     * ~~Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.~~
-    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. Reach it by using abstractions, configurability, indirection, GoF patterns, polymorphism and the like,
+    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, configurability, indirection, GoF patterns, polymorphism etc.
     * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
     * Examples MW: Collections, Logging APIs, etc.
     * Links: 
@@ -62,6 +62,7 @@ Common comments:
       * MW: think we should sharpen the difference to the other principles...
       * CR: I'm not sure about "sharpening the difference". Depends on what you mean by that. Concerning the "concrete MW": is completely lacks examples. That's not helpful.
       * MW: changed it but the why is more important for me here than the exampels, maybe those can be put into the wiki as explanation.
+      * CR: I'd like to have the examples here. But I really like your explanation. I've improved expression a bit. otherwise I think that's already good.
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
