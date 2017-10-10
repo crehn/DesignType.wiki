@@ -167,14 +167,14 @@ Common comments:
   * Bad quality kills us in the long run
     * CR: It may be faster now but we need to be fast tomorrow, too.
     * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge effort for changes and often starts while being careless once. Don't let it begin by using metrics, adhering to the architecture, applying code reviews and continuous refactoring.
-    * Examples: Refactor continuously, adhere to the architecture, don't be lazy. Otherwise maintainers will be frustrated and produce even worse code which leads to even more problems.
-    * Examples MW: adhere metrics, apply code reviews, do not accept the first broken window 
+    * Long CR: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, apply code reviews and continuous refactoring. Don't be lazy.
     * Links
     * Comments/Discuss: 
       * MW: yours is too abstract for me.
       * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
       * MW: ok rewrote mine as concrete one
       * CR: I don't know if there is enough space on the card to explain the broken window theory, etc. Your statements may be understandable for you and me but I guess not for others. I've tried to incorporate your ideas into my examples. BTW: you cannot adhere to metrics. You can only check them. You cannot adhere to your body weight either.
+      * CR: Put more nicely.
   * A penny saved is a penny got
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
