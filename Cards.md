@@ -51,10 +51,9 @@ Common comments:
   * GP: Generalization Principle
     * CR: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
     * ~~MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem~~
-    * ~~Concrete MW: Having a generalization e.g. like an abstraction or a pattern allows to write code for recurrent cases which often reduces the total lines of code and can be extended or concretized where necessary.~~
     * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, configurability, indirection, GoF patterns, polymorphism etc.
-    * Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...
-    * Examples MW: Collections, Logging APIs, etc.
+    * ~~Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...~~
+    * ~~Examples MW: Collections, Logging APIs, etc.~~
     * Links: 
     * Comments/Discuss: 
       * MW: main argument should be reusability only, extensibility or flexibility is a separate one
