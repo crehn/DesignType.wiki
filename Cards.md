@@ -263,14 +263,14 @@ Common comments:
   * Don't get left behind
     * CR: Progress must not be ignored in a competitive environment.
     * ~~MW: Progress comes with great opportunities.~~
-    * ~~Concrete MW: Doing things better, faster, with less effort, etc. is exactly the advantage of new technologies we should respect. Progress must not be ignored in a competitive environment. Also think about running out of support and having the cool stuff instead of the dusty boring ones.~~
     * Concrete MW: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer. Continuously challenge existing solutions by evaluating alternatives.
-    * Examples CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer, old versions may not be downloadable anymore, old docs are harder to find, and new people don't know the old stuff anymore.
+    * Long CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
     * Links
     * Comments/Discuss: 
       * MW: would give it another direction. The power of the new things is missing instead
       * CR: good!
       * CR: Are you sure you wanted to say achievement? Does not make much sense here. How about this instead?
+      * CR: good. I've just added the problem with new people not knowing old tech
 * Robust
   * Existing Knowledge and Experience
     * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
