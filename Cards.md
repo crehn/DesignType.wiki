@@ -8,9 +8,8 @@ Common comments:
   * KISS: Keep It Simple Stupid
     * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
-    * ~~Concrete MW: Handling the code anytime or for newbies easily means to avoid complexity like too much inheritance, indirections, complex algorithms or fancy (language) features. This safes time and prevents frustration.~~
     * Concrete MW: Think about code you will have to maintain. Everything that is complex, obscure and ambiguous will lead you to frustration and hence to more bugs. ~~Though it may take time making it simple isn't it worthwhile?~~ Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability.
-    * Examples CR: Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, ...
+    * Long CR: Complex code typically contains more bugs and it has to be maintained (maybe even by other people). To others it may seem obscure which can lead to frustration and bad code quality. So better avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, etc.
     * Links: 
     * Complementary arguments: UP
     * Comments/Discuss: 
@@ -18,6 +17,7 @@ Common comments:
       * MW: let us take your abstract. I added the concrete one. 
       * CR: Sorry, but your first sentence is barely understandable. I don't know what you are trying to say so correcting grammar is difficult for me. The time-saving aspect is pragmatic, not simple. In fact: sometimes simple solutions are harder and take more time to some up with. 
       * MW: ok got me - better this way?
+      * Better. Please also have a look at my new version. I tried to use your ideas and put them into a nicer form.
   * MIMC: More Is More Complex
     * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
