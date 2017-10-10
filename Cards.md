@@ -104,7 +104,7 @@ Common comments:
   * LC: Low Coupling
     * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Concrete MW: Decoupling frees oneself from internal knowledge about other modules, makes much more independent from other ones changes and supports a better and easier reuse of modules. ~~This maybe means working more with abstractions but exactly this eases maintainability.~~ Additional layers, indirection, dependency injection, observers, messaging, etc help to decouple.
-    * Examples: Use additional layers, indirection, dependency injection, observers, messaging, etc. and avoid assumptions about other parts of the software.
+    * Long CR: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
     * Links:
     * Comments/Discuss: 
       * MW: like it. Would add: maintainable and reusable.
@@ -112,6 +112,7 @@ Common comments:
       * MW: did the concrete one
       * CR: It's not concrete enough. If you want to provide something helpful beyond examples of how to decouple, we could explain why decoupling improves maintainability. You started doing so by mentioning that LC makes you independent from changes (i.e. it reduces ripple-effects). 
       * MW: tried more why...
+      * CR: Expressed more nicely
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
