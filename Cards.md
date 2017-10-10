@@ -290,15 +290,14 @@ Common comments:
       * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
     * CR: Avoid possibilities for something to go wrong or to get misused.
-    * ~~Concrete MW: To avoid misuse one can restrict usage by less complexity, methods, parameters, combinations or by adding precise documentation, usage of a common naming scheme and defensive programming. Best would be that the intuitive way is the correct one.~~
     * Concrete MW: If you allow to inject malicious code into a string someone will do it. Allow anybody only to do it the right way and exclude all other ways. Helpful is usage of defensive programming, immutability, a common naming scheme as well as to avoid duplication and complexity.
-    * Examples: Use defensive programming, final, immutability, a common naming scheme, avoid duplication and complexity. If something can go wrong, it eventually will go wrong, so better avoid that.
-    * Examples MW: use logging, apply metrics
+    * Long CR: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
     * Links: MP
     * Comments/Discuss: 
       * MW: explained a bit more detailed.
       * CR: Sorry but I don't think this is better understandable. Even with corrected grammar. Concerning examples: are these typical design decisions? It's robust behavior, for sure, but...
       * CR: Best would be that there is no way to do it wrong. If there is a counterintuitive wrong way, somebody will use it. How can you restrict usage by less complexity?
+      * CR: ML is not about security but about maintainability and bugs!
   * Apply Standards
     * CR: Sticking to standards makes systems easier to understand and reduces bugs
     * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and fewer bugs.
