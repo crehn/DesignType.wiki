@@ -205,14 +205,14 @@ Common comments:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
     * CR: This is not what the customer pays us for!
-    * Concrete MW: If something is not requested there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it), introduces a risk of faults and puts you in charge for it. Continuously remember what was requested e.g. by looking into the requirements or into the contract. 
-    * ~~Examples: Don't implement something that is not requested.~~
-    * ~~Examples MW: Have a look at the requirements or at the contract.~~
+    * Concrete MW: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it), introduces a risk of faults and puts you in charge for it. Continuously remember what was requested e.g. by looking into the requirements or into the contract. 
+    * Long CR: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
     * Links:
     * Comments/Discuss:
       * CR: Your description is longer. But why should it be better?
       * MW: done from my side.
       * CR: I've added "maintaining it"; A failure is rather an incident. A fault is a bug; What do you mean by "Also think about who is owner or responsible for additions." 
+      * In shorter sentences. Furthermore: to put someone in charge = to let/have someone do something. I guess you rather meant responsibility.
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
