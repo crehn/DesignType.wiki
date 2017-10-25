@@ -345,6 +345,7 @@ Missing: IH/E, EUHM, IAP, PSU
   * Is there an architectural constraint we missed?
   * Do we miss each others point?
   * Are we on the right way or did we miss the focus? 
+  * Do we have the needs of all stakeholders in mind? QA? ops?
 
 ## Scenarios to test against
 * Microservice vs. monolith? 
