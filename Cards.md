@@ -6,18 +6,12 @@ Common comments:
 
 * Simple
   * KISS: Keep It Simple Stupid
-    * CR: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
-    * ~~MW: Keeping the code as simple as possible makes it easy to read and easy to understand.~~
-    * Concrete MW: Think about code you will have to maintain. Everything that is complex, obscure and ambiguous will lead you to frustration and hence to more bugs. ~~Though it may take time making it simple isn't it worthwhile?~~ Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability.
-    * Long CR: Complex code typically contains more bugs and it has to be maintained (maybe even by other people). To others it may seem obscure which can lead to frustration and bad code quality. So better avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, etc.
+    * Short: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
+    * Long: Complex code typically contains more bugs and it has to be maintained (maybe even by other people). To others it may seem obscure which can lead to frustration and bad code quality. Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, etc.
     * Links: 
     * Complementary arguments: UP
     * Comments/Discuss: 
-      * CR: Read and understand is effectively the same argument. Maintainable and less error-prone is missing. Shorter sentences are easier/faster to read. Furthermore dropping the term "overengineering" might be helpful to those who cannot remember it as this term is frequently used in discussions. It's often easier to point out the downsides of the other solution.
-      * MW: let us take your abstract. I added the concrete one. 
-      * CR: Sorry, but your first sentence is barely understandable. I don't know what you are trying to say so correcting grammar is difficult for me. The time-saving aspect is pragmatic, not simple. In fact: sometimes simple solutions are harder and take more time to some up with. 
-      * MW: ok got me - better this way?
-      * Better. Please also have a look at my new version. I tried to use your ideas and put them into a nicer form.
+      * Closed with status: finished
   * MIMC: More Is More Complex
     * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
@@ -49,19 +43,11 @@ Common comments:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
   * GP: Generalization Principle
-    * CR: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
-    * ~~MW: Generalizing the concrete allows to reuse functionality and solves more than only one problem~~
-    * Concrete MW: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, configurability, indirection, GoF patterns, polymorphism etc.
-    * ~~Examples: Use abstractions, configurability, indirection, GoF patterns, polymorphism, ...~~
-    * ~~Examples MW: Collections, Logging APIs, etc.~~
+    * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
+    * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, configurability, indirection, GoF patterns, polymorphism, etc.
     * Links: 
     * Comments/Discuss: 
-      * MW: main argument should be reusability only, extensibility or flexibility is a separate one
-      * CR: No. I don't like GP to be degraded. But I see that the difference between GP and Extensibility is minor. Other idea: let's have reusability as a separate card. I typically don't like it as an argument (as I'm simple) but it's frequently used.
-      * MW: think we should sharpen the difference to the other principles...
-      * CR: I'm not sure about "sharpening the difference". Depends on what you mean by that. Concerning the "concrete MW": is completely lacks examples. That's not helpful.
-      * MW: changed it but the why is more important for me here than the exampels, maybe those can be put into the wiki as explanation.
-      * CR: I'd like to have the examples here. But I really like your explanation. I've improved expression a bit. otherwise I think that's already good.
+      * Closed with status: finished
   * FP: Flexibility Principle
     * CR: Flexible solutions can be changed in the future more easily
     * MW: For a next version in future potential impediments should be considered now and not then
@@ -102,17 +88,11 @@ Common comments:
     * Comments/Discuss:
       * CR: It's not about misuse. It's about structure.
   * LC: Low Coupling
-    * CR: Tight coupling creates ripple-effects and makes the code less maintainable.
-    * Concrete MW: Decoupling frees oneself from internal knowledge about other modules, makes much more independent from other ones changes and supports a better and easier reuse of modules. ~~This maybe means working more with abstractions but exactly this eases maintainability.~~ Additional layers, indirection, dependency injection, observers, messaging, etc help to decouple.
-    * Long CR: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
+    * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
+    * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
     * Links:
     * Comments/Discuss: 
-      * MW: like it. Would add: maintainable and reusable.
-      * CR: It already says maintainable. Reuse is typically a fake argument and those who like it can have their own card (RP, see above)
-      * MW: did the concrete one
-      * CR: It's not concrete enough. If you want to provide something helpful beyond examples of how to decouple, we could explain why decoupling improves maintainability. You started doing so by mentioning that LC makes you independent from changes (i.e. it reduces ripple-effects). 
-      * MW: tried more why...
-      * CR: Expressed more nicely
+      * Closed with status: finished
   * HC: High Cohesion
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
@@ -122,17 +102,11 @@ Common comments:
       * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding coe better. But thats because HC often comes with MP.
 * Concrete
   * DRY: Don't Repeat Yourself
-    * CR: Duplications makes changing the code cumbersome and leads to bugs.
-    * ~~MW: There is no need to have the same functionality twice. Reusability means to extract it and use it multiple times instead of spreading (eventually buggy) code.~~
-    * Concrete MW: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
-    * Examples: Extract method, extract class, polymorphism, template method, strategy pattern, ...
-    * Examples MW: Build helper classes; Avoid multiple problems by one bug
+    * Short: Duplications makes changing the code cumbersome and leads to bugs.
+    * Long: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
     * Links: 
     * Comments/Discuss: 
-      * MW: like your examples more but my last one as a hint too.
-      * CR: Helper classes are bad design, a workaround you use when you can find no better solution. We should not advertise that. I've also improved my description and included your hint.
-      * MW: added my concrete one
-      * CR: OK. It's a bit wordy but it's definitely new and helpful information.
+      * Closed with status: finished
   * ECV: Encapsulate the Concept that Varies
     * CR: Encapsulating the varying parts helps building stable structures that are not overengineered.
     * MW: Encapsulating the varying parts helps building stable parts that are not effected by ripple effects due to changes.
@@ -165,16 +139,11 @@ Common comments:
       * MW: would add: same way and use recognizable structures
       * CR: I don't understand what you are trying to say
   * Bad quality kills us in the long run
-    * CR: It may be faster now but we need to be fast tomorrow, too.
-    * Concrete MW: Bad quality frustrates maintainers, increases bug handling time, needs huge effort for changes and often starts while being careless once. Don't let it begin by using metrics, adhering to the architecture, applying code reviews and continuous refactoring.
-    * Long CR: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, apply code reviews and continuous refactoring. Don't be lazy.
+    * Short: It may be faster now but we need to be fast tomorrow, too.
+    * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, apply code reviews and continuous refactoring. Don't be lazy.
     * Links
     * Comments/Discuss: 
-      * MW: yours is too abstract for me.
-      * CR: But mine contains the one argument that is not obvious. Everybody would think of bugs. No need for that to be stated again. But as a idealistic person who likes to point this out, you often need to convince a pragmatist. My definition helps here. 
-      * MW: ok rewrote mine as concrete one
-      * CR: I don't know if there is enough space on the card to explain the broken window theory, etc. Your statements may be understandable for you and me but I guess not for others. I've tried to incorporate your ideas into my examples. BTW: you cannot adhere to metrics. You can only check them. You cannot adhere to your body weight either.
-      * CR: Put more nicely.
+      * Closed with status: finished
   * A penny saved is a penny got
     * CR: It might not be the biggest advantage, but it's not a big cost either. Making little improvements a habit sums up to a big advantage.
     * Assign meaningful identifiers even to local variables, refactor continuously, apply boyscout rule
@@ -204,15 +173,11 @@ Common comments:
     * Comments/Discuss:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
   * Customer Focus
-    * CR: This is not what the customer pays us for!
-    * Concrete MW: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it), introduces a risk of faults and puts you in charge for it. Continuously remember what was requested e.g. by looking into the requirements or into the contract. 
-    * Long CR: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
+    * Short: This is not what the customer pays us for!
+    * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
     * Links:
     * Comments/Discuss:
-      * CR: Your description is longer. But why should it be better?
-      * MW: done from my side.
-      * CR: I've added "maintaining it"; A failure is rather an incident. A fault is a bug; What do you mean by "Also think about who is owner or responsible for additions." 
-      * In shorter sentences. Furthermore: to put someone in charge = to let/have someone do something. I guess you rather meant responsibility.
+      * Closed with status: finished
   * In the Concrete Case
     * Your arguments are valid but in the concrete case the advantages won't be important
     * 
@@ -261,16 +226,11 @@ Common comments:
     * Links:
     * Comments/Discuss: MW: great.
   * Don't get left behind
-    * CR: Progress must not be ignored in a competitive environment.
-    * ~~MW: Progress comes with great opportunities.~~
-    * Concrete MW: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer. Continuously challenge existing solutions by evaluating alternatives.
-    * Long CR: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
+    * Short: Progress must not be ignored in a competitive environment.
+    * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
     * Links
     * Comments/Discuss: 
-      * MW: would give it another direction. The power of the new things is missing instead
-      * CR: good!
-      * CR: Are you sure you wanted to say achievement? Does not make much sense here. How about this instead?
-      * CR: good. I've just added the problem with new people not knowing old tech
+      * Closed with status: finished
 * Robust
   * Existing Knowledge and Experience
     * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
@@ -289,15 +249,11 @@ Common comments:
       * MW: yours was to abstract for me.
       * CR: As I've said, I think abstract is good here. 
   * ML: Murphy's Law
-    * CR: Avoid possibilities for something to go wrong or to get misused.
-    * Concrete MW: If you allow to inject malicious code into a string someone will do it. Allow anybody only to do it the right way and exclude all other ways. Helpful is usage of defensive programming, immutability, a common naming scheme as well as to avoid duplication and complexity.
-    * Long CR: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
+    * Short: Avoid possibilities for something to go wrong or to get misused.
+    * Long: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
     * Links: MP
     * Comments/Discuss: 
-      * MW: explained a bit more detailed.
-      * CR: Sorry but I don't think this is better understandable. Even with corrected grammar. Concerning examples: are these typical design decisions? It's robust behavior, for sure, but...
-      * CR: Best would be that there is no way to do it wrong. If there is a counterintuitive wrong way, somebody will use it. How can you restrict usage by less complexity?
-      * CR: ML is not about security but about maintainability and bugs!
+      * Closed with status: finished
   * Apply Standards
     * CR: Sticking to standards makes systems easier to understand and reduces bugs
     * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and fewer bugs.
