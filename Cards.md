@@ -50,14 +50,14 @@ Common comments:
     * Comments/Discuss: 
       * Closed with status: finished
   * FP: Flexibility Principle
-    * Short CR: Flexible solutions can be changed in the future more easily.
+    * Short CR: Flexible solutions can be changed more easily.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
     * Comments/Discuss: 
       * MW: yours is a bit abstract. I would prefer something more concrete.
       * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
-      * I am not sure if I really understand what you mean with flexible or how this differs from the GP def? But I tried it.
+      * I am not sure if I really understand what you mean with flexible or how this differs from the GP def? But I tried it. Also removed "in the future" from the short one.
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
@@ -84,7 +84,8 @@ Common comments:
       * CR: I like simplicity in explanations. What's so bad with "makes the coed easier to understand"?
   * Architectural Constraints
     * CR: Establish architectural constraints, obey and check them. A strict structure keeps the code maintainable and avoids bugs.
-    * MW: Architectural constraints help to avoid misusage of code because this can lead to very bad side effects.
+    * Short MW: Architectural constraints shape the base structure
+    * Long MW: Each software should follow some basic rules like avoiding circular dependencies, bypassing a layer, or the like. Establish and conitnuoulsy obey and check this rules to keep code and application maintainable and avoid bad hack bugs.
     * Examples: Avoid circular dependencies, don't bypass a layer, Don't use hacks like reflection to circumvent visibility modifiers and constraint checking
     * Links:
     * Comments/Discuss:
