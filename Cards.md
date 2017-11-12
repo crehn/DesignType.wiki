@@ -28,7 +28,8 @@ Common comments:
       * MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
       * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
   * RoE: Rule of Explicitness
-    * CR: Explicit solutions are less error-prone and easier to understand and debug.
+    * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
+    * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
     * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
     * Comments/Discuss: 
@@ -44,18 +45,19 @@ Common comments:
 * Powerful
   * GP: Generalization Principle
     * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
-    * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, configurability, indirection, GoF patterns, polymorphism, etc.
+    * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
     * Links: 
     * Comments/Discuss: 
       * Closed with status: finished
   * FP: Flexibility Principle
-    * CR: Flexible solutions can be changed in the future more easily
-    * MW: For a next version in future potential impediments should be considered now and not then
+    * Short CR: Flexible solutions can be changed in the future more easily.
+    * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
     * Comments/Discuss: 
       * MW: yours is a bit abstract. I would prefer something more concrete.
       * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
+      * I am not sure if I really understand what you mean with flexible or how this differs from the GP def? But I tried it.
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
