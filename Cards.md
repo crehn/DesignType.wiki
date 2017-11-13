@@ -1,11 +1,11 @@
 ## Dimension Cards
 
 Common comments:
-* MW: would prefer a bit more concrete arguments. Only having the definition of principles is often too abstract. The "why" must not be missing.
-* MW: could not remember all changes we discussed like some moves of principles from abstract to somewhere? Can you?
+* MW: would prefer a bit more concrete arguments. Only having the definition of principles is often too abstract. The "why" must not be missing. Conclusion: have a **short** and a **long** definition (last one contains the why and ist more self-explanatory)
+* MW: marked all finished ones bold.
 
 * Simple
-  * KISS: Keep It Simple Stupid
+  * **KISS: Keep It Simple Stupid**
     * Short: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * Long: Complex code typically contains more bugs and it has to be maintained (maybe even by other people). To others it may seem obscure which can lead to frustration and bad code quality. Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, etc.
     * Links: 
@@ -43,7 +43,7 @@ Common comments:
     * Comments/Discuss:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
-  * GP: Generalization Principle
+  * **GP: Generalization Principle**
     * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
     * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
     * Links: 
@@ -90,7 +90,7 @@ Common comments:
     * Links:
     * Comments/Discuss:
       * CR: It's not about misuse. It's about structure.
-  * LC: Low Coupling
+  * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
     * Links:
@@ -104,7 +104,7 @@ Common comments:
     * Comments/Discuss:
       * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding coe better. But thats because HC often comes with MP.
 * Concrete
-  * DRY: Don't Repeat Yourself
+  * **DRY: Don't Repeat Yourself**
     * Short: Duplications makes changing the code cumbersome and leads to bugs.
     * Long: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
     * Links: 
@@ -119,15 +119,15 @@ Common comments:
     * Comments/Discuss:
       * CR: I like your description, so I copied and enhanced it.
   * TdA: Tell, don't Ask
-    * CR: Instead of asking a module for information, changing it, and putting it back afterwards, better just  delegate. This reduces complexity in those classes which are already large.
-    * MW: Instead of asking a module for information and storing the changes afterwards, delegation of work to the module which has all the information and can work independently puts functionality where it is located best.
+    * Short MW: Delegate instead of inlining control
+    * Long: Instead of asking a module for information, changing it, and putting it back afterwards, better just  delegate. This reduces complexity in those classes which are already large.
     * Examples: Avoid plain Getters and Setters. Instead of `person.getDateOfBirth()` and computing an age, have `person.getAge()`.
     * Links: 
     * Comments/Discuss:
       * CR: I like your discription better than mine, so I copied and simplified it.
-  * ~~Let it Grow~~ / Evolutionary Design
-    * CR: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
-    * MW: Design often grows over time when things get more defined. The best time talking about design is maybe not now ~~but should kept in mind~~.
+  * Evolutionary Design
+    * Short MW: Some designs have to grow by experience and time.
+    * Long: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
     * Examples: Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
     * Links:
     * Comments/Discuss:
@@ -136,12 +136,15 @@ Common comments:
 * Idealistic
   * UP: Uniformity Principle
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
+    * Short MW: Solve similar problems in the same way. 
+    * Long MW: Using uniformity leads to recognition value. Same cases are handled similiar or equal and can hence be understood and maintained better. Using name conventions or same structures, mechanisms or librariers for handling e.g. events, exceptions or retrieving configuration helps achieving uniformity.
     * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
     * Comments/Discuss: 
       * MW: would add: same way and use recognizable structures
       * CR: I don't understand what you are trying to say
-  * Bad quality kills us in the long run
+      * MW: added new short and long
+  * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, apply code reviews and continuous refactoring. Don't be lazy.
     * Links
@@ -167,7 +170,9 @@ Common comments:
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: merged.
 * Pragmatic
-  * Time to Market
+  * Time to Market / Good is good enough
+    * Short MW: Delivering fast is the base for further invests.
+    * Long MW: Business success is often build on being faster than competitors. Minimum viable producs or solutions using the pareto principle (80/20) safe time and make one faster. In development it may help to skip nonsense discussions, avoid perfection (80% are good enough) or the like. Often the best feedback for improvement comes after a release and is rarely designed front up. Designs are often good enough if it match for the moment and can be refactored afterwards.
     * CR: Going online soon, means to have value soon. We can refactor later.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
     * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
@@ -175,7 +180,7 @@ Common comments:
     * Links:
     * Comments/Discuss:
       * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
-  * Customer Focus
+  * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
     * Links:
@@ -188,7 +193,7 @@ Common comments:
     * Comments/Discuss: 
       * MW: would I replace by the next one.
       * CR: I like this argument more because it is a pragmatic argument that often convinces me.
-  * Good is good enough
+  * ~~Good is good enough~~
     * MW: Getting lost in details or alternative solutions often only takes time but does not deliver any advantage. To balance value and effort is continuously important.
     * Examples: avoid complex refactoring without any measurable value; senseless metrics like 100% test coverage, unit tests for getter/setter; completely rewriting because fit better to own style
     * Links:
@@ -228,7 +233,7 @@ Common comments:
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
     * Links:
     * Comments/Discuss: MW: great.
-  * Don't get left behind
+  * **Don't get left behind**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
     * Links
@@ -251,7 +256,7 @@ Common comments:
     * Comments/Discuss: 
       * MW: yours was to abstract for me.
       * CR: As I've said, I think abstract is good here. 
-  * ML: Murphy's Law
+  * **ML: Murphy's Law**
     * Short: Avoid possibilities for something to go wrong or to get misused.
     * Long: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
     * Links: MP
