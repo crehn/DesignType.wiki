@@ -58,6 +58,7 @@ Common comments:
       * MW: yours is a bit abstract. I would prefer something more concrete.
       * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
       * I am not sure if I really understand what you mean with flexible or how this differs from the GP def? But I tried it. Also removed "in the future" from the short one.
+      * MW: like discussed: it is better when you define it.
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
@@ -97,12 +98,15 @@ Common comments:
     * Comments/Discuss: 
       * Closed with status: finished
   * HC: High Cohesion
+    * Short MW: keep things together that naturally belong together
+    * Long MW: Functionality that is related tightly should kept close to each other. Otherwise unrelated functionality can interfere with each other which can lead to ripple effects due to changes. Having separate methods/classes/packages/artifacts/systems for separate functionality helps.
     * CR: Low cohesion means unrelated functionality can interfere with each other.
     * MW: Everything that is related should be kept together so it can be found more easily and unrelated functionality does not interfere with other code.
     * Examples: Have separate methods/classes/packages/artifacts/systems for separate functionality.
     * Links:
     * Comments/Discuss:
-      * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding coe better. But thats because HC often comes with MP.
+      * CR: HC to the extreme (having everything separate) does not help to find code better. HC often comes with finding code better. But thats because HC often comes with MP.
+      * MW: added short and long
 * Concrete
   * **DRY: Don't Repeat Yourself**
     * Short: Duplications makes changing the code cumbersome and leads to bugs.
@@ -224,10 +228,12 @@ Common comments:
     * Comments/Discuss:
       * Why should your sentence be better? 
   * If it hurts, do it more often.
+    * Short MW: Things become easier with regular practice.
+    * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often.
     * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
     * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
     * Links:  
-    * Comments/Discuss: MW: great.
+    * Comments/Discuss: MW: new short and extended your long one
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -240,7 +246,9 @@ Common comments:
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
-  * Existing Knowledge and Experience
+  * Care about existing Knowledge/Experience
+    * Short MW: Being familiar with a topic speeds up
+    * Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.
     * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
     * MW: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
     * Examples: Stick to old but known technology, don't experiment
@@ -248,6 +256,7 @@ Common comments:
     * Comments/Discuss: 
       * MW: added "Comprehension of knowledge bandwidth should be respected as well."
       * CR: Sorry, but I don't understand what this should mean.
+      * MW: added new short and long
   * Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
