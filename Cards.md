@@ -323,3 +323,29 @@ Missing: IH/E, EUHM, IAP, PSU
 ## Scenarios to test against
 * Microservice vs. monolith? 
 * Abstract from framework/API by using an additional abstraction layer
+
+## Feedback Questions
+Ich denke, feedback sammeln wir auch Deutsch. Das verringert die Hürde.
+
+Karten:
+1. Für was habt ihr die Karten verwendet (Mehrfachauswahl möglich):
+[ ] Pair Programming
+[ ] Code Review
+[ ] Diskussion um wichtige Entscheidungen
+[ ] ____________________
+2. Mit wie vielen Leuten wurden die Karten jeweils eingesetzt (Mehrfachauswahl möglich)?
+[ ] Alleine (zum Vorbereiten einer Diskussion ohne Karten, o.ä.)
+[ ] 2
+[ ] 3-5
+[ ] 6-10
+[ ] 10+
+3. Wie oft habt ihr die Karten benutzt?
+_______ mal
+4. Wie habt ihr die Karten benutzt? Was waren eure "Spielregeln"? -- Freitext
+5. In welchen Situationen haben die Karten geholfen? -- Freitext
+6. Wo waren die Karten hinderlich? Was hat nicht gut funktioniert? -- Freitext
+7. Gibt es einzelne Karten, die schwer verständlich waren? Welche? -- Freitext
+8. Was wollt ihr uns sonst noch mitgeben? -- Freitext
+
+Matrix:
+... eigentlich die selben Fragen wie oben. Nur eben mit "Matrix", statt "Karten": s/Karten/Matrix/g ...
