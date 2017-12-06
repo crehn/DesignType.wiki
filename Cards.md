@@ -83,7 +83,7 @@ Common comments:
     * Links:
     * Comments/Discuss: 
       * CR: I like simplicity in explanations. What's so bad with "makes the coed easier to understand"?
-  * Architectural Constraints
+  * ~~Architectural Constraints~~
     * CR: Establish architectural constraints, obey and check them. A strict structure keeps the code maintainable and avoids bugs.
     * Short MW: Architectural constraints shape the base structure
     * Long MW: Each software should follow some basic rules like avoiding circular dependencies, bypassing a layer, or the like. Establish and conitnuoulsy obey and check this rules to keep code and application maintainable and avoid bad hack bugs.
@@ -91,6 +91,12 @@ Common comments:
     * Links:
     * Comments/Discuss:
       * CR: It's not about misuse. It's about structure.
+      * CR: Feedback from Rüdiger: Establishing and adhering to architectural constraints is more a goal than an argument. 
+  * PSU: Principle of Separate Understandability
+    * Short: Each part of a system shall be understandable on its own—without knowing anything about other parts.
+    * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
+    * Links:
+    * Comments:
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -280,7 +286,6 @@ Common comments:
       * MW: shouldn't it be expressed in argument format like: (there is) a standard (that) helps us sticking to given rules/structure which leads to more unity and less bugs.
       * CR: I don't understand what you mean.
 
-Missing: IH/E, EUHM, IAP, PSU
 
 ## Other Cards
 
