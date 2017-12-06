@@ -303,6 +303,8 @@ Common comments:
   * Client Decides
     * The client who calls the API knows best how the ideal API should look like.
     * MW: Instead of defining it ourselves let us ask our clients how they will use it and if it will fit to their considerations and use cases.
+  * Prototype
+    * We should try this out using a prototype and decide afterwards
   * Product Owner Decides
     * This has a significant impact on functionality or business. Let us involve the product owner in the decision.
   * Missing Information
@@ -321,7 +323,7 @@ Common comments:
   * What will happen if we make the wrong decision?
   * What will happen if we don't decide right now?
   * Is there an architectural constraint we missed?
-  * Do we miss each others point?
+  * Do we miss each others points?
   * Are we on the right way or did we miss the focus? 
   * Do we have the needs of all stakeholders in mind? QA? ops?
 
