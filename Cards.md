@@ -137,12 +137,12 @@ Common comments:
       * CR: I like your discription better than mine, so I copied and simplified it.
   * Evolutionary Design
     * Short MW: Some designs have to grow by experience and time.
-    * Long: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs.
-    * Examples: Let code grow further if there is no clear way to refactor, refactor those parts that are untidy
+    * Long: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
     * Links:
     * Comments/Discuss:
       * MW: like your definition more but my title ;)
       * CR Deal!
+      * CR: enhanced the long description
 * Idealistic
   * UP: Uniformity Principle
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
