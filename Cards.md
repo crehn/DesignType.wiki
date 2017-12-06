@@ -29,12 +29,11 @@ Common comments:
       * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
   * RoE: Rule of Explicitness
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
+    * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
     * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
-    * Examples: Avoid configurability, indirection (events, listeners, observers, etc.)
     * Links:
     * Comments/Discuss: 
-      * MW: hmm, are also faster to write, so could be also pragmatic...
-      * Faster to write (time to market) is the pragatic argument; explict is the simple argument
+      * CR: +less error-prone, +maintainability, more concise explanation
   * PLS: Principle of Least Surprise
     * CR: In interface design, always do the least surprising thing. Surprises create bugs.
     * MW: Fancy features often come with bad surprises like being harder to understand/debug or bugs.
