@@ -50,6 +50,7 @@ Common comments:
       * Closed with status: finished
   * FP: Flexibility Principle
     * Short CR: Flexible solutions can be changed more easily.
+    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. So make sure that the solution does not spoil or hinter future changes or enhancements.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
