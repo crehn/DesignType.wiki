@@ -27,7 +27,7 @@ Common comments:
     * Comments/Discuss: 
       * MW: I don't see it here. It is covered for simple by KISS and MIMC. See it at pragmatic.
       * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
-  * RoE: Rule of Explicitness
+  * **RoE: Rule of Explicitness**
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
     * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
@@ -48,7 +48,7 @@ Common comments:
     * Links: 
     * Comments/Discuss: 
       * Closed with status: finished
-  * FP: Flexibility Principle
+  * **FP: Flexibility Principle**
     * Short CR: Flexible solutions can be changed more easily.
     * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. So make sure that the solution does not spoil or hinter future changes or enhancements.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
@@ -92,7 +92,7 @@ Common comments:
     * Comments/Discuss:
       * CR: It's not about misuse. It's about structure.
       * CR: Feedback from Rüdiger: Establishing and adhering to architectural constraints is more a goal than an argument. 
-  * PSU: Principle of Separate Understandability
+  * **PSU: Principle of Separate Understandability**
     * Short: Each part of a system shall be understandable on its own—without knowing anything about other parts.
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
     * Links:
@@ -135,7 +135,7 @@ Common comments:
     * Links: 
     * Comments/Discuss:
       * CR: I like your discription better than mine, so I copied and simplified it.
-  * Evolutionary Design
+  * **Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
     * Long: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
     * Links:
@@ -156,7 +156,7 @@ Common comments:
       * MW: added new short and long
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
-    * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, apply code reviews and continuous refactoring. Don't be lazy.
+    * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
     * Links
     * Comments/Discuss: 
       * Closed with status: finished
