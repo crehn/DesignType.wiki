@@ -96,6 +96,7 @@ Common comments:
     * Links:
     * Comments:
        * MW: for me that sounds like a combination of KISS and HC/LC. Is there any separate benefit?
+       * CR: And LC is is a combination on ML and GP. You need to have coupling low so you prevent ripple effects (ML) and ensure that you can change the system in the future easily (FP->GP). Ultimately almost every principle boils down to KISS, GP, and ML. But stating that is quite academic. PSU is applicable in far less situations than KISS, GP, and ML. But applying it is a lot easier. Just like applying LC is easier than deducing the same argument from ML and GP. That's also the point why I value PSU more than MP for Abstract. MP is the typical abstract argument but PSU is easier to apply and thus more helpful.
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -136,13 +137,14 @@ Common comments:
       * CR: I like your discription better than mine, so I copied and simplified it.
   * **Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
-    * Long: Letting code grow naturally while it is continuously refactored often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
+    * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
     * Links:
     * Comments/Discuss:
       * MW: like your definition more but my title ;)
       * CR Deal!
       * CR: enhanced the long description
       * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
+      * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
 * Idealistic
   * UP: Uniformity Principle
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
