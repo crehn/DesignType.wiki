@@ -50,15 +50,13 @@ Common comments:
       * Closed with status: finished
   * **FP: Flexibility Principle**
     * Short CR: Flexible solutions can be changed more easily.
-    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. So make sure that the solution does not spoil or hinter future changes or enhancements.
+    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. So make sure that the solution does not spoil or hinder future changes or enhancements.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
     * Comments/Discuss: 
-      * MW: yours is a bit abstract. I would prefer something more concrete.
-      * CR: Your sentence is barely understandable. At least I am not sure whether I understand it correctly...
-      * I am not sure if I really understand what you mean with flexible or how this differs from the GP def? But I tried it. Also removed "in the future" from the short one.
       * MW: like discussed: it is better when you define it.
+      * MW: I like the part being future ready but the long def ist still too abstract maybe because of missing examples.
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
@@ -97,6 +95,7 @@ Common comments:
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
     * Links:
     * Comments:
+       * MW: for me that sounds like a combination of KISS and HC/LC. Is there any separate benefit?
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -143,6 +142,7 @@ Common comments:
       * MW: like your definition more but my title ;)
       * CR Deal!
       * CR: enhanced the long description
+      * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
 * Idealistic
   * UP: Uniformity Principle
     * CR: Solve similar problems in the same way. This is more understandable and maintainable.
