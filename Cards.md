@@ -184,16 +184,15 @@ Common comments:
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: merged.
 * Pragmatic
-  * Time to Market / Good is good enough
+  * **Early and often** / Time to Market / Good is good enough
     * Short MW: Delivering fast is the base for further invests.
+    * Short CR: Going online soon, means to have value soon and to get feedback soon.
+    * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * Long MW: Business success is often build on being faster than competitors. Minimum viable producs or solutions using the pareto principle (80/20) safe time and make one faster. In development it may help to skip nonsense discussions, avoid perfection (80% are good enough) or the like. Often the best feedback for improvement comes after a release and is rarely designed front up. Designs are often good enough if it match for the moment and can be refactored afterwards.
-    * CR: Going online soon, means to have value soon. We can refactor later.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
-    * Examples: Release early release often, "known bugs". Below the line a certain degree of technical debt is cheaper.
-    * Examples MW: prioritize everything and anytime and weight it up to the alternatives. Don't loose yourself in details.
     * Links:
     * Comments/Discuss:
-      * CR: "Prioritize everything" is a good practice but neither pragmatic in the sense of the dimension nor  a design decision. Balancing I and P is not P.
+      * CR: This argument can be applicable in more situations if simply stated as "early and often".
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
