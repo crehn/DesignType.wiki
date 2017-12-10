@@ -50,13 +50,14 @@ Common comments:
       * Closed with status: finished
   * **FP: Flexibility Principle**
     * Short CR: Flexible solutions can be changed more easily.
-    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. So make sure that the solution does not spoil or hinder future changes or enhancements.
+    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. For example if you don't want to implement runtime-configurability for a specific value, at least have a constant ready to be made runtime-configurable if needed. Just make sure that the solution does not spoil or hinder future changes or enhancements.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links:
     * Comments/Discuss: 
       * MW: like discussed: it is better when you define it.
       * MW: I like the part being future ready but the long def ist still too abstract maybe because of missing examples.
+      * CR: added example
   * NFR: Non-Functional Requirments
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
