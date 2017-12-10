@@ -186,7 +186,7 @@ Common comments:
 * Pragmatic
   * **Early and often** / Time to Market / Good is good enough
     * Short MW: Delivering fast is the base for further invests.
-    * Short CR: Going online soon, means to have value soon and to get feedback soon.
+    * Short CR: Going online soon means to have value soon and to get feedback soon.
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * Long MW: Business success is often build on being faster than competitors. Minimum viable producs or solutions using the pareto principle (80/20) safe time and make one faster. In development it may help to skip nonsense discussions, avoid perfection (80% are good enough) or the like. Often the best feedback for improvement comes after a release and is rarely designed front up. Designs are often good enough if it match for the moment and can be refactored afterwards.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
@@ -236,13 +236,16 @@ Common comments:
     * Links: KISS, GP
     * Comments/Discuss:
       * Why should your sentence be better? 
-  * If it hurts, do it more often.
+  * **If it hurts, do it more often**
     * Short MW: Things become easier with regular practice.
+    * Short CR: Taking small steps prevents work from piling up.
     * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often.
     * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
     * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
     * Links:  
-    * Comments/Discuss: MW: new short and extended your long one
+    * Comments/Discuss: 
+      * MW: new short and extended your long one
+      * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
