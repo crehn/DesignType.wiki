@@ -258,17 +258,17 @@ Common comments:
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
-  * Care about existing Knowledge/Experience
+  * **Use Familiar Technology** / Existing Knowledge
     * Short MW: Being familiar with a topic speeds up
+    * Short CR: Using well-known technology results fewer bugs. Don't experiment.
+    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with.
     * Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.
-    * CR: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. 
-    * MW: If we use the technology, we have the most experience with, we will be faster and have fewer bugs. Comprehension of knowledge bandwidth should be respected as well.
-    * Examples: Stick to old but known technology, don't experiment
     * Links:
     * Comments/Discuss: 
       * MW: added "Comprehension of knowledge bandwidth should be respected as well."
       * CR: Sorry, but I don't understand what this should mean.
       * MW: added new short and long
+      * CR: fast is a pragmatic argument. Fewer bugs is a robust one. "Don't experiment", don't follow the hype, etc. is rather instability risk.
   * Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
@@ -295,7 +295,7 @@ Common comments:
 
 ## Other Cards
 
-* MW: just to remember: an action should instruct someone doing soemthing. No soft phrases. 
+* MW: just to remember: an action should instruct someone to do something. No soft phrases. 
 
 * Action
   * Need a Break
