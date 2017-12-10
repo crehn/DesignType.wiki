@@ -8,8 +8,7 @@ Common comments:
   * **KISS: Keep It Simple Stupid**
     * Short: Simple means readable, maintainable and less error-prone. Overengineering is harmful.
     * Long: Complex code typically contains more bugs and it has to be maintained (maybe even by other people). To others it may seem obscure which can lead to frustration and bad code quality. Striving for simplicity means to avoid inheritance, low-level optimization, complex algorithms, fancy (language) features, configurability, etc.
-    * Links: 
-    * Complementary arguments: UP
+    * Links: **GP**, **Customer Focus**, NFR, MP
     * Comments/Discuss: 
       * Closed with status: finished
   * MIMC: More Is More Complex
@@ -31,7 +30,7 @@ Common comments:
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
     * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
-    * Links:
+    * Links: **KISS**, **LC**, **GP**, FP
     * Comments/Discuss: 
       * CR: +less error-prone, +maintainability, more concise explanation
   * PLS: Principle of Least Surprise
@@ -45,7 +44,7 @@ Common comments:
   * **GP: Generalization Principle**
     * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
     * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
-    * Links: 
+    * Links: **KISS**, **DRY**, FP, RoE
     * Comments/Discuss: 
       * Closed with status: finished
   * **FP: Flexibility Principle**
@@ -53,7 +52,7 @@ Common comments:
     * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. For example if you don't want to implement runtime-configurability for a specific value, at least have a constant ready to be made runtime-configurable. Just make sure that the solution does not spoil or hinder future changes or enhancements.
     * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
     * Examples: Use configurability, have stable APIs, decouple from other services, ...
-    * Links:
+    * Links: **LC**, **ML**, Evolutionary Design, ECV
     * Comments/Discuss: 
       * MW: like discussed: it is better when you define it.
       * MW: I like the part being future ready but the long def ist still too abstract maybe because of missing examples.
@@ -94,14 +93,14 @@ Common comments:
   * **PSU: Principle of Separate Understandability**
     * Short: Each part of a system shall be understandable on its own—without knowing anything about other parts.
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
-    * Links:
+    * Links: **LC**, **Bad Quality**, MP
     * Comments:
        * MW: for me that sounds like a combination of KISS and HC/LC. Is there any separate benefit?
        * CR: And LC is is a combination on ML and GP. You need to have coupling low so you prevent ripple effects (ML) and ensure that you can change the system in the future easily (FP->GP). Ultimately almost every principle boils down to KISS, GP, and ML. But stating that is quite academic. PSU is applicable in far less situations than KISS, GP, and ML. But applying it is a lot easier. Just like applying LC is easier than deducing the same argument from ML and GP. That's also the point why I value PSU more than MP for Abstract. MP is the typical abstract argument but PSU is easier to apply and thus more helpful.
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
-    * Links:
+    * Links: **KISS**, **Bad Quality**, FP, HC
     * Comments/Discuss: 
       * Closed with status: finished
   * HC: High Cohesion
@@ -118,7 +117,7 @@ Common comments:
   * **DRY: Don't Repeat Yourself**
     * Short: Duplications makes changing the code cumbersome and leads to bugs.
     * Long: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
-    * Links: 
+    * Links: **KISS**, **GP**, **Bad Quality**, **ML**
     * Comments/Discuss: 
       * Closed with status: finished
   * ECV: Encapsulate the Concept that Varies
@@ -139,7 +138,7 @@ Common comments:
   * **Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
     * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
-    * Links:
+    * Links: **LC**, **Bad Quality**, Early and Often, FP
     * Comments/Discuss:
       * MW: like your definition more but my title ;)
       * CR Deal!
@@ -152,7 +151,7 @@ Common comments:
     * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
     * Long MW: Using uniformity leads to recognition value. Same cases are handled similiar or equal and can hence be understood and maintained better. Using name conventions or same structures, mechanisms or librariers for handling e.g. events, exceptions or retrieving configuration helps achieving uniformity.
     * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
-    * Links:
+    * Links: **KISS**, **ML**, Standards
     * Comments/Discuss: 
       * MW: would add: same way and use recognizable structures
       * CR: I don't understand what you are trying to say
@@ -161,7 +160,7 @@ Common comments:
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
-    * Links
+    * Links: **KISS**, **LC**, **DRY**
     * Comments/Discuss: 
       * Closed with status: finished
   * A penny saved is a penny got
@@ -190,13 +189,13 @@ Common comments:
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * Long MW: Business success is often build on being faster than competitors. Minimum viable producs or solutions using the pareto principle (80/20) safe time and make one faster. In development it may help to skip nonsense discussions, avoid perfection (80% are good enough) or the like. Often the best feedback for improvement comes after a release and is rarely designed front up. Designs are often good enough if it match for the moment and can be refactored afterwards.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
-    * Links:
+    * Links: **Bad Quality**, **Customer Focus**, FP, Evolutionary Design
     * Comments/Discuss:
       * CR: This argument can be applicable in more situations if simply stated as "early and often".
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
-    * Links:
+    * Links: **Bad Quality**, Early and Often, YAGNI
     * Comments/Discuss:
       * Closed with status: finished
   * In the Concrete Case
@@ -242,7 +241,7 @@ Common comments:
     * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often.
     * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
     * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
-    * Links:  
+    * Links: **Bad Quality**, Evolutionary Design, Instability Risk
     * Comments/Discuss: 
       * MW: new short and extended your long one
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
@@ -254,7 +253,7 @@ Common comments:
   * **Don't get left behind**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
-    * Links
+    * Links: **KISS**, If it hurts, Instability Risk, Standards
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
@@ -263,7 +262,7 @@ Common comments:
     * Short CR: Using well-known technology results fewer bugs. Don't experiment.
     * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with.
     * Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.
-    * Links:
+    * Links: **Left Behind**, **ML**, Instability Risk
     * Comments/Discuss: 
       * MW: added "Comprehension of knowledge bandwidth should be respected as well."
       * CR: Sorry, but I don't understand what this should mean.
@@ -280,7 +279,7 @@ Common comments:
   * **ML: Murphy's Law**
     * Short: Avoid possibilities for something to go wrong or to get misused.
     * Long: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
-    * Links: MP
+    * Links: **KISS**, **DRY**, UP, FP
     * Comments/Discuss: 
       * Closed with status: finished
   * Apply Standards
