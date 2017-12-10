@@ -147,9 +147,9 @@ Common comments:
       * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
       * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
 * Idealistic
-  * UP: Uniformity Principle
-    * CR: Solve similar problems in the same way. This is more understandable and maintainable.
+  * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
+    * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
     * Long MW: Using uniformity leads to recognition value. Same cases are handled similiar or equal and can hence be understood and maintained better. Using name conventions or same structures, mechanisms or librariers for handling e.g. events, exceptions or retrieving configuration helps achieving uniformity.
     * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links:
@@ -157,6 +157,7 @@ Common comments:
       * MW: would add: same way and use recognizable structures
       * CR: I don't understand what you are trying to say
       * MW: added new short and long
+      * CR: Similar solutions can be worse as subtle differences are often the cause for bugs.
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
