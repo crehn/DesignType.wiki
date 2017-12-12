@@ -146,13 +146,13 @@ Common comments:
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
     * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
-    * Links: **KISS**, **ML**, Standards
+    * Links: **KISS**, **ML**, Standards, Customer Focus
     * Comments/Discuss: 
       * Closed with status: finished
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
-    * Links: **KISS**, **LC**, **DRY**
+    * Links: **KISS**, **LC**, Early and Often, Customer Focus
     * Comments/Discuss: 
       * Closed with status: finished
   * A penny saved is a penny got
@@ -232,7 +232,7 @@ Common comments:
     * Short CR: Taking small steps prevents work from piling up and you gain practice.
     * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Do it more often also implies frequent practice which leads to more experience and less problems.
     * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
-    * Links: **Bad Quality**, Evolutionary Design, Instability Risk
+    * Links: **Bad Quality**, Evolutionary Design, Instability Risk, Customer Focus
     * Comments/Discuss: 
       * MW: new short and extended your long one
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
@@ -246,7 +246,7 @@ Common comments:
   * **Don't get left behind**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
-    * Links: **KISS**, If it hurts, Instability Risk, Standards
+    * Links: If it hurts, Instability Risk, Standards, Use Familiar Technology
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
@@ -255,7 +255,7 @@ Common comments:
     * Short CR: Using well-known technology results fewer bugs. Don't experiment.
     * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with ~~and respect the capability of the teams knowledge e.g also for maintaining technologies~~.
     * ~~Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.~~
-    * Links: **Left Behind**, **ML**, Instability Risk
+    * Links: **Left Behind**, **ML**, Instability Risk, MIMC
     * Comments/Discuss: 
       * MW: added "Comprehension of knowledge bandwidth should be respected as well."
       * CR: Sorry, but I don't understand what this should mean.
