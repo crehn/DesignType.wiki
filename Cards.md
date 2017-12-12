@@ -50,15 +50,10 @@ Common comments:
   * **FP: Flexibility Principle**
     * Short CR: Flexible solutions can be changed more easily.
     * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. For example if you don't want to implement runtime-configurability for a specific value, at least have a constant ready to be made runtime-configurable. Just make sure that the solution does not spoil or hinder future changes or enhancements.
-    * Long MW: Flexible means to be independant from other modules by having and using stable APIs. It also means to extend existing functionality in an easy way or e.g. configure behavior during runtime. 
-    * Examples: Use configurability, have stable APIs, decouple from other services, ...
     * Links: **LC**, **ML**, Evolutionary Design, ECV
     * Comments/Discuss: 
-      * MW: like discussed: it is better when you define it.
-      * MW: I like the part being future ready but the long def ist still too abstract maybe because of missing examples.
-      * CR: added example
-      * MW: ok for me
-  * NFR: Non-Functional Requirments
+      * MW: Closed with status: finished
+  * NFR: Non-Functional Requirements
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
     * Links
@@ -99,6 +94,7 @@ Common comments:
        * MW: for me that sounds like a combination of KISS and HC/LC. Is there any separate benefit?
        * CR: And LC is is a combination on ML and GP. You need to have coupling low so you prevent ripple effects (ML) and ensure that you can change the system in the future easily (FP->GP). Ultimately almost every principle boils down to KISS, GP, and ML. But stating that is quite academic. PSU is applicable in far less situations than KISS, GP, and ML. But applying it is a lot easier. Just like applying LC is easier than deducing the same argument from ML and GP. That's also the point why I value PSU more than MP for Abstract. MP is the typical abstract argument but PSU is easier to apply and thus more helpful.
        * MW: more or less ok for me. Maybe it is just too abstract because an example is missing. Your def could also be used for HC.
+       * CR: HC demands that functionality that is together should belong together. PSU demands that everything you need in order to understand a piece of functionality should be together. So PSU and HC are rather complementary. PSU is much easier to explain than to find concise examples. [Examples](http://www.principles-wiki.net/principles:principle_of_separate_understandability) can get lengthy.
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -142,25 +138,17 @@ Common comments:
     * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
     * Links: **LC**, **Bad Quality**, Early and Often, FP
     * Comments/Discuss:
-      * MW: like your definition more but my title ;)
-      * CR Deal!
-      * CR: enhanced the long description
       * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
       * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
       * MW: yes - it is not an argument but respecting UP it is a kind of example and thus we have in all other Cards but not here.
+      *  CR: As always I value helpful descriptions more than uniform descriptions. We should not add an example unless it helps. UP is a good argument but in the concrete case (Oh, look! I've used the "in the concrete case" argument from pragmatic) there is no real advantage of UP here as nobody will actively compare cards. If you have a helpful example though...
 * Idealistic
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
     * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
-    * ~~Long MW: Using uniformity leads to recognition value. Same cases are handled similiar or equal and can hence be understood and maintained better. Using name conventions or same structures, mechanisms or librariers for handling e.g. events, exceptions or retrieving configuration helps achieving uniformity.~~
-    * Examples: Have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere
     * Links: **KISS**, **ML**, Standards
     * Comments/Discuss: 
-      * MW: would add: same way and use recognizable structures
-      * CR: I don't understand what you are trying to say
-      * MW: added new short and long
-      * CR: Similar solutions can be worse as subtle differences are often the cause for bugs.
-      * MW: like yours.
+      * Closed with status: finished
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
@@ -187,16 +175,15 @@ Common comments:
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: merged.
 * Pragmatic
-  * **Early and often** / Time to Market / Good is good enough
+  * **Early and often**
     * Short MW: Delivering fast is the base for further invests.
     * Short CR: Going online soon means to have value soon and to get feedback soon.
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
-    * ~~Long MW: Business success is often build on being faster than competitors. Minimum viable producs or solutions using the pareto principle (80/20) safe time and make one faster. In development it may help to skip nonsense discussions, avoid perfection (80% are good enough) or the like. Often the best feedback for improvement comes after a release and is rarely designed front up. Designs are often good enough if it match for the moment and can be refactored afterwards.~~
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
     * Links: **Bad Quality**, **Customer Focus**, FP, Evolutionary Design
     * Comments/Discuss:
-      * CR: This argument can be applicable in more situations if simply stated as "early and often".
       * MW: jepp. Like the new long and the new title.
+      * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
@@ -242,15 +229,15 @@ Common comments:
       * Why should your sentence be better? 
   * **If it hurts, do it more often**
     * Short MW: Things become easier with regular practice.
-    * Short CR: Taking small steps prevents work from piling up.
+    * Short CR: Taking small steps prevents work from piling up and you gain practice.
     * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Do it more often also implies frequent practice which leads to more experience and less problems.
-    * CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger if we wait.
-    * Examples: Update dependencies regularly, refactor continuously, merge often, release early, release often
+    * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
     * Links: **Bad Quality**, Evolutionary Design, Instability Risk
     * Comments/Discuss: 
       * MW: new short and extended your long one
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
       * MW: hmm - I see both points here. Maybe it is not piling up if one will do it more often. Than you have more but smaller pain. But the title implies to avoid pain and this is easier with experience because you make less mistakes. So do it more often - practice. Would not stroke this point completely. I extended my version of long but not sure for the short one. Any idea?
+      * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -266,7 +253,7 @@ Common comments:
   * **Use Familiar Technology** / Existing Knowledge
     * Short MW: Being familiar with a topic speeds up
     * Short CR: Using well-known technology results fewer bugs. Don't experiment.
-    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with and respect the capability of the teams knowledge e.g also for maintaining technologies.
+    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with ~~and respect the capability of the teams knowledge e.g also for maintaining technologies~~.
     * ~~Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.~~
     * Links: **Left Behind**, **ML**, Instability Risk
     * Comments/Discuss: 
@@ -275,6 +262,7 @@ Common comments:
       * MW: added new short and long
       * CR: fast is a pragmatic argument. Fewer bugs is a robust one. "Don't experiment", don't follow the hype, etc. is rather instability risk.
       * MW: jepp you are right with separating from arguments of other dimensions BUT you killed the capability of skills a team can have. Would not like to loose this point. Maybe it is a separate one but don't let us skip it. I extended yours. Does it fit for you?
+      * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
   * Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
