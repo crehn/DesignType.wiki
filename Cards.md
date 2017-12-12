@@ -30,7 +30,7 @@ Common comments:
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
     * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
-    * Links: **KISS**, **LC**, **GP**, FP
+    * Links: **KISS**, **LC**, **GP**, **FP**
     * Comments/Discuss: 
       * CR: +less error-prone, +maintainability, more concise explanation
   * PLS: Principle of Least Surprise
@@ -44,13 +44,13 @@ Common comments:
   * **GP: Generalization Principle**
     * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
     * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
-    * Links: **KISS**, **DRY**, FP, RoE
+    * Links: **KISS**, **DRY**, **FP**, **RoE**
     * Comments/Discuss: 
       * Closed with status: finished
   * **FP: Flexibility Principle**
     * Short CR: Flexible solutions can be changed more easily.
     * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. For example if you don't want to implement runtime-configurability for a specific value, at least have a constant ready to be made runtime-configurable. Just make sure that the solution does not spoil or hinder future changes or enhancements.
-    * Links: **LC**, **ML**, Evolutionary Design, ECV
+    * Links: **LC**, **ML**, **Evolutionary Design**, ECV
     * Comments/Discuss: 
       * MW: Closed with status: finished
   * NFR: Non-Functional Requirements
@@ -98,7 +98,7 @@ Common comments:
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
-    * Links: **KISS**, **Bad Quality**, FP, HC
+    * Links: **KISS**, **Bad Quality**, **FP**, HC
     * Comments/Discuss: 
       * Closed with status: finished
   * HC: High Cohesion
@@ -136,7 +136,7 @@ Common comments:
   * **Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
     * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
-    * Links: **LC**, **Bad Quality**, Early and Often, FP
+    * Links: **LC**, **Bad Quality**, **Early and Often**, **FP**
     * Comments/Discuss:
       * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
       * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
@@ -146,13 +146,13 @@ Common comments:
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
     * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
-    * Links: **KISS**, **ML**, Standards, Customer Focus
+    * Links: **KISS**, **ML**, **Customer Focus**, Standards
     * Comments/Discuss: 
       * Closed with status: finished
   * **Bad quality kills us in the long run**
     * Short: It may be faster now but we need to be fast tomorrow, too.
     * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
-    * Links: **KISS**, **LC**, Early and Often, Customer Focus
+    * Links: **KISS**, **LC**, **Early and Often**, **Customer Focus**
     * Comments/Discuss: 
       * Closed with status: finished
   * A penny saved is a penny got
@@ -180,14 +180,14 @@ Common comments:
     * Short CR: Going online soon means to have value soon and to get feedback soon.
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
-    * Links: **Bad Quality**, **Customer Focus**, FP, Evolutionary Design
+    * Links: **Bad Quality**, **Customer Focus**, **FP**, **Evolutionary Design**
     * Comments/Discuss:
       * MW: jepp. Like the new long and the new title.
       * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
-    * Links: **Bad Quality**, Early and Often, YAGNI
+    * Links: **Bad Quality**, **Early and Often**, YAGNI
     * Comments/Discuss:
       * Closed with status: finished
   * In the Concrete Case
@@ -232,7 +232,7 @@ Common comments:
     * Short CR: Taking small steps prevents work from piling up and you gain practice.
     * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Do it more often also implies frequent practice which leads to more experience and less problems.
     * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
-    * Links: **Bad Quality**, Evolutionary Design, Instability Risk, Customer Focus
+    * Links: **Bad Quality**, **Evolutionary Design**, **Customer Focus**, Instability Risk
     * Comments/Discuss: 
       * MW: new short and extended your long one
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
@@ -246,7 +246,7 @@ Common comments:
   * **Don't get left behind**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
-    * Links: If it hurts, Instability Risk, Standards, Use Familiar Technology
+    * Links: **If it hurts**, **Use Familiar Technology**, Instability Risk, Standards
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
@@ -274,7 +274,7 @@ Common comments:
   * **ML: Murphy's Law**
     * Short: Avoid possibilities for something to go wrong or to get misused.
     * Long: If there is a possibility for something to be used in the wrong way (like supplying parameters in the wrong order), it will eventually happen. So better avoid possible future bugs by using defensive programming, final, immutability, a common naming scheme, avoiding duplication and complexity.
-    * Links: **KISS**, **DRY**, UP, FP
+    * Links: **KISS**, **DRY**, **UP**, **FP**
     * Comments/Discuss: 
       * Closed with status: finished
   * Apply Standards
