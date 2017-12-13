@@ -292,14 +292,16 @@ Common comments:
 * MW: just to remember: an action should instruct someone to do something. No soft phrases. 
 
 * Action
+  * **Team decision**
+    * The decision is too important to take alone. Let's have the whole team decide.
+  * **Flip a Coin**
+    * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
+  * **Second Opinion**
+    * We cannot agree. Let's get some help.
+  * **Divide and Conquer**
+    * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
-  * Second Opinion 
-    * We cannot agree. Let's get some help.
-  * Team decision
-    * The decision is too important to take alone. Let's have the whole team decide (e.g. by a dot vote).
-  * Flip a Coin
-    * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
   * Client Decides
     * The client who calls the API knows best how the ideal API should look like.
     * MW: Instead of defining it ourselves let us ask our clients how they will use it and if it will fit to their considerations and use cases.
@@ -312,20 +314,19 @@ Common comments:
   * Defer Decision
     * Do we need to make this decision now? Let's defer the decision. Our future selves will know more.
   * Research
-    * Has somebody already solved the problem? Maybe there is a pattern? Let's do some research.
-  * Divide and Conquer
-    * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
+    * Has somebody already solved the problem? Maybe there is a library or a pattern? Let's do some research.
 * Questions
-  * What's the best solution for the client?
-  * What would be the best for the customer?
-  * How important is the decision?
+  * **Do we miss each other's points?**
+  * **What will happen if we make the wrong decision?**
+  * **What will happen if we don't decide right now?**
+  * **Do we have the needs of all stakeholders in mind? QA? Ops?**
   * Is there a third solution?
-  * What will happen if we make the wrong decision?
-  * What will happen if we don't decide right now?
-  * Is there an architectural constraint we missed?
-  * Do we miss each others points?
-  * Are we on the right way or did we miss the focus? 
-  * Do we have the needs of all stakeholders in mind? QA? ops?
+  * What's the best solution for the client?
+  * What would be best for the customer?
+  * How important is the decision?
+  * Is there an architectural constraint we've missed?
+  * Are we on the right track or did we lose focus? 
+
 
 ## Scenarios to test against
 * Microservice vs. monolith? 
