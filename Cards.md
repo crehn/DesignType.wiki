@@ -142,6 +142,7 @@ Common comments:
       * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
       * MW: yes - it is not an argument but respecting UP it is a kind of example and thus we have in all other Cards but not here.
       *  CR: As always I value helpful descriptions more than uniform descriptions. We should not add an example unless it helps. UP is a good argument but in the concrete case (Oh, look! I've used the "in the concrete case" argument from pragmatic) there is no real advantage of UP here as nobody will actively compare cards. If you have a helpful example though...
+      * MW: and we also have advices in the long versions not only arguments - see "If it hurts, do it more often" with refactor regularly. What is the problem with an exemplary hint? IMO this the most obvious thing you should do if this argument wins. Something like: TODO: we need an decision about X or Y in the near future. So I would just add: "Marking the discussed area and leaving a comment i.e. helps to remember."
 * Idealistic
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
@@ -184,6 +185,7 @@ Common comments:
     * Comments/Discuss:
       * MW: jepp. Like the new long and the new title.
       * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
+      * MW: mine is the money ;) But I could live with a shortened version of yours: "Going online soon means to have value and feedback soon." If english is correct ;)
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
@@ -230,7 +232,6 @@ Common comments:
   * **If it hurts, do it more often**
     * Short MW: Things become easier with regular practice.
     * Short CR: Taking small steps prevents work from piling up and you gain practice.
-    * Long MW: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Do it more often also implies frequent practice which leads to more experience and less problems.
     * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
     * Links: **Bad Quality**, **Evolutionary Design**, **Customer Focus**, Instability Risk
     * Comments/Discuss: 
@@ -238,6 +239,7 @@ Common comments:
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
       * MW: hmm - I see both points here. Maybe it is not piling up if one will do it more often. Than you have more but smaller pain. But the title implies to avoid pain and this is easier with experience because you make less mistakes. So do it more often - practice. Would not stroke this point completely. I extended my version of long but not sure for the short one. Any idea?
       * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
+      * MW: your long is fine. Your short sounds a bit "bumpy". Would suggest: "Things become easier with regular practice and prevent work from piling up."
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -253,7 +255,7 @@ Common comments:
   * **Use Familiar Technology** / Existing Knowledge
     * Short MW: Being familiar with a topic speeds up
     * Short CR: Using well-known technology results fewer bugs. Don't experiment.
-    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with ~~and respect the capability of the teams knowledge e.g also for maintaining technologies~~.
+    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with and respect the maximum knowledge capacity of the team.
     * ~~Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.~~
     * Links: **Left Behind**, **ML**, Instability Risk, MIMC
     * Comments/Discuss: 
@@ -263,6 +265,7 @@ Common comments:
       * CR: fast is a pragmatic argument. Fewer bugs is a robust one. "Don't experiment", don't follow the hype, etc. is rather instability risk.
       * MW: jepp you are right with separating from arguments of other dimensions BUT you killed the capability of skills a team can have. Would not like to loose this point. Maybe it is a separate one but don't let us skip it. I extended yours. Does it fit for you?
       * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
+      * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
   * Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
