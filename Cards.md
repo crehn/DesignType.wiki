@@ -41,12 +41,12 @@ Common comments:
     * Comments/Discuss:
       * CR: Again we both mixed a principle up with KISS. Here is another try.
 * Powerful
-  * **GP: Generalization Principle**
+  * **RoP: Rule of Power**
     * Short: Foresighted, generic solutions are reusable and future requirements will be addressed, too.
-    * Long: Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
+    * Long: A powerful solution is better than a less potent one. Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
     * Links: **KISS**, **DRY**, **FP**, **RoE**
     * Comments/Discuss: 
-      * Closed with status: finished
+      * CR: new Name: RoP. This name explains better what this principle is about: powerful solutions -- not just using generics or similar language features.
   * **FP: Flexibility Principle**
     * Short: Flexible solutions can be changed more easily.
     * Long: While it is often not necessary to imple-ment a fully generic solution, in many cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so. E.g. if you don't want to implement runtime-configurability, at least have a constant ready to be made configurable. Make sure that the solution does not spoil or hinder future changes or enhancements.
@@ -134,7 +134,7 @@ Common comments:
     * Links: 
     * Comments/Discuss:
       * CR: I like your discription better than mine, so I copied and simplified it.
-  * **Evolutionary Design**
+  * **PED: Principle of Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
     * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then. Maybe leave a TODO comment indicating that this needs to be revisited.
     * Links: **LC**, **Bad Quality**, **Early and Often**, **FP**
@@ -152,9 +152,9 @@ Common comments:
     * Links: **KISS**, **ML**, **Customer Focus**, Standards
     * Comments/Discuss: 
       * Closed with status: finished
-  * **Bad quality kills us in the long run**
-    * Short: It may be faster now but we need to be fast tomorrow, too.
-    * Long: Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
+  * **PoQ: Principle of Quality**
+    * Short: Bad quality kills us in the long run.
+    * Long: It may be faster now but we need to be fast tomorrow, too. Bad quality frustrates maintainers, makes fixing bugs harder and leads to huge efforts for changes. This often starts by being careless once. Don't let a vicious circle begin. Use metrics, adhere to the architecture, have a high test coverage, apply code reviews and continuous refactoring. Don't be lazy.
     * Links: **KISS**, **LC**, **Early and Often**, **Customer Focus**
     * Comments/Discuss: 
       * Closed with status: finished
@@ -178,8 +178,8 @@ Common comments:
       * MW: not sure here "Don't misuse" and "No shortcuts" are very close to each other and specialities of "Bad quality kills us in the long run". Could we merge them anyhow?
       * CR: merged.
 * Pragmatic
-  * **Early and often**
-    * Short: Going online soon means to get value feedback soon.
+  * **EaO: Early and Often**
+    * Short: Going online soon means to get value and feedback soon.
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
     * Links: **Bad Quality**, **Customer Focus**, **FP**, **Evolutionary Design**
@@ -188,7 +188,7 @@ Common comments:
       * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
       * MW: mine is the money ;) But I could live with a shortened version of yours: "Going online soon means to have value and feedback soon." If english is correct ;)
       * CR: done
-  * **Customer Focus**
+  * **CF: Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
     * Links: **Bad Quality**, **Early and Often**, YAGNI
@@ -231,7 +231,7 @@ Common comments:
     * Links: KISS, GP
     * Comments/Discuss:
       * Why should your sentence be better? 
-  * **If it hurts, do it more often**
+  * **FRD: Frequency Reduces Difficulty**
     * Short MW: Things become easier with regular practice.
     * Short CR: Taking small steps prevents work from piling up and you gain practice.
     * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
@@ -242,20 +242,20 @@ Common comments:
       * MW: hmm - I see both points here. Maybe it is not piling up if one will do it more often. Than you have more but smaller pain. But the title implies to avoid pain and this is easier with experience because you make less mistakes. So do it more often - practice. Would not stroke this point completely. I extended my version of long but not sure for the short one. Any idea?
       * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
       * MW: your long is fine. Your short sounds a bit "bumpy". Would suggest: "Things become easier with regular practice and prevent work from piling up."
-      * CR: I don't think it's clumsy (it think that's the [word you meant](https://dict.leo.org/forum/viewUnsolvedquery.php?idThread=598234)). But your sentence is either grammatically or semantically wrong. "Things [...] prevent work from piling up" is probably not what you wanted to say. Other suggestions?
+      * CR: I don't think it's clumsy (it think that's the [word you meant](https://dict.leo.org/forum/viewUnsolvedquery.php?idThread=598234)). But your sentence is either grammatically or semantically wrong. "Things [...] prevent work from piling up" is probably not what you wanted to say. Another possibility would be to use the old title "If it hurts, do it more often" as a new Short/Catchphrase. It's a nice, memorable phrase and all the details are in Long anyway.
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
     * Links:
     * Comments/Discuss: MW: great.
-  * **Don't get left behind**
+  * **TP: Technological Progress**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
     * Links: **If it hurts**, **Use Familiar Technology**, Instability Risk, Standards
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
-  * **Use Familiar Technology** / Existing Knowledge
+  * **UFT: Use Familiar Technology**
     * Short MW: Being familiar with a topic speeds up
     * Short CR: Using well-known technology results in fewer bugs. Don't experiment.
     * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with. Also limit the number of technologies so the whole team can be proficient in using them.
