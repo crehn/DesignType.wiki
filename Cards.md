@@ -48,8 +48,8 @@ Common comments:
     * Comments/Discuss: 
       * Closed with status: finished
   * **FP: Flexibility Principle**
-    * Short CR: Flexible solutions can be changed more easily.
-    * Long CR: While it is often not necessary to implement a fully generic solution, in the vast majority of the cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so in the future. For example if you don't want to implement runtime-configurability for a specific value, at least have a constant ready to be made runtime-configurable. Just make sure that the solution does not spoil or hinder future changes or enhancements.
+    * Short: Flexible solutions can be changed more easily.
+    * Long: While it is often not necessary to imple-ment a fully generic solution, in many cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so. E.g. if you don't want to implement runtime-configurability, at least have a constant ready to be made configurable. Make sure that the solution does not spoil or hinder future changes or enhancements.
     * Links: **LC**, **ML**, **Evolutionary Design**, ECV
     * Comments/Discuss: 
       * MW: Closed with status: finished
