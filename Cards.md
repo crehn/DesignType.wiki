@@ -321,11 +321,18 @@ Common comments:
   * Research
     * Has somebody already solved the problem? Maybe there is a library or a pattern? Let's do some research.
 * Questions
-
-  * **Do we miss each other's points?**
-  * **What will happen if we make the wrong decision?**
-  * **What will happen if we don't decide right now?**
-  * **Do we have the needs of all stakeholders in mind? QA? Ops?**
+  * **Common Understanding**
+    * Short: Do we really understand each other's points of view?
+    * Long: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other.
+  * **What can happen?**
+    * Short: What will happen if we make the wrong decision?
+    * Long: Maybe the consequences are not bad at all. Then it's maybe better to shorten the discussion. Or the consequences are severe and there should be some means of mitigation in place. Either way, it is advisable to think about the consequences of a decision.
+  * **The Right Time**
+    * Short: What will happen if we don't decide right now?
+    * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
+  * **Stakeholders**
+    * Short: Do we have the needs of all stakeholders in mind?
+    * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
   * Is there a third solution?
   * What's the best solution for the client?
   * What would be best for the customer?
