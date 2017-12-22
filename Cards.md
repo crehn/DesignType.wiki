@@ -87,7 +87,7 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
       * CR: Feedback from Rüdiger: Establishing and adhering to architectural constraints is more a goal than an argument. 
   * **PSU: Principle of Separate Understandability**
-    * Short: Each part of a system shall be understandable on its own—without knowing anything about other parts.
+    * Short: You shouldn't need to know the other parts for understanding this one.
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
     * Links: **LC**, **Bad Quality**, MP
     * Comments:
@@ -95,6 +95,7 @@ Common comments:
        * CR: And LC is is a combination on ML and GP. You need to have coupling low so you prevent ripple effects (ML) and ensure that you can change the system in the future easily (FP->GP). Ultimately almost every principle boils down to KISS, GP, and ML. But stating that is quite academic. PSU is applicable in far less situations than KISS, GP, and ML. But applying it is a lot easier. Just like applying LC is easier than deducing the same argument from ML and GP. That's also the point why I value PSU more than MP for Abstract. MP is the typical abstract argument but PSU is easier to apply and thus more helpful.
        * MW: more or less ok for me. Maybe it is just too abstract because an example is missing. Your def could also be used for HC.
        * CR: HC demands that functionality that is together should belong together. PSU demands that everything you need in order to understand a piece of functionality should be together. So PSU and HC are rather complementary. PSU is much easier to explain than to find concise examples. [Examples](http://www.principles-wiki.net/principles:principle_of_separate_understandability) can get lengthy.
+       * CR: new short
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -113,7 +114,7 @@ Common comments:
       * MW: added short and long
 * Concrete
   * **DRY: Don't Repeat Yourself**
-    * Short: Duplications makes changing the code cumbersome and leads to bugs.
+    * Short: Duplication makes changing the code cumbersome and leads to bugs.
     * Long: Having a functionality more than once means to update or bugfix it at every occurrence which is more error-prone and more effort. Refactorings like method or class extraction may help as well as inheritance, polymorphism and some design patterns.
     * Links: **KISS**, **GP**, **Bad Quality**, **ML**
     * Comments/Discuss: 
