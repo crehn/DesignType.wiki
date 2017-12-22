@@ -294,13 +294,17 @@ Common comments:
 
 * Action
   * **Team decision**
-    * The decision is too important to take alone. Let's have the whole team decide.
+    * Short: The decision is too important to take alone. Let's have the whole team decide.
+    * Long: Important decisions which affect many people like architectural decisions, big refactorings, and external APIs should be taken by the whole team. First, this typically results in better decisions. Second, the team will be much more committed to the decision. And third this fosters knowledge transfer.
   * **Flip a Coin**
-    * The difference between the competing solutions is not worth the discussion. Let's flip a coin.
-  * **Second Opinion**
-    * We cannot agree. Let's get some help.
+    * Short: That's not worth the discussion.
+    * Long: In some cases the difference between several solutions is negligible. Or both the solutions have their pros and cons without one being superior to the other. It is then better to just take the decision by flipping a coin than to waste time in a lengthy and pointless discussion.
+  * **Mediator**
+    * Short: We cannot agree. Let's get some help.
+    * Long: Sometimes a discussion gets stuck. In this cases it is often advisable to ask another colleague for an opinion or mediation.
   * **Divide and Conquer**
-    * Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
+    * Short: Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
+    * Long: Often design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again. Things get especially difficult if two people don't realize that they are actually discussion two different problems. So better first step back and find out which decisions or problems there are.
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
   * Client Decides
@@ -317,6 +321,7 @@ Common comments:
   * Research
     * Has somebody already solved the problem? Maybe there is a library or a pattern? Let's do some research.
 * Questions
+
   * **Do we miss each other's points?**
   * **What will happen if we make the wrong decision?**
   * **What will happen if we don't decide right now?**
@@ -334,7 +339,7 @@ Common comments:
 * Abstract from framework/API by using an additional abstraction layer
 
 ## Feedback Questions
-Ich denke, feedback sammeln wir auch Deutsch. Das verringert die Hürde.
+Ich denke, Feedback sammeln wir auch Deutsch. Das verringert die Hürde.
 
 Karten:
 1. Für was habt ihr die Karten verwendet (Mehrfachauswahl möglich):
