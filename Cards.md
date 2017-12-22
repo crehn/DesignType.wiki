@@ -354,7 +354,8 @@ _______ mal
 5. In welchen Situationen haben die Karten geholfen? -- Freitext
 6. Wo waren die Karten hinderlich? Was hat nicht gut funktioniert? -- Freitext
 7. Gibt es einzelne Karten, die schwer verständlich waren? Welche? -- Freitext
-8. Was wollt ihr uns sonst noch mitgeben? -- Freitext
+8. Wie habt ihr Decks gebaut und wie groß waren sie? -- Freitext
+9. Was wollt ihr uns sonst noch mitgeben? -- Freitext
 
 Matrix:
 ... eigentlich die selben Fragen wie oben. Nur eben mit "Matrix", statt "Karten": s/Karten/Matrix/g ...
