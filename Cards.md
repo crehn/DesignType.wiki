@@ -135,7 +135,7 @@ Common comments:
       * CR: I like your discription better than mine, so I copied and simplified it.
   * **Evolutionary Design**
     * Short MW: Some designs have to grow by experience and time.
-    * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then.
+    * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then. Maybe leave a TODO comment indicating that this needs to be revisited.
     * Links: **LC**, **Bad Quality**, **Early and Often**, **FP**
     * Comments/Discuss:
       * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
@@ -143,6 +143,7 @@ Common comments:
       * MW: yes - it is not an argument but respecting UP it is a kind of example and thus we have in all other Cards but not here.
       *  CR: As always I value helpful descriptions more than uniform descriptions. We should not add an example unless it helps. UP is a good argument but in the concrete case (Oh, look! I've used the "in the concrete case" argument from pragmatic) there is no real advantage of UP here as nobody will actively compare cards. If you have a helpful example though...
       * MW: and we also have advices in the long versions not only arguments - see "If it hurts, do it more often" with refactor regularly. What is the problem with an exemplary hint? IMO this the most obvious thing you should do if this argument wins. Something like: TODO: we need an decision about X or Y in the near future. So I would just add: "Marking the discussed area and leaving a comment i.e. helps to remember."
+      * CR: I've added a sentence which is essentially yours put more nicely.
 * Idealistic
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
@@ -177,8 +178,7 @@ Common comments:
       * CR: merged.
 * Pragmatic
   * **Early and often**
-    * Short MW: Delivering fast is the base for further invests.
-    * Short CR: Going online soon means to have value soon and to get feedback soon.
+    * Short: Going online soon means to get value feedback soon.
     * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
     * Links: **Bad Quality**, **Customer Focus**, **FP**, **Evolutionary Design**
@@ -186,6 +186,7 @@ Common comments:
       * MW: jepp. Like the new long and the new title.
       * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
       * MW: mine is the money ;) But I could live with a shortened version of yours: "Going online soon means to have value and feedback soon." If english is correct ;)
+      * CR: done
   * **Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
@@ -240,6 +241,7 @@ Common comments:
       * MW: hmm - I see both points here. Maybe it is not piling up if one will do it more often. Than you have more but smaller pain. But the title implies to avoid pain and this is easier with experience because you make less mistakes. So do it more often - practice. Would not stroke this point completely. I extended my version of long but not sure for the short one. Any idea?
       * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
       * MW: your long is fine. Your short sounds a bit "bumpy". Would suggest: "Things become easier with regular practice and prevent work from piling up."
+      * CR: I don't think it's clumsy (it think that's the [word you meant](https://dict.leo.org/forum/viewUnsolvedquery.php?idThread=598234)). But your sentence is either grammatically or semantically wrong. "Things [...] prevent work from piling up" is probably not what you wanted to say. Other suggestions?
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -254,18 +256,13 @@ Common comments:
 * Robust
   * **Use Familiar Technology** / Existing Knowledge
     * Short MW: Being familiar with a topic speeds up
-    * Short CR: Using well-known technology results fewer bugs. Don't experiment.
-    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with and respect the maximum knowledge capacity of the team.
-    * ~~Long MW: Well known technologies are easier to handle, speed up development and have fewer or already known bugs. Also respect the skill of the team to cover a wide bandwidth of technologies in cases of someone is missing or by onboarding new colleagues. Not every experiment is valuable but has to be maintained.~~
+    * Short CR: Using well-known technology results in fewer bugs. Don't experiment.
+    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with. Also limit the number of technologies so the whole team can be proficient in using them.
     * Links: **Left Behind**, **ML**, Instability Risk, MIMC
     * Comments/Discuss: 
-      * MW: added "Comprehension of knowledge bandwidth should be respected as well."
-      * CR: Sorry, but I don't understand what this should mean.
-      * MW: added new short and long
-      * CR: fast is a pragmatic argument. Fewer bugs is a robust one. "Don't experiment", don't follow the hype, etc. is rather instability risk.
-      * MW: jepp you are right with separating from arguments of other dimensions BUT you killed the capability of skills a team can have. Would not like to loose this point. Maybe it is a separate one but don't let us skip it. I extended yours. Does it fit for you?
       * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
       * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
+      * CR: I've tried to rephrase that so it's better understandable. 
   * Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
