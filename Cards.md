@@ -149,7 +149,7 @@ Common comments:
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
     * Long CR: Following UP reduces the number of different solutions. There are fewer concepts to learn, fewer problems to solve and fewer kinds of defects that can occur. So have a consistent structure, a consistent naming scheme and use the same mechanisms and libraries everywhere. Prefer using the same approaches and not just similar ones as subtle differences lead to bugs.
-    * Links: **KISS**, **ML**, **CF**, Standards
+    * Links: **KISS**, **ML**, **CF**, RoS
     * Comments/Discuss: 
       * Closed with status: finished
   * **PoQ: Principle of Quality**
@@ -235,7 +235,7 @@ Common comments:
     * Short MW: Things become easier with regular practice.
     * Short CR: Taking small steps prevents work from piling up and you gain practice.
     * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
-    * Links: **PoQ**, **PED**, **CF**, Instability Risk
+    * Links: **PoQ**, **PED**, **CF**, IR
     * Comments/Discuss: 
       * MW: new short and extended your long one
       * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
@@ -251,7 +251,7 @@ Common comments:
   * **TP: Technological Progress**
     * Short: Progress must not be ignored in a competitive environment.
     * Long: New technology is not only motivating but also comes with benefits like more features, more performance, better maintainability, and fixed bugs. Furthermore old technology won't be supported for much longer and new people don't know the old stuff anymore. Continuously challenge existing solutions by evaluating alternatives.
-    * Links: **FRD**, **UFT**, Instability Risk, Standards
+    * Links: **FRD**, **UFT**, IR, RoS
     * Comments/Discuss: 
       * Closed with status: finished
 * Robust
@@ -259,12 +259,12 @@ Common comments:
     * Short MW: Being familiar with a topic speeds up
     * Short CR: Using well-known technology results in fewer bugs. Don't experiment.
     * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with. Also limit the number of technologies so the whole team can be proficient in using them.
-    * Links: **TP**, **ML**, Instability Risk, MIMC
+    * Links: **TP**, **ML**, IR, MIMC
     * Comments/Discuss: 
       * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
       * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
       * CR: I've tried to rephrase that so it's better understandable. 
-  * Instability Risk
+  * IR: Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
     * Examples: Unstable software, beta versions, more bugs, unknown problems, teething problems
@@ -278,7 +278,7 @@ Common comments:
     * Links: **KISS**, **DRY**, **UP**, **FP**
     * Comments/Discuss: 
       * Closed with status: finished
-  * Apply Standards
+  * RoS: Rule of Standardization
     * CR: Sticking to standards makes systems easier to understand and reduces bugs
     * MW: A given standard helps to apply a common structure which leads to more unity, better understanding and fewer bugs.
     * Use standard technologies, standard architectures, standard coding styles, standard formatting, standardized checklists, etc.
