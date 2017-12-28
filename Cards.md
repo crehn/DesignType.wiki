@@ -29,10 +29,11 @@ Common comments:
   * **RoE: Rule of Explicitness**
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
-    * Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.
+    * ~~Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.~~
     * Links: **KISS**, **LC**, **RoP**, **FP**
     * Comments/Discuss: 
       * CR: +less error-prone, +maintainability, more concise explanation
+      * MW: ok for me. Let's close it.
   * PLS: Principle of Least Surprise
     * CR: In interface design, always do the least surprising thing. Surprises create bugs.
     * MW: Fancy features often come with bad surprises like being harder to understand/debug or bugs.
