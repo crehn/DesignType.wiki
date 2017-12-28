@@ -55,7 +55,7 @@ Common comments:
     * Links: **LC**, **ML**, **PED**, ECV
     * Comments/Discuss: 
       * MW: Closed with status: finished
-      * MW: also the shortended one is ok for me. Let's close it.
+      * MW: also the shortened long one is ok for me. Let's close it.
   * NFR: Non-Functional Requirements
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
