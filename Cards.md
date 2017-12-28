@@ -304,15 +304,24 @@ Common comments:
   * **Team decision**
     * Short: The decision is too important to take alone. Let's have the whole team decide.
     * Long: Important decisions which affect many people like architectural decisions, big refactorings, and external APIs should be taken by the whole team. First, this typically results in better decisions. Second, the team will be much more committed to the decision. And third this fosters knowledge transfer.
+    * Discussion:
+       * MW: great for me.
   * **Flip a Coin**
     * Short: That's not worth the discussion.
     * Long: In some cases the difference between several solutions is negligible. Or both the solutions have their pros and cons without one being superior to the other. It is then better to just take the decision by flipping a coin than to waste time in a lengthy and pointless discussion.
+    * Discussion:
+       * MW: great for me.
   * **Mediator**
     * Short: We cannot agree. Let's get some help.
     * Long: Sometimes a discussion gets stuck. In this cases it is often advisable to ask another colleague for an opinion or mediation.
+    * Discussion:
+       * MW: I would add: Someone else often comes with a new, independent and objective perspective and is normally not too focused on the current problem.
   * **Divide and Conquer**
     * Short: Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
-    * Long: Often design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again. Things get especially difficult if two people don't realize that they are actually discussion two different problems. So better first step back and find out which decisions or problems there are.
+    * Long: Often design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again. Things get especially difficult if two people don't realize that they are actually discussing two different problems. So better first step back and find out which decisions or problems there are.
+    * Long MW: Design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again and gets even worse if no one realizes that two different problems are discussed. Step back, find out which decisions or problems there are and solve it independant from each other.
+    * Discussion:
+       * MW: changed it a bit. Was too repetitive for me and without a clear advice/action.
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
   * Client Decides
@@ -331,16 +340,28 @@ Common comments:
 * Questions
   * **Common Understanding**
     * Short: Do we really understand each other's points of view?
-    * Long: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other.
-  * **What can happen?**
+    * Long CR: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other.
+    * Long MW: Sometimes a discussion gets stuck because no one understands each other or misinterprets. It may help to focus on what others say, to ask for better understanding, to repeat in own words or to ask for a practical example.
+    * Discussion:
+       * MW: yours is just a typical example but not necessarily helpful for the one who plays the card. And yes - mine tends more to an action but how to ask is maybe also part of questions ;)
+  * **What can happen?** // What are the consequences?
     * Short: What will happen if we make the wrong decision?
     * Long: Maybe the consequences are not bad at all. Then it's maybe better to shorten the discussion. Or the consequences are severe and there should be some means of mitigation in place. Either way, it is advisable to think about the consequences of a decision.
+    * Long MW: What will be the negative impacts? How are the chances that it will occur? Will it be possible to revert it? These and similiar questions should be asked to estimate the situation. 
+    * Discussion:
+       * MW: would prefer another title because short is currently only a repetition of the title.
+       * MW: added another long. 
   * **The Right Time**
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
+    * Discussion:
+       * MW: Should we really recommend to decide as late as possible??? I would not! But I really like the laste sentence.
+       * MW: Shouldn't the title also be a question? Like: Is the right time now?
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
+    * Discussion:
+       * MW: the same thing with the title: Considered stakeholders?
   * Is there a third solution?
   * What's the best solution for the client?
   * What would be best for the customer?
