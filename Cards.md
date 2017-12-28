@@ -47,12 +47,14 @@ Common comments:
     * Links: **KISS**, **DRY**, **FP**, **RoE**
     * Comments/Discuss: 
       * CR: new Name: RoP. This name explains better what this principle is about: powerful solutions -- not just using generics or similar language features.
+      * MW: ok for me. Let's close it.
   * **FP: Flexibility Principle**
     * Short: Flexible solutions can be changed more easily.
     * Long: While it is often not necessary to imple-ment a fully generic solution, in many cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so. E.g. if you don't want to implement runtime-configurability, at least have a constant ready to be made configurable. Make sure that the solution does not spoil or hinder future changes or enhancements.
     * Links: **LC**, **ML**, **PED**, ECV
     * Comments/Discuss: 
       * MW: Closed with status: finished
+      * MW: also the shortended one is ok for me. Let's close it.
   * NFR: Non-Functional Requirements
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
@@ -87,7 +89,7 @@ Common comments:
       * CR: It's not about misuse. It's about structure.
       * CR: Feedback from Rüdiger: Establishing and adhering to architectural constraints is more a goal than an argument. 
   * **PSU: Principle of Separate Understandability**
-    * Short: You shouldn't need to know the other parts for understanding this one.
+    * Short: You shouldn't need to know other parts for understanding this one.
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
     * Links: **LC**, **PoQ**, MP
     * Comments:
@@ -96,6 +98,7 @@ Common comments:
        * MW: more or less ok for me. Maybe it is just too abstract because an example is missing. Your def could also be used for HC.
        * CR: HC demands that functionality that is together should belong together. PSU demands that everything you need in order to understand a piece of functionality should be together. So PSU and HC are rather complementary. PSU is much easier to explain than to find concise examples. [Examples](http://www.principles-wiki.net/principles:principle_of_separate_understandability) can get lengthy.
        * CR: new short
+       * MW: removed "the" in short. Besides this ok for me even if I had a point in one of our mails but does not matter. Let's close it.
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -145,6 +148,7 @@ Common comments:
       *  CR: As always I value helpful descriptions more than uniform descriptions. We should not add an example unless it helps. UP is a good argument but in the concrete case (Oh, look! I've used the "in the concrete case" argument from pragmatic) there is no real advantage of UP here as nobody will actively compare cards. If you have a helpful example though...
       * MW: and we also have advices in the long versions not only arguments - see "If it hurts, do it more often" with refactor regularly. What is the problem with an exemplary hint? IMO this the most obvious thing you should do if this argument wins. Something like: TODO: we need an decision about X or Y in the near future. So I would just add: "Marking the discussed area and leaving a comment i.e. helps to remember."
       * CR: I've added a sentence which is essentially yours put more nicely.
+      * MW: thanks. Ok for me. Let's close it.
 * Idealistic
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
@@ -187,6 +191,7 @@ Common comments:
       * MW: jepp. Like the new long and the new title.
       * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
       * MW: mine is the money ;) But I could live with a shortened version of yours: "Going online soon means to have value and feedback soon." If english is correct ;)
+      * MW: ok for me. Let's close it.
       * CR: done
   * **CF: Customer Focus**
     * Short: This is not what the customer pays us for!
@@ -243,6 +248,7 @@ Common comments:
       * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
       * MW: your long is fine. Your short sounds a bit "bumpy". Would suggest: "Things become easier with regular practice and prevent work from piling up."
       * CR: I don't think it's clumsy (it think that's the [word you meant](https://dict.leo.org/forum/viewUnsolvedquery.php?idThread=598234)). But your sentence is either grammatically or semantically wrong. "Things [...] prevent work from piling up" is probably not what you wanted to say. Another possibility would be to use the old title "If it hurts, do it more often" as a new Short/Catchphrase. It's a nice, memorable phrase and all the details are in Long anyway.
+      * MW: ok - let's take "If it hurts, do it more often" as a new Short/Catchphrase and close it.
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -264,6 +270,7 @@ Common comments:
       * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
       * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
       * CR: I've tried to rephrase that so it's better understandable. 
+      * MW: I'm not really sure if we shouldn't split it in two. "Use Familiar Technology" does not really express the point "limit the number of technologies". I would extend your short to: "Don't experiment too much."
   * IR: Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
