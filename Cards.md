@@ -238,13 +238,20 @@ Common comments:
   * **UFT: Use Familiar Technology**
     * Short MW: Being familiar with a topic speeds up
     * Short CR: Using well-known technology results in fewer bugs. Don't experiment.
-    * Long CR: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs worse design. So better use those technologies that all (current and future) developers are most familiar with. Also limit the number of technologies so the whole team can be proficient in using them.
+    * Long: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs and worse design. So better use those technologies that all (current and future) developers are most familiar with.
     * Links: **TP**, **ML**, IR, MIMC
     * Comments/Discuss: 
       * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
       * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
       * CR: I've tried to rephrase that so it's better understandable. 
       * MW: I'm not really sure if we shouldn't split it in two. "Use Familiar Technology" does not really express the point "limit the number of technologies". I would extend your short to: "Don't experiment too much."
+      * CR: I've split the argument as you've suggested. Concerning the "too much": You could add this to almost every argument as taking a single principle to the extreme typically results in neglecting other principles. Softening the wording weakens the argument. 
+  * Limit number of Technologies
+    * Short: 
+    * Long: Limit the number of technologies so the whole team can be proficient in using them.
+    * Links: MIMC
+    * Discussion
+      * CR: Robust or Simple? Anyway it's a specialization of MIMC
   * IR: Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
