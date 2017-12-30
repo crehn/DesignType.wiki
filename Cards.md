@@ -320,25 +320,28 @@ Common comments:
   * Research
     * Has somebody already solved the problem? Maybe there is a library or a pattern? Let's do some research.
 * Questions
-  * **Common Understanding**
+  * **Mutual Understanding**
     * Short: Do we really understand each other's points of view?
-    * Long CR: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other.
+    * Long CR: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other. If that's the case it is necessary to realize that. Otherwise there will be no progress in the discussion.
     * Long MW: Sometimes a discussion gets stuck because no one understands each other or misinterprets. It may help to focus on what others say, to ask for better understanding, to repeat in own words or to ask for a practical example.
     * Discussion:
        * MW: yours is just a typical example but not necessarily helpful for the one who plays the card. And yes - mine tends more to an action but how to ask is maybe also part of questions ;)
-  * **What can happen?** // What are the consequences?
+       * CR: Questions should be questions. My variant leads to an extremely common reason why there is no mutual  understanding. I've enhanced  my long a bit. Is this better?
+  * **Consequences** / What can happen? / What are the consequences?
     * Short: What will happen if we make the wrong decision?
     * Long: Maybe the consequences are not bad at all. Then it's maybe better to shorten the discussion. Or the consequences are severe and there should be some means of mitigation in place. Either way, it is advisable to think about the consequences of a decision.
     * Long MW: What will be the negative impacts? How are the chances that it will occur? Will it be possible to revert it? These and similiar questions should be asked to estimate the situation. 
     * Discussion:
        * MW: would prefer another title because short is currently only a repetition of the title.
        * MW: added another long. 
+       * CR: Good point about the title. But having a question in Title and Short is confusing. What is the question asked by the card? So better have a title which is not a question itself. Concerning Long: Why is your version better? Mine describes why the question is important. You only claim that it should be asked.
   * **The Right Time**
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
     * Discussion:
        * MW: Should we really recommend to decide as late as possible??? I would not! But I really like the laste sentence.
        * MW: Shouldn't the title also be a question? Like: Is the right time now?
+       * CR: We should absolutely recommend taking a decision as late as possible. In fact that's what PED says. Out future selves can decide better. Moreover the more you structure your software in a way that you can decide on certain things later on, the more flexible you are. Of course there is also a "too late". But deciding too early is equally harmful.
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
