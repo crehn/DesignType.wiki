@@ -293,15 +293,17 @@ Common comments:
        * Closed with status: finished
   * **Mediator**
     * Short: We cannot agree. Let's get some help.
-    * Long: Sometimes a discussion gets stuck. In this cases it is often advisable to ask another colleague for an opinion or mediation.
+    * Long: Sometimes a discussion gets stuck. In these cases it is often advisable to ask another colleague for an opinion or mediation. Usually a colleague who hasn't already participated in the discussion, adds a new, unbiased perspective.
     * Discussion:
        * MW: I would add: Someone else often comes with a new, independent and objective perspective and is normally not too focused on the current problem.
+       * CR: put more nicely
   * **Divide and Conquer**
     * Short: Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
-    * Long: Often design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again. Things get especially difficult if two people don't realize that they are actually discussing two different problems. So better first step back and find out which decisions or problems there are.
+    * Long: Often design decisions get complicated or stuck if there is actually more than one decision to make. The discussion shifts from one topic to the other and back again. This gets even worse if nobody realizes that there is actually more than one problem. Step back, find out which decisions or problems there are and discuss them separately.
     * Long MW: Design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again and gets even worse if no one realizes that two different problems are discussed. Step back, find out which decisions or problems there are and solve it independant from each other.
     * Discussion:
        * MW: changed it a bit. Was too repetitive for me and without a clear advice/action.
+       * CR: your sentences are too long. I've merged your version with mine. What about this?
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
   * Client Decides
