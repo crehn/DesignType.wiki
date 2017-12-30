@@ -29,11 +29,9 @@ Common comments:
   * **RoE: Rule of Explicitness**
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
     * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
-    * ~~Long MW: If you describe something theoretically and abstract others will not be able to follow the idea in total and for the concrete case. Coding it explicit means doing it for the current case so no one has to interpret and is able to understand it. Avoid indirections like abstractions, injections, indirections (events, listener, etc.) to be more explicit in code.~~
     * Links: **KISS**, **LC**, **RoP**, **FP**
     * Comments/Discuss: 
-      * CR: +less error-prone, +maintainability, more concise explanation
-      * MW: ok for me. Let's close it.
+      * Closed with status: finished
   * PLS: Principle of Least Surprise
     * CR: In interface design, always do the least surprising thing. Surprises create bugs.
     * MW: Fancy features often come with bad surprises like being harder to understand/debug or bugs.
@@ -47,15 +45,13 @@ Common comments:
     * Long: A powerful solution is better than a less potent one. Foresighted solutions reduce the necessity of refactoring and are more stable over time. Generic solutions often need less code and additionally offer extensibility by design. So better use abstractions, indirection, GoF patterns, polymorphism, etc.
     * Links: **KISS**, **DRY**, **FP**, **RoE**
     * Comments/Discuss: 
-      * CR: new Name: RoP. This name explains better what this principle is about: powerful solutions -- not just using generics or similar language features.
-      * MW: ok for me. Let's close it.
+      * Closed with status: finished
   * **FP: Flexibility Principle**
     * Short: Flexible solutions can be changed more easily.
-    * Long: While it is often not necessary to imple-ment a fully generic solution, in many cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so. E.g. if you don't want to implement runtime-configurability, at least have a constant ready to be made configurable. Make sure that the solution does not spoil or hinder future changes or enhancements.
+    * Long: While it is often not necessary to implement a fully generic solution, in many cases it is important to be flexible. Even if a generic solution isn't implemented right away, it must still be possible to do so. E.g. if you don't want to implement runtime-configurability, at least have a constant ready to be made configurable. Make sure that the solution does not spoil or hinder future changes or enhancements.
     * Links: **LC**, **ML**, **PED**, ECV
     * Comments/Discuss: 
-      * MW: Closed with status: finished
-      * MW: also the shortened long one is ok for me. Let's close it.
+      * Closed with status: finished
   * NFR: Non-Functional Requirements
     * CR: Performance, scalability, portability, etc. have to be considered before and during implementation.
     * MW: Scalability, Security, Performance, Reliability and the like are important aspects of a design upfront.
@@ -94,12 +90,7 @@ Common comments:
     * Long: Each method, class, artifact, service, etc. should be understandable on its own. Understanding becomes a lot more difficult if you cannot apply divide and conquer. Furthermore if something is not separately understandable, this typically means either that a part of the functionality does not belong here or the module has the wrong abstraction.
     * Links: **LC**, **PoQ**, MP
     * Comments:
-       * MW: for me that sounds like a combination of KISS and HC/LC. Is there any separate benefit?
-       * CR: And LC is is a combination on ML and GP. You need to have coupling low so you prevent ripple effects (ML) and ensure that you can change the system in the future easily (FP->GP). Ultimately almost every principle boils down to KISS, GP, and ML. But stating that is quite academic. PSU is applicable in far less situations than KISS, GP, and ML. But applying it is a lot easier. Just like applying LC is easier than deducing the same argument from ML and GP. That's also the point why I value PSU more than MP for Abstract. MP is the typical abstract argument but PSU is easier to apply and thus more helpful.
-       * MW: more or less ok for me. Maybe it is just too abstract because an example is missing. Your def could also be used for HC.
-       * CR: HC demands that functionality that is together should belong together. PSU demands that everything you need in order to understand a piece of functionality should be together. So PSU and HC are rather complementary. PSU is much easier to explain than to find concise examples. [Examples](http://www.principles-wiki.net/principles:principle_of_separate_understandability) can get lengthy.
-       * CR: new short
-       * MW: removed "the" in short. Besides this ok for me even if I had a point in one of our mails but does not matter. Let's close it.
+       * Closed with status: finished
   * **LC: Low Coupling**
     * Short: Tight coupling creates ripple-effects and makes the code less maintainable.
     * Long: If you decouple, you don't need to know internal details about other parts of the system. Furthermore it makes you independent from changes in those other parts and maybe even supports reuse. So better use additional layers, indirection, dependency injection, observers, messaging, etc.
@@ -143,13 +134,7 @@ Common comments:
     * Long: Continuous refactoring often results in better designs than big upfront designs. Our future selves will know more than we know today so they shall decide rather than we. So it's best to make an architectural decision as late as possible and let the design and our understanding of the system grow until then. Maybe leave a TODO comment indicating that this needs to be revisited.
     * Links: **LC**, **PoQ**, **EaO**, **FP**
     * Comments/Discuss:
-      * MW: last half sentence is a repetition of the statements before. I would maybe write "late as possible but mark the essential parts now and keep it in mind." 
-      * CR: "Mark now and keep in mind" is rather a procedural advice rather than an argument for or against a solution. Instead I've tried to reduce redundancy in the statement.
-      * MW: yes - it is not an argument but respecting UP it is a kind of example and thus we have in all other Cards but not here.
-      *  CR: As always I value helpful descriptions more than uniform descriptions. We should not add an example unless it helps. UP is a good argument but in the concrete case (Oh, look! I've used the "in the concrete case" argument from pragmatic) there is no real advantage of UP here as nobody will actively compare cards. If you have a helpful example though...
-      * MW: and we also have advices in the long versions not only arguments - see "If it hurts, do it more often" with refactor regularly. What is the problem with an exemplary hint? IMO this the most obvious thing you should do if this argument wins. Something like: TODO: we need an decision about X or Y in the near future. So I would just add: "Marking the discussed area and leaving a comment i.e. helps to remember."
-      * CR: I've added a sentence which is essentially yours put more nicely.
-      * MW: thanks. Ok for me. Let's close it.
+      * Closed with status: finished
 * Idealistic
   * **UP: Uniformity Principle**
     * Short MW: Solve similar problems in the same way. 
@@ -185,15 +170,10 @@ Common comments:
 * Pragmatic
   * **EaO: Early and Often**
     * Short: Going online soon means to get value and feedback soon.
-    * Long CR: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
-    * MW: Working software that earns money creates a base for further improvements. To balance speed and perfectionism is continuously important.
+    * Long: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
     * Links: **PoQ**, **CF**, **FP**, **PED**
     * Comments/Discuss:
-      * MW: jepp. Like the new long and the new title.
-      * CR: OK, so we still have to agree on Short. My variant is a bit longer but contains more helpful information and is expressed more straight-forward and with less management language. What are your arguments for your solution?
-      * MW: mine is the money ;) But I could live with a shortened version of yours: "Going online soon means to have value and feedback soon." If english is correct ;)
-      * MW: ok for me. Let's close it.
-      * CR: done
+      * Closed with status: finished
   * **CF: Customer Focus**
     * Short: This is not what the customer pays us for!
     * Long: If something is not requested, there has to be a very good reason to do it. Anything in addition costs additional time (also for removing or maintaining it). It creates additional risk of more bugs and makes you responsible for it. Continuously remember what was requested e.g. by looking into the requirements or asking the customer. 
@@ -238,18 +218,11 @@ Common comments:
     * Comments/Discuss:
       * Why should your sentence be better? 
   * **FRD: Frequency Reduces Difficulty**
-    * Short MW: Things become easier with regular practice.
-    * Short CR: Taking small steps prevents work from piling up and you gain practice.
-    * Long CR: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
+    * Short: If it hurts, do it more often
+    * Long: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
     * Links: **PoQ**, **PED**, **CF**, IR
     * Comments/Discuss: 
-      * MW: new short and extended your long one
-      * CR: practice is not the main point. It's rather making small steps instead of waiting too long.
-      * MW: hmm - I see both points here. Maybe it is not piling up if one will do it more often. Than you have more but smaller pain. But the title implies to avoid pain and this is easier with experience because you make less mistakes. So do it more often - practice. Would not stroke this point completely. I extended my version of long but not sure for the short one. Any idea?
-      * CR: rephrased the last sentence of long. "More often implies frequent practice" is a tautology. Also enhanced Short.
-      * MW: your long is fine. Your short sounds a bit "bumpy". Would suggest: "Things become easier with regular practice and prevent work from piling up."
-      * CR: I don't think it's clumsy (it think that's the [word you meant](https://dict.leo.org/forum/viewUnsolvedquery.php?idThread=598234)). But your sentence is either grammatically or semantically wrong. "Things [...] prevent work from piling up" is probably not what you wanted to say. Another possibility would be to use the old title "If it hurts, do it more often" as a new Short/Catchphrase. It's a nice, memorable phrase and all the details are in Long anyway.
-      * MW: ok - let's take "If it hurts, do it more often" as a new Short/Catchphrase and close it.
+      * Closed with status: finished
   * We will never know if we don't try
     * CR: Sometimes you have to experiment to find something out. Later we can refactor in the one or the other way.
     * Examples: Try new frameworks and libraries, new coding guidelines, new architecture styles, etc.
@@ -305,12 +278,12 @@ Common comments:
     * Short: The decision is too important to take alone. Let's have the whole team decide.
     * Long: Important decisions which affect many people like architectural decisions, big refactorings, and external APIs should be taken by the whole team. First, this typically results in better decisions. Second, the team will be much more committed to the decision. And third this fosters knowledge transfer.
     * Discussion:
-       * MW: great for me.
+       * Closed with status: finished
   * **Flip a Coin**
     * Short: That's not worth the discussion.
     * Long: In some cases the difference between several solutions is negligible. Or both the solutions have their pros and cons without one being superior to the other. It is then better to just take the decision by flipping a coin than to waste time in a lengthy and pointless discussion.
     * Discussion:
-       * MW: great for me.
+       * Closed with status: finished
   * **Mediator**
     * Short: We cannot agree. Let's get some help.
     * Long: Sometimes a discussion gets stuck. In this cases it is often advisable to ask another colleague for an opinion or mediation.
