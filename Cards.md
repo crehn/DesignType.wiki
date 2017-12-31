@@ -236,7 +236,7 @@ Common comments:
       * Closed with status: finished
 * Robust
   * **UFT: Use Familiar Technology**
-    * Short MW: Being familiar with a topic speeds up
+    * ~~Short MW: Being familiar with a topic speeds up~~
     * Short CR: Using well-known technology results in fewer bugs. Don't experiment.
     * Long: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs and worse design. So better use those technologies that all (current and future) developers are most familiar with.
     * Links: **TP**, **ML**, IR, MIMC
@@ -246,12 +246,15 @@ Common comments:
       * CR: I've tried to rephrase that so it's better understandable. 
       * MW: I'm not really sure if we shouldn't split it in two. "Use Familiar Technology" does not really express the point "limit the number of technologies". I would extend your short to: "Don't experiment too much."
       * CR: I've split the argument as you've suggested. Concerning the "too much": You could add this to almost every argument as taking a single principle to the extreme typically results in neglecting other principles. Softening the wording weakens the argument. 
+      * MW: normally I would say yes to "Softening the wording weakens the argument". But in this case not. Having an argument that always and only recommends to use familiar technology in the heavy changing IT world is out of touch with reality. Everybody should know that there is no way to always skip technologic progress but it must not be default to do experiments all the time. This is why I would like to have it here and here only.
   * Limit number of Technologies
     * Short: 
     * Long: Limit the number of technologies so the whole team can be proficient in using them.
     * Links: MIMC
     * Discussion
       * CR: Robust or Simple? Anyway it's a specialization of MIMC
+      * MW: jepp, was good to split because it is an own argument. I would prefer Robust because MIMC is already a Simple argument that surely links to this one but the main aspect of it is the risk you can get with too many technologies in one team. Means instabilites by too many combinations, lack of knowledege in cases of sickness or vacation, lack of details depth, etc.
+      * MW: BUT: I am currently not sure if UFT is more valuable than this (means for the basic deck).
   * IR: Instability Risk
     * CR: Experimenting can be risky
     * MW: Using bleeding edge technology or one you have no experience with often results in teething problems or other unknown problems.
@@ -297,13 +300,15 @@ Common comments:
     * Discussion:
        * MW: I would add: Someone else often comes with a new, independent and objective perspective and is normally not too focused on the current problem.
        * CR: put more nicely
+       * MW: fine for me. Let's close it.
   * **Divide and Conquer**
     * Short: Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
-    * Long: Often design decisions get complicated or stuck if there is actually more than one decision to make. The discussion shifts from one topic to the other and back again. This gets even worse if nobody realizes that there is actually more than one problem. Step back, find out which decisions or problems there are and discuss them separately.
-    * Long MW: Design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again and gets even worse if no one realizes that two different problems are discussed. Step back, find out which decisions or problems there are and solve it independant from each other.
+    * Long: ~~Often~~ Design decisions get complicated or stuck if there is actually more than one decision to make. The discussion shifts from one topic to the other and back again. This gets even worse if nobody realizes that there is actually more than one problem. Step back, find out which decisions or problems there are and discuss them separately.
+    * ~~Long MW: Design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again and gets even worse if no one realizes that two different problems are discussed. Step back, find out which decisions or problems there are and solve it independant from each other.~~
     * Discussion:
        * MW: changed it a bit. Was too repetitive for me and without a clear advice/action.
        * CR: your sentences are too long. I've merged your version with mine. What about this?
+       * MW: Ok for me, but why weakening the argument by using the "often"? ;)
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
   * Client Decides
@@ -327,14 +332,17 @@ Common comments:
     * Discussion:
        * MW: yours is just a typical example but not necessarily helpful for the one who plays the card. And yes - mine tends more to an action but how to ask is maybe also part of questions ;)
        * CR: Questions should be questions. My variant leads to an extremely common reason why there is no mutual  understanding. I've enhanced  my long a bit. Is this better?
+       * MW: but it is just one case and misinterpretation or misunderstandings lacks. I already have two questions in my long that can be asked maybe skipping the actions helps to remain a question?
   * **Consequences** / What can happen? / What are the consequences?
     * Short: What will happen if we make the wrong decision?
     * Long: Maybe the consequences are not bad at all. Then it's maybe better to shorten the discussion. Or the consequences are severe and there should be some means of mitigation in place. Either way, it is advisable to think about the consequences of a decision.
-    * Long MW: What will be the negative impacts? How are the chances that it will occur? Will it be possible to revert it? These and similiar questions should be asked to estimate the situation. 
+    * ~~Long MW: What will be the negative impacts? How are the chances that it will occur? Will it be possible to revert it? These and similiar questions should be asked to estimate the situation. ~~
+    * Long MW: Think about possible impacts, chances of occurrence and possibilities to revert. If the consequences are not bad at all then it will be maybe better to shorten the discussion. If the consequences are severe there should be some means of mitigation in place. In any case think about the consequences of a decision.
     * Discussion:
        * MW: would prefer another title because short is currently only a repetition of the title.
        * MW: added another long. 
        * CR: Good point about the title. But having a question in Title and Short is confusing. What is the question asked by the card? So better have a title which is not a question itself. Concerning Long: Why is your version better? Mine describes why the question is important. You only claim that it should be asked.
+       * MW: ok - mine misses the good end of the consequences. But yours is too abstract for me and therefore not that helpful. I have to think about the card content and then which questions could be helpful - why do I need such a card? Title is for me ok - does not have to be a question itself. And to your long: we already have the WHY in the short. You just added exemplary ways. That about the new long approach?
   * **The Right Time**
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
@@ -342,6 +350,7 @@ Common comments:
        * MW: Should we really recommend to decide as late as possible??? I would not! But I really like the laste sentence.
        * MW: Shouldn't the title also be a question? Like: Is the right time now?
        * CR: We should absolutely recommend taking a decision as late as possible. In fact that's what PED says. Out future selves can decide better. Moreover the more you structure your software in a way that you can decide on certain things later on, the more flexible you are. Of course there is also a "too late". But deciding too early is equally harmful.
+       * MW: being too late means no one can work because nothing it stable. I understand your point but "right time" means both not too early and not too late. Currently the long covers only half the truth. And "as late as possible" implies for me too much shifting into the future '(being lazy to decide). That is nothing I would agree with.
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
