@@ -247,6 +247,7 @@ Common comments:
       * MW: I'm not really sure if we shouldn't split it in two. "Use Familiar Technology" does not really express the point "limit the number of technologies". I would extend your short to: "Don't experiment too much."
       * CR: I've split the argument as you've suggested. Concerning the "too much": You could add this to almost every argument as taking a single principle to the extreme typically results in neglecting other principles. Softening the wording weakens the argument. 
       * MW: normally I would say yes to "Softening the wording weakens the argument". But in this case not. Having an argument that always and only recommends to use familiar technology in the heavy changing IT world is out of touch with reality. Everybody should know that there is no way to always skip technologic progress but it must not be default to do experiments all the time. This is why I would like to have it here and here only.
+      * CR: Absolutely the same holds true for RoP (using always the most generic and powerful solution is equally harmful) and RoE, PoQ, UP, TP, ... Your urge to soften this principle comes from your experience that UFT and TP need to be balanced. If you really insist, we can add the softening. But I don't think it helps.
   * Limit number of Technologies
     * Short: 
     * Long: Limit the number of technologies so the whole team can be proficient in using them.
@@ -303,12 +304,9 @@ Common comments:
        * MW: fine for me. Let's close it.
   * **Divide and Conquer**
     * Short: Actually we are mixing up two aspects or two decisions here. Let's discuss them separately.
-    * Long: ~~Often~~ Design decisions get complicated or stuck if there is actually more than one decision to make. The discussion shifts from one topic to the other and back again. This gets even worse if nobody realizes that there is actually more than one problem. Step back, find out which decisions or problems there are and discuss them separately.
-    * ~~Long MW: Design decisions get complicated or stuck if it's actually more than one decision to make. The discussion shifts from one topic to the other and back again and gets even worse if no one realizes that two different problems are discussed. Step back, find out which decisions or problems there are and solve it independant from each other.~~
+    * Long: Design decisions get complicated or stuck if there is actually more than one decision to make. The discussion shifts from one topic to the other and back again. This gets even worse if nobody realizes that there is actually more than one problem. Step back, find out which decisions or problems there are and discuss them separately.
     * Discussion:
-       * MW: changed it a bit. Was too repetitive for me and without a clear advice/action.
-       * CR: your sentences are too long. I've merged your version with mine. What about this?
-       * MW: Ok for me, but why weakening the argument by using the "often"? ;)
+       * Closed with status: finished
   * Need a Break
     * I cannot concentrate anymore. Let us have a short break.
   * Client Decides
@@ -327,22 +325,22 @@ Common comments:
 * Questions
   * **Mutual Understanding**
     * Short: Do we really understand each other's points of view?
-    * Long CR: Sometimes a discussion gets stuck because everyone is busy explaining their own point of view without trying to understand the other. If that's the case it is necessary to realize that. Otherwise there will be no progress in the discussion.
+    * Long CR: Sometimes a discussion gets stuck because of misunderstandings or misinterpretations. Commonly that's because everyone is busy explaining their own point of view without trying to understand the other. If that's the case, it is necessary to realize that. Otherwise there will be no progress in the discussion.
     * Long MW: Sometimes a discussion gets stuck because no one understands each other or misinterprets. It may help to focus on what others say, to ask for better understanding, to repeat in own words or to ask for a practical example.
     * Discussion:
        * MW: yours is just a typical example but not necessarily helpful for the one who plays the card. And yes - mine tends more to an action but how to ask is maybe also part of questions ;)
        * CR: Questions should be questions. My variant leads to an extremely common reason why there is no mutual  understanding. I've enhanced  my long a bit. Is this better?
        * MW: but it is just one case and misinterpretation or misunderstandings lacks. I already have two questions in my long that can be asked maybe skipping the actions helps to remain a question?
+       * CR: This time yours is too abstract. I consider the insight that this is a predominant problem. It may be trivial for us now but a few years ago it was not trivial for me. It was a real insight for me and I want to share that. My first sentence does that. Your first sentence states the obvious. ............ Hm... I realize that I almost fell for this very problem. I wanted to submit now and I've almost forgotten to re-read your point. So if I understand you correctly, you want to have misunderstanding and misinterpretation in Long. I've tried to include that now. Concerning your last sentence: I honestly don't know what you mean by that.
   * **Consequences** / What can happen? / What are the consequences?
     * Short: What will happen if we make the wrong decision?
-    * Long: Maybe the consequences are not bad at all. Then it's maybe better to shorten the discussion. Or the consequences are severe and there should be some means of mitigation in place. Either way, it is advisable to think about the consequences of a decision.
-    * ~~Long MW: What will be the negative impacts? How are the chances that it will occur? Will it be possible to revert it? These and similiar questions should be asked to estimate the situation. ~~
-    * Long MW: Think about possible impacts, chances of occurrence and possibilities to revert. If the consequences are not bad at all then it will be maybe better to shorten the discussion. If the consequences are severe there should be some means of mitigation in place. In any case think about the consequences of a decision.
+    * Long MW: Think about possible impacts, chances of occurrence, and possibilities to revert. If the consequences are not bad at all, then it might be better to shorten the discussion. If the consequences are severe, there should be some means of mitigation in place. In any case think about the consequences of a decision.
     * Discussion:
        * MW: would prefer another title because short is currently only a repetition of the title.
        * MW: added another long. 
        * CR: Good point about the title. But having a question in Title and Short is confusing. What is the question asked by the card? So better have a title which is not a question itself. Concerning Long: Why is your version better? Mine describes why the question is important. You only claim that it should be asked.
        * MW: ok - mine misses the good end of the consequences. But yours is too abstract for me and therefore not that helpful. I have to think about the card content and then which questions could be helpful - why do I need such a card? Title is for me ok - does not have to be a question itself. And to your long: we already have the WHY in the short. You just added exemplary ways. That about the new long approach?
+       * CR: I don't get what you are saying. But I really like the new approach. Let's take it. I've just improved grammar a bit.
   * **The Right Time**
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
@@ -351,6 +349,7 @@ Common comments:
        * MW: Shouldn't the title also be a question? Like: Is the right time now?
        * CR: We should absolutely recommend taking a decision as late as possible. In fact that's what PED says. Out future selves can decide better. Moreover the more you structure your software in a way that you can decide on certain things later on, the more flexible you are. Of course there is also a "too late". But deciding too early is equally harmful.
        * MW: being too late means no one can work because nothing it stable. I understand your point but "right time" means both not too early and not too late. Currently the long covers only half the truth. And "as late as possible" implies for me too much shifting into the future '(being lazy to decide). That is nothing I would agree with.
+       * CR: And being too early means sticking to a bad decision because the requirements are not stable or we don't understand the system, yet. It's equally harmful. Deciding as late as possible (but not later) is a typical advice for architecture decisions (given by Bob Martin and others). I don't see where Long only covers half the truth. It especially references both sides of the coin.
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
