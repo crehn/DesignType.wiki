@@ -248,6 +248,7 @@ Common comments:
       * CR: I've split the argument as you've suggested. Concerning the "too much": You could add this to almost every argument as taking a single principle to the extreme typically results in neglecting other principles. Softening the wording weakens the argument. 
       * MW: normally I would say yes to "Softening the wording weakens the argument". But in this case not. Having an argument that always and only recommends to use familiar technology in the heavy changing IT world is out of touch with reality. Everybody should know that there is no way to always skip technologic progress but it must not be default to do experiments all the time. This is why I would like to have it here and here only.
       * CR: Absolutely the same holds true for RoP (using always the most generic and powerful solution is equally harmful) and RoE, PoQ, UP, TP, ... Your urge to soften this principle comes from your experience that UFT and TP need to be balanced. If you really insist, we can add the softening. But I don't think it helps.
+      * MW: In this case I would insist. You convinced me in all the other cases not to soften but here I think it is essential. I also would not like to escalate discussions by extreme positions. Concept of the cards is to have clear arguments (using the WHY) but not too idealistic positions. Alternative is to stroke the "Don't experiment" because it is a negative argument that only heats up the discussion emotionally. 
   * Limit number of Technologies
     * Short: 
     * Long: Limit the number of technologies so the whole team can be proficient in using them.
@@ -332,6 +333,7 @@ Common comments:
        * CR: Questions should be questions. My variant leads to an extremely common reason why there is no mutual  understanding. I've enhanced  my long a bit. Is this better?
        * MW: but it is just one case and misinterpretation or misunderstandings lacks. I already have two questions in my long that can be asked maybe skipping the actions helps to remain a question?
        * CR: This time yours is too abstract. I consider the insight that this is a predominant problem. It may be trivial for us now but a few years ago it was not trivial for me. It was a real insight for me and I want to share that. My first sentence does that. Your first sentence states the obvious. ............ Hm... I realize that I almost fell for this very problem. I wanted to submit now and I've almost forgotten to re-read your point. So if I understand you correctly, you want to have misunderstanding and misinterpretation in Long. I've tried to include that now. Concerning your last sentence: I honestly don't know what you mean by that.
+       * MW: Jepp - I registered that this is your personal thing. I like it but like stated before it is only a subset of the whole argument. So your new long is ok for me though I like obvious hints especially for those who have problems with this topic.
   * **Consequences** / What can happen? / What are the consequences?
     * Short: What will happen if we make the wrong decision?
     * Long MW: Think about possible impacts, chances of occurrence, and possibilities to revert. If the consequences are not bad at all, then it might be better to shorten the discussion. If the consequences are severe, there should be some means of mitigation in place. In any case think about the consequences of a decision.
@@ -341,6 +343,7 @@ Common comments:
        * CR: Good point about the title. But having a question in Title and Short is confusing. What is the question asked by the card? So better have a title which is not a question itself. Concerning Long: Why is your version better? Mine describes why the question is important. You only claim that it should be asked.
        * MW: ok - mine misses the good end of the consequences. But yours is too abstract for me and therefore not that helpful. I have to think about the card content and then which questions could be helpful - why do I need such a card? Title is for me ok - does not have to be a question itself. And to your long: we already have the WHY in the short. You just added exemplary ways. That about the new long approach?
        * CR: I don't get what you are saying. But I really like the new approach. Let's take it. I've just improved grammar a bit.
+       * MW: ok. Let's take it an close it.
   * **The Right Time**
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
@@ -350,6 +353,7 @@ Common comments:
        * CR: We should absolutely recommend taking a decision as late as possible. In fact that's what PED says. Out future selves can decide better. Moreover the more you structure your software in a way that you can decide on certain things later on, the more flexible you are. Of course there is also a "too late". But deciding too early is equally harmful.
        * MW: being too late means no one can work because nothing it stable. I understand your point but "right time" means both not too early and not too late. Currently the long covers only half the truth. And "as late as possible" implies for me too much shifting into the future '(being lazy to decide). That is nothing I would agree with.
        * CR: And being too early means sticking to a bad decision because the requirements are not stable or we don't understand the system, yet. It's equally harmful. Deciding as late as possible (but not later) is a typical advice for architecture decisions (given by Bob Martin and others). I don't see where Long only covers half the truth. It especially references both sides of the coin.
+       * MW: hmm - maybe I did not read correctly or did not understand it or it was too late ;) You are right. Ok. Let's take it. But I see a conflict with the action "Defer Decision". We should resolve this or stroke "Defer Decision"...
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
