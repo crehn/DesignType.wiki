@@ -240,15 +240,7 @@ Common comments:
     * Long: Well known technologies are easier to handle and have fewer or already known bugs. If you use unfamiliar technology, you most likely won't do that well at first. This results in even more bugs and worse design. So better use those technologies that all (current and future) developers are most familiar with.
     * Links: **TP**, **ML**, IR, MIMC
     * Comments/Discuss: 
-      * CR: I'm not sure if I understand your point correctly. Do you think of the problem that there should not be too many technologies in a team (i.e. MIMC)? 
-      * MW: I see two points there: Use familiar technology (easier, less bugs, all know it, etc.) and don't use too many technologies because of the risk that at some time you will have knowledge monopolies because not everybody is capable to know all. And additionally more risks by complex integration of multiple technologies - but I would miss this (because this is content of MIMC).
-      * CR: I've tried to rephrase that so it's better understandable. 
-      * MW: I'm not really sure if we shouldn't split it in two. "Use Familiar Technology" does not really express the point "limit the number of technologies". I would extend your short to: "Don't experiment too much."
-      * CR: I've split the argument as you've suggested. Concerning the "too much": You could add this to almost every argument as taking a single principle to the extreme typically results in neglecting other principles. Softening the wording weakens the argument. 
-      * MW: normally I would say yes to "Softening the wording weakens the argument". But in this case not. Having an argument that always and only recommends to use familiar technology in the heavy changing IT world is out of touch with reality. Everybody should know that there is no way to always skip technologic progress but it must not be default to do experiments all the time. This is why I would like to have it here and here only.
-      * CR: Absolutely the same holds true for RoP (using always the most generic and powerful solution is equally harmful) and RoE, PoQ, UP, TP, ... Your urge to soften this principle comes from your experience that UFT and TP need to be balanced. If you really insist, we can add the softening. But I don't think it helps.
-      * MW: In this case I would insist. You convinced me in all the other cases not to soften but here I think it is essential. I also would not like to escalate discussions by extreme positions. Concept of the cards is to have clear arguments (using the WHY) but not too idealistic positions. Alternative is to stroke the "Don't experiment" because it is a negative argument that only heats up the discussion emotionally. 
-      * CR: I've removed the "don't experiment". So ware we done here? BTW: stroke = streicheln. Strike/scratch = streichen.
+      * Closed with status: finished
   * Limit number of Technologies
     * Short: 
     * Long: Limit the number of technologies so the whole team can be proficient in using them.
@@ -317,22 +309,17 @@ Common comments:
     * This has a significant impact on functionality or business. Let us involve the product owner in the decision.
   * Missing Information
     * Do we have enough information to make the decision? Let us gather more information (e.g. digging deeper into the system or by requirements engineering).
-  * Defer Decision
-    * Do we need to make this decision now? Let's defer the decision. Our future selves will know more.
+  * ~~Defer Decision~~
+    * ~~Do we need to make this decision now? Let's defer the decision. Our future selves will know more.~~
+    * like discussed already covered by "The Right Time". Would strike it.
   * Research
     * Has somebody already solved the problem? Maybe there is a library or a pattern? Let's do some research.
 * Questions
   * **Mutual Understanding**
     * Short: Do we really understand each other's points of view?
     * Long CR: Sometimes a discussion gets stuck because of misunderstandings or misinterpretations. Commonly that's because everyone is busy explaining their own point of view without trying to understand the other. If that's the case, it is necessary to realize that. Otherwise there will be no progress in the discussion.
-    * Long MW: Sometimes a discussion gets stuck because no one understands each other or misinterprets. It may help to focus on what others say, to ask for better understanding, to repeat in own words or to ask for a practical example.
     * Discussion:
-       * MW: yours is just a typical example but not necessarily helpful for the one who plays the card. And yes - mine tends more to an action but how to ask is maybe also part of questions ;)
-       * CR: Questions should be questions. My variant leads to an extremely common reason why there is no mutual  understanding. I've enhanced  my long a bit. Is this better?
-       * MW: but it is just one case and misinterpretation or misunderstandings lacks. I already have two questions in my long that can be asked maybe skipping the actions helps to remain a question?
-       * CR: This time yours is too abstract. I consider the insight that this is a predominant problem. It may be trivial for us now but a few years ago it was not trivial for me. It was a real insight for me and I want to share that. My first sentence does that. Your first sentence states the obvious. ............ Hm... I realize that I almost fell for this very problem. I wanted to submit now and I've almost forgotten to re-read your point. So if I understand you correctly, you want to have misunderstanding and misinterpretation in Long. I've tried to include that now. Concerning your last sentence: I honestly don't know what you mean by that.
-       * MW: Jepp - I noticed that this is your personal thing. I like it but like stated before it is only a subset of the whole argument. So your new long is ok for me though I like obvious hints especially for those who have problems with this topic.
-       * CR: OK. So are we done here?
+       * Closed with status: finished
   * **Consequences**
     * Short: What will happen if we make the wrong decision?
     * Long: Think about possible impacts, chances of occurrence, and possibilities to revert. If the consequences are not bad at all, then it might be better to shorten the discussion. If the consequences are severe, there should be some means of mitigation in place. In any case think about the consequences of a decision.
@@ -342,19 +329,12 @@ Common comments:
     * Short: What will happen if we don't decide right now?
     * A design decision should be taken as late in the project as possible (see PED). But it's likewise harmful to take it too late. In order to find out if a decision really needs to be made now, think about what will happen, if the decision is deferred.
     * Discussion:
-       * MW: Should we really recommend to decide as late as possible??? I would not! But I really like the laste sentence.
-       * MW: Shouldn't the title also be a question? Like: Is the right time now?
-       * CR: We should absolutely recommend taking a decision as late as possible. In fact that's what PED says. Out future selves can decide better. Moreover the more you structure your software in a way that you can decide on certain things later on, the more flexible you are. Of course there is also a "too late". But deciding too early is equally harmful.
-       * MW: being too late means no one can work because nothing it stable. I understand your point but "right time" means both not too early and not too late. Currently the long covers only half the truth. And "as late as possible" implies for me too much shifting into the future '(being lazy to decide). That is nothing I would agree with.
-       * CR: And being too early means sticking to a bad decision because the requirements are not stable or we don't understand the system, yet. It's equally harmful. Deciding as late as possible (but not later) is a typical advice for architecture decisions (given by Bob Martin and others). I don't see where Long only covers half the truth. It especially references both sides of the coin.
-       * MW: hmm - maybe I did not read correctly or did not understand it or it was too late ;) You are right. Ok. Let's take it. But I see a conflict with the action "Defer Decision". We should resolve this or stroke "Defer Decision"...
-       * CR: Good point. I opt for eliminating "defer decision". is that OK for you?
+       * Closed with status: finished
   * **Stakeholders**
     * Short: Do we have the needs of all stakeholders in mind?
     * Long: Some decisions have influence on many stakeholders---some of which are often forgotten. Also think about QA, Ops, etc.
     * Discussion:
-       * MW: the same thing with the title: Considered stakeholders?
-       * CR: As we've agreed upon having no Questions in the title: Are we done here?
+       * Closed with status: finished
   * Is there a third solution?
   * What's the best solution for the client?
   * What would be best for the customer?
