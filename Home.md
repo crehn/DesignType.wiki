@@ -1,4 +1,6 @@
  * [Questions](Questions)
- * [Advantages and Disadvantages](https://github.com/crehn/DesignType/wiki/Advantages-and-Disadvantages)
  * [Advantages and Disadvantages](Advantages-and-Disadvantages)
+ * [Cards](Cards)
+ * [Dimensions](Dimensions)
  * [Principles](Principles)
+ * [Result Types](Result-Types)
