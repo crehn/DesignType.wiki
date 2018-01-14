@@ -171,7 +171,7 @@ Common comments:
   * **EaO: Early and Often**
     * Short: Going online soon means to get value and feedback soon.
     * Long: Business success is often built on being faster than competitors. Building minimum viable products and 80%-solutions facilitate a faster time to market. Moreover the best feedback for improvement comes after a release and is rarely designed up front. So avoid perfectionism, release early and often, and accept a certain amount of technical debt.
-    * Links: **PoQ**, **CF**, **FP**, **PED**
+    * Links: **PoQ**, **FRD**, **FP**, **PED**
     * Comments/Discuss:
       * Closed with status: finished
   * **CF: Customer Focus**
@@ -220,7 +220,7 @@ Common comments:
   * **FRD: Frequency Reduces Difficulty**
     * Short: If it hurts, do it more often
     * Long: Typically it's easier and less effort to go small steps continuously than to wait until there is a huge gap to bridge. The pain will be bigger the more you postpone it – break the cycle and update to new versions, refactor regularly, merge and release early and often. Doing something more often, leads to more practice and fewer mistakes.
-    * Links: **PoQ**, **PED**, **CF**, IR
+    * Links: **PoQ**, **PED**, **EaO**, IR
     * Comments/Discuss: 
       * Closed with status: finished
   * We will never know if we don't try
