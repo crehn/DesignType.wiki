@@ -28,7 +28,7 @@ Common comments:
       * CR: In my eyes, it's better here, because it refers to the fact that it has to be maintained. But as long as we have it, it's OK. I'll copy it.
   * **RoE: Rule of Explicitness**
     * Short CR: Explicit solutions are less error-prone and easier to understand and debug.
-    * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstracts and indirection (events, listeners, observers, etc.).
+    * Long CR: Implicit solutions require the developer to have a deeper understanding of the module, as it is necessary to “read between the lines”. Explicit solutions are less error-prone and easier to maintain. So better avoid configurability, unnecessary abstractions and indirection (events, listeners, observers, etc.).
     * Links: **KISS**, **LC**, **RoP**, **FP**
     * Comments/Discuss: 
       * Closed with status: finished
