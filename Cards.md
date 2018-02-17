@@ -111,13 +111,14 @@
 
 * Simple
   * MIMC: More Is More Complex
-    * CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
     * MW: Simplicity allows to comprehend more. Complexity reduces it and costs more time to follow.
-    * Examples: Avoid having many classes/methods/parameters/dependencies as well as large classes/methods, ...
+    * Short CR: Everything that's "more", creates more complexity and complexity means bad maintainability.
+    * Long: All else being equal having more lines of code, methods, classes, packages, dependencies etc. results in more complexity. This means that given the complexity of the problem is fixed, a suitable compromise for the number of methods, classes, etc. has to be found. So avoid having many classes/methods/parameters/dependencies as well as large classes, methods, ...
     * Links: 
     * Comments/Discuss: 
       * MW: yours is only a statement but no argument. Cause is missing.
       * CR: You solution describes rather KISS than MIMC. To be honest, that's the problem with mine, too. I've tried to improve that.
+      * New short and long
   * ~~YAGNI: You ain't gonna need it~~
     * CR: It's a waste of time and you even have to maintain it
     * Examples: Avoid implementing unrequested features, unused configurability, ...
