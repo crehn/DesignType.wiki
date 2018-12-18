@@ -25,7 +25,7 @@ Du brauchst [npm](https://www.npmjs.com/get-npm). Das ist quasi das Maven-Äquiv
 Zum Entwickeln machst du folgendes:
 
 ```
-git clone ...
+git clone ... && npm install
 npm run dev
 ```
 
